@@ -3239,5 +3239,1045 @@
 5,
 "Lumban, near the mouth of the Lumbang river",
 "https://en.wikipedia.org/wiki/Lumban"
+],
+"phoenician-alphabet": [
+34.12361,
+35.65194,
+"site",
+0,
+"Byblos",
+"https://en.wikipedia.org/wiki/Byblos"
+],
+"first-punic-war": [
+37.5,
+14.0,
+"area",
+150,
+"Sicily and its seas",
+"https://en.wikipedia.org/wiki/Sicily"
+],
+"ottomans-win-at-mohacs": [
+45.99593,
+18.67985,
+"area",
+8,
+"the battlefield south of Mohács",
+"https://en.wikipedia.org/wiki/Moh%C3%A1cs"
+],
+"treaty-of-karlowitz": [
+45.20278,
+19.93361,
+"site",
+0,
+"Karlowitz (Sremski Karlovci), where the congress met",
+"https://en.wikipedia.org/wiki/Sremski_Karlovci"
+],
+"tanzimat-reforms": [
+41.0127,
+28.9805,
+"site",
+0,
+"the Gülhane (Rose Chamber) garden, Istanbul",
+"https://en.wikipedia.org/wiki/G%C3%BClhane_Park"
+],
+"caliphate-of-cordoba": [
+37.89,
+-4.78,
+"site",
+0,
+"Córdoba, the caliphs' capital",
+"https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain"
+],
+"toledo-falls-to-castile": [
+39.85667,
+-4.02444,
+"site",
+0,
+"Toledo",
+"https://en.wikipedia.org/wiki/Toledo,_Spain"
+],
+"battle-of-las-navas-de-tolosa": [
+38.28443,
+-3.58286,
+"site",
+0,
+"the battlefield near Santa Elena, Jaén",
+"https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa"
+],
+"fall-of-granada": [
+37.1775,
+-3.59,
+"site",
+0,
+"the Alhambra, Granada",
+"https://en.wikipedia.org/wiki/Alhambra"
+],
+"expulsion-of-the-moriscos": [
+39.47,
+-0.37639,
+"area",
+90,
+"the kingdom of Valencia, which lost the most people",
+"https://en.wikipedia.org/wiki/Valencia"
+],
+"egede-s-mission-to-greenland": [
+64.17667,
+-51.73611,
+"site",
+0,
+"Godthåb, now Nuuk",
+"https://en.wikipedia.org/wiki/Nuuk"
+],
+"greenland-home-rule": [
+64.17667,
+-51.73611,
+"site",
+0,
+"Nuuk, seat of the home-rule government",
+"https://en.wikipedia.org/wiki/Nuuk"
+],
+"nunavut-created": [
+63.74944,
+-68.52167,
+"site",
+0,
+"Iqaluit, the capital",
+"https://en.wikipedia.org/wiki/Iqaluit"
+],
+"hippocratic-writings": [
+36.85,
+27.233,
+"area",
+15,
+"Cos, Hippocrates' island",
+"https://en.wikipedia.org/wiki/Kos"
+],
+"galen-in-rome": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"vesalius-s-fabrica": [
+45.40667,
+11.8775,
+"site",
+0,
+"Padua, where Vesalius taught and dissected",
+"https://en.wikipedia.org/wiki/University_of_Padua"
+],
+"harvey-s-circulation-of-the-blood": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London, where Harvey practised",
+"https://en.wikipedia.org/wiki/London"
+],
+"antiseptic-surgery": [
+55.8644611,
+-4.2341778,
+"site",
+0,
+"Glasgow Royal Infirmary",
+"https://en.wikipedia.org/wiki/Glasgow_Royal_Infirmary"
+],
+"laws-of-ur-namma": [
+30.9616529,
+46.1051259,
+"site",
+0,
+"Ur, capital of the Third Dynasty",
+"https://en.wikipedia.org/wiki/Ur"
+],
+"twelve-tables": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome, where the tables stood in the Forum",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"tang-code": [
+34.26111,
+108.94222,
+"site",
+0,
+"Chang'an (Xi'an), the Tang capital",
+"https://en.wikipedia.org/wiki/Xi%27an"
+],
+"napoleonic-code": [
+48.8566,
+2.3522,
+"site",
+0,
+"Paris",
+"https://en.wikipedia.org/wiki/Paris"
+],
+"ptolemy-s-geography": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"kangnido-world-map": [
+37.56,
+126.99,
+"site",
+0,
+"Hanseong (Seoul), the Joseon capital",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"waldseemuller-map-names-america": [
+48.28,
+6.95,
+"site",
+0,
+"Saint-Dié, where the map was printed",
+"https://en.wikipedia.org/wiki/Saint-Di%C3%A9-des-Vosges"
+],
+"mercator-s-projection": [
+51.43472,
+6.7625,
+"site",
+0,
+"Duisburg",
+"https://en.wikipedia.org/wiki/Duisburg"
+],
+"harrison-s-marine-chronometer": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London, where Harrison worked",
+"https://en.wikipedia.org/wiki/London"
+],
+"julian-calendar": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"su-song-s-clock-tower": [
+34.795,
+114.345,
+"site",
+0,
+"Kaifeng, the Song capital",
+"https://en.wikipedia.org/wiki/Kaifeng"
+],
+"gregorian-calendar": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"huygens-s-pendulum-clock": [
+52.08,
+4.31,
+"site",
+0,
+"The Hague",
+"https://en.wikipedia.org/wiki/The_Hague"
+],
+"greenwich-chosen-as-prime-meridian": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"sennacherib-s-aqueduct": [
+36.66972,
+43.39361,
+"site",
+0,
+"the aqueduct at Jerwan, north of Nineveh",
+"https://en.wikipedia.org/wiki/Jerwan"
+],
+"aqua-appia": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"dujiangyan": [
+31.00167,
+103.60528,
+"site",
+0,
+"the headworks at Dujiangyan",
+"https://en.wikipedia.org/wiki/Dujiangyan"
+],
+"freetown-founded": [
+8.48444,
+-13.23444,
+"site",
+0,
+"Freetown",
+"https://en.wikipedia.org/wiki/Freetown"
+],
+"great-migration": [
+41.88194,
+-87.62778,
+"site",
+0,
+"Chicago, one of the main destinations",
+"https://en.wikipedia.org/wiki/Chicago"
+],
+"urewe-ironworkers": [
+-1.0,
+33.0,
+"area",
+300,
+"the lands around Lake Victoria (circle)",
+"https://en.wikipedia.org/wiki/Lake_Victoria"
+],
+"first-farmers-south-of-the-limpopo": [
+-25.81361,
+27.87139,
+"site",
+0,
+"Broederstroom, one of the best-known early farming villages",
+"https://en.wikipedia.org/wiki/Broederstroom"
+],
+"chinese-indenture-in-cuba-and-peru": [
+23.13667,
+-82.35889,
+"site",
+0,
+"Havana, the main port of arrival in Cuba",
+"https://en.wikipedia.org/wiki/Havana"
+],
+"sakya-lamas-rule-tibet-for-the-mongols": [
+28.905,
+88.01806,
+"site",
+0,
+"Sakya Monastery",
+"https://en.wikipedia.org/wiki/Sakya_Monastery"
+],
+"fifth-dalai-lama-s-government": [
+29.65778,
+91.11694,
+"site",
+0,
+"the Potala Palace, Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"qing-troops-in-lhasa": [
+29.65778,
+91.11694,
+"site",
+0,
+"Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"tibet-under-the-people-s-republic": [
+29.65778,
+91.11694,
+"site",
+0,
+"Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"argentine-independence": [
+-26.8330556,
+-65.21667,
+"site",
+0,
+"San Miguel de Tucumán, where independence was declared",
+"https://en.wikipedia.org/wiki/San_Miguel_de_Tucum%C3%A1n"
+],
+"conquest-of-the-desert": [
+-39.267,
+-65.683,
+"site",
+0,
+"Choele Choel on the Río Negro, occupied by Roca's army in 1879",
+"https://en.wikipedia.org/wiki/Choele_Choel"
+],
+"mass-migration-to-argentina": [
+-34.60389,
+-58.38139,
+"site",
+0,
+"Buenos Aires, the port of arrival",
+"https://en.wikipedia.org/wiki/Buenos_Aires"
+],
+"chilean-coup": [
+-33.4375,
+-70.65,
+"site",
+0,
+"Santiago, where La Moneda was bombed",
+"https://en.wikipedia.org/wiki/Santiago"
+],
+"jews-expelled-from-spain": [
+37.1775,
+-3.59,
+"site",
+0,
+"the Alhambra, Granada, where the decree was signed",
+"https://en.wikipedia.org/wiki/Alhambra"
+],
+"kairouan-founded": [
+35.67722,
+10.10083,
+"site",
+0,
+"Kairouan",
+"https://en.wikipedia.org/wiki/Kairouan"
+],
+"france-conquers-algeria": [
+36.7325,
+3.08722,
+"site",
+0,
+"Algiers",
+"https://en.wikipedia.org/wiki/Algiers"
+],
+"algerian-independence": [
+36.7325,
+3.08722,
+"site",
+0,
+"Algiers",
+"https://en.wikipedia.org/wiki/Algiers"
+],
+"first-saudi-state": [
+24.73333,
+46.57556,
+"site",
+0,
+"Diriyah",
+"https://en.wikipedia.org/wiki/Diriyah"
+],
+"oil-found-in-saudi-arabia": [
+26.3210972,
+50.1277611,
+"site",
+0,
+"Dammam No. 7, near Dhahran",
+"https://en.wikipedia.org/wiki/Dammam_No._7"
+],
+"liverpool-and-manchester-railway": [
+53.47694,
+-2.25556,
+"site",
+0,
+"Liverpool Road station, Manchester (now the Science and Industry Museum)",
+"https://en.wikipedia.org/wiki/Science_and_Industry_Museum"
+],
+"railways-in-india": [
+19.07611,
+72.8775,
+"site",
+0,
+"Bombay (Mumbai), where the first train left Bori Bunder",
+"https://en.wikipedia.org/wiki/Mumbai"
+],
+"armenia-adopts-christianity": [
+40.17278,
+44.2925,
+"site",
+0,
+"Vagharshapat (Etchmiadzin), seat of the Armenian Church",
+"https://en.wikipedia.org/wiki/Vagharshapat"
+],
+"armenian-alphabet": [
+40.26333,
+44.31472,
+"site",
+0,
+"Oshakan, where Mesrop Mashtots is buried",
+"https://en.wikipedia.org/wiki/Oshakan"
+],
+"armenians-deported-to-new-julfa": [
+32.6363306,
+51.6557083,
+"site",
+0,
+"New Julfa, Isfahan",
+"https://en.wikipedia.org/wiki/New_Julfa"
+],
+"philippine-independence": [
+14.5958,
+120.9772,
+"site",
+0,
+"Manila",
+"https://en.wikipedia.org/wiki/Manila"
+],
+"people-power-revolution": [
+14.5958,
+120.9772,
+"site",
+0,
+"Metro Manila, along EDSA",
+"https://en.wikipedia.org/wiki/Manila"
+],
+"kazakh-khanate": [
+42.9,
+71.367,
+"area",
+150,
+"between the Chu and Talas rivers (circle centred on Taraz)",
+"https://en.wikipedia.org/wiki/Taraz"
+],
+"balboa-reaches-the-pacific": [
+8.417,
+-78.15,
+"area",
+80,
+"the Darién (circle centred on the province)",
+"https://en.wikipedia.org/wiki/Dari%C3%A9n_Province"
+],
+"central-american-independence": [
+14.6417,
+-90.5133,
+"site",
+0,
+"Guatemala City",
+"https://en.wikipedia.org/wiki/Guatemala_City"
+],
+"guatemalan-coup": [
+14.6417,
+-90.5133,
+"site",
+0,
+"Guatemala City",
+"https://en.wikipedia.org/wiki/Guatemala_City"
+],
+"panama-takes-over-the-canal": [
+8.9711,
+-79.5347,
+"site",
+0,
+"Panama City, at the canal's Pacific end",
+"https://en.wikipedia.org/wiki/Panama_City"
+],
+"japan-annexes-korea": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul (Keijō), seat of the governor-general",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"march-first-movement": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"japan-seizes-manchuria": [
+41.8025,
+123.42806,
+"site",
+0,
+"Mukden (Shenyang)",
+"https://en.wikipedia.org/wiki/Shenyang"
+],
+"japan-s-postwar-constitution": [
+35.68972,
+139.69222,
+"site",
+0,
+"Tokyo",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"japan-s-high-growth-era": [
+35.68972,
+139.69222,
+"area",
+40,
+"Japan's industrial belt, centred on Tokyo",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"south-korea-s-june-struggle": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"san-rock-paintings": [
+-29.76528,
+29.12306,
+"area",
+80,
+"the Drakensberg, one of the richest rock-art regions",
+"https://en.wikipedia.org/wiki/Maloti-Drakensberg_Park"
+],
+"khami-capital-of-the-torwa": [
+-20.1432917,
+28.4234361,
+"site",
+0,
+"Khami ruins, near Bulawayo",
+"https://en.wikipedia.org/wiki/Khami"
+],
+"treaty-of-nerchinsk": [
+51.99444,
+116.55556,
+"site",
+0,
+"Nerchinsk",
+"https://en.wikipedia.org/wiki/Nerchinsk"
+],
+"tunguska-explosion": [
+60.90306,
+101.90972,
+"area",
+25,
+"the Tunguska blast area",
+"https://en.wikipedia.org/wiki/Tunguska_event"
+],
+"kolyma-camps": [
+59.567,
+150.8,
+"site",
+0,
+"Magadan, base of the Kolyma camps",
+"https://en.wikipedia.org/wiki/Magadan"
+],
+"siamese-revolution-of-1932": [
+13.7525,
+100.49417,
+"site",
+0,
+"Bangkok",
+"https://en.wikipedia.org/wiki/Bangkok"
+],
+"dien-bien-phu-and-the-geneva-accords": [
+21.383,
+103.017,
+"site",
+0,
+"Dien Bien Phu",
+"https://en.wikipedia.org/wiki/%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7"
+],
+"asean-founded": [
+13.7525,
+100.49417,
+"site",
+0,
+"Bangkok",
+"https://en.wikipedia.org/wiki/Bangkok"
+],
+"oi-moi-reforms": [
+21.0,
+105.85,
+"site",
+0,
+"Hanoi",
+"https://en.wikipedia.org/wiki/Hanoi"
+],
+"persian-constitutional-revolution": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"reza-shah": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"iran-s-oil-nationalised-the-1953-coup": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"iran-iraq-war": [
+30.43944,
+48.18167,
+"area",
+150,
+"the Iran–Iraq border front, centred on Khorramshahr",
+"https://en.wikipedia.org/wiki/Khorramshahr"
+],
+"ethiopian-adal-war": [
+12.0,
+37.25,
+"area",
+60,
+"near Lake Tana, where the war ended at Wayna Daga",
+"https://en.wikipedia.org/wiki/Lake_Tana"
+],
+"italy-invades-ethiopia": [
+9.03583,
+38.7525,
+"site",
+0,
+"Addis Ababa",
+"https://en.wikipedia.org/wiki/Addis_Ababa"
+],
+"eritrean-independence": [
+15.33583,
+38.94111,
+"site",
+0,
+"Asmara",
+"https://en.wikipedia.org/wiki/Asmara"
+],
+"britain-conquers-the-sokoto-caliphate": [
+13.083,
+5.25,
+"site",
+0,
+"Sokoto",
+"https://en.wikipedia.org/wiki/Sokoto"
+],
+"ghana-s-independence": [
+5.55,
+-0.2,
+"site",
+0,
+"Accra",
+"https://en.wikipedia.org/wiki/Accra"
+],
+"nigerian-civil-war": [
+6.5,
+7.5,
+"area",
+150,
+"Biafra, south-eastern Nigeria (circle centred on Enugu, its first capital)",
+"https://en.wikipedia.org/wiki/Enugu"
+],
+"ecowas-founded": [
+6.45611,
+3.39361,
+"site",
+0,
+"Lagos",
+"https://en.wikipedia.org/wiki/Lagos"
+],
+"wollstonecraft-s-vindication-of-the-rights-of-woman": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"seneca-falls-convention": [
+42.90861,
+-76.79806,
+"site",
+0,
+"Seneca Falls, New York",
+"https://en.wikipedia.org/wiki/Seneca_Falls,_New_York"
+],
+"finnish-women-vote-and-stand-for-parliament": [
+60.17083,
+24.9375,
+"site",
+0,
+"Helsinki",
+"https://en.wikipedia.org/wiki/Helsinki"
+],
+"votes-for-women-in-britain": [
+51.50722,
+-0.1275,
+"site",
+0,
+"Westminster, London",
+"https://en.wikipedia.org/wiki/London"
+],
+"19th-amendment": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"saudi-women-vote": [
+24.633,
+46.717,
+"site",
+0,
+"Riyadh",
+"https://en.wikipedia.org/wiki/Riyadh"
+],
+"polio-vaccine-proved": [
+42.28139,
+-83.74833,
+"site",
+0,
+"Ann Arbor, where the results were announced",
+"https://en.wikipedia.org/wiki/Ann_Arbor,_Michigan"
+],
+"combination-therapy-for-hiv": [
+49.26083,
+-123.11389,
+"site",
+0,
+"Vancouver, where the results were presented",
+"https://en.wikipedia.org/wiki/Vancouver"
+],
+"sars-outbreak": [
+23.0214,
+113.1216,
+"site",
+0,
+"Foshan, Guangdong, where the first cases appeared",
+"https://en.wikipedia.org/wiki/Foshan"
+],
+"us-national-origins-quotas": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"windrush-generation": [
+51.46,
+0.345,
+"site",
+0,
+"Tilbury docks, on the Thames",
+"https://en.wikipedia.org/wiki/Port_of_Tilbury"
+],
+"refugee-convention": [
+46.20167,
+6.14694,
+"site",
+0,
+"Geneva",
+"https://en.wikipedia.org/wiki/Geneva"
+],
+"guest-workers-in-west-germany": [
+50.7353,
+7.1022,
+"site",
+0,
+"Bonn, where the agreement with Turkey was signed",
+"https://en.wikipedia.org/wiki/Bonn"
+],
+"hart-celler-act": [
+40.69,
+-74.045,
+"site",
+0,
+"Liberty Island, where the act was signed",
+"https://en.wikipedia.org/wiki/Liberty_Island"
+],
+"quantum-mechanics": [
+51.53389,
+9.93556,
+"site",
+0,
+"Göttingen",
+"https://en.wikipedia.org/wiki/G%C3%B6ttingen"
+],
+"expanding-universe": [
+34.22503,
+-118.05719,
+"site",
+0,
+"Mount Wilson Observatory",
+"https://en.wikipedia.org/wiki/Mount_Wilson_Observatory"
+],
+"higgs-boson-found": [
+46.233,
+6.0556,
+"site",
+0,
+"CERN, near Geneva",
+"https://en.wikipedia.org/wiki/CERN"
+],
+"azusa-street-revival": [
+34.0483797,
+-118.2411076,
+"site",
+0,
+"312 Azusa Street, Los Angeles",
+"https://en.wikipedia.org/wiki/Azusa_Street_Revival"
+],
+"muslim-brotherhood-founded": [
+30.583,
+32.267,
+"site",
+0,
+"Ismailia",
+"https://en.wikipedia.org/wiki/Ismailia"
+],
+"second-vatican-council": [
+41.90222,
+12.45333,
+"site",
+0,
+"St Peter's Basilica, Rome",
+"https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+],
+"sudan-independent-first-civil-war": [
+15.6,
+32.5,
+"site",
+0,
+"Khartoum",
+"https://en.wikipedia.org/wiki/Khartoum"
+],
+"war-in-darfur": [
+13.63056,
+25.35,
+"area",
+350,
+"Darfur (marker at El Fasher)",
+"https://en.wikipedia.org/wiki/El_Fasher"
+],
+"south-sudan-independent": [
+4.8539,
+31.5825,
+"site",
+0,
+"Juba",
+"https://en.wikipedia.org/wiki/Juba"
+],
+"peron-s-argentina": [
+-34.60833,
+-58.37194,
+"site",
+0,
+"Plaza de Mayo, Buenos Aires",
+"https://en.wikipedia.org/wiki/Plaza_de_Mayo"
+],
+"bolivian-national-revolution": [
+-16.49583,
+-68.13333,
+"site",
+0,
+"La Paz",
+"https://en.wikipedia.org/wiki/La_Paz"
+],
+"brazil-s-military-regime": [
+-15.79389,
+-47.88278,
+"site",
+0,
+"Brasília",
+"https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+],
+"argentina-s-last-dictatorship": [
+-34.60833,
+-58.37194,
+"site",
+0,
+"Plaza de Mayo, Buenos Aires",
+"https://en.wikipedia.org/wiki/Plaza_de_Mayo"
+],
+"constitution-of-india": [
+28.6139,
+77.2089,
+"site",
+0,
+"New Delhi",
+"https://en.wikipedia.org/wiki/New_Delhi"
+],
+"bhopal-gas-disaster": [
+23.2799,
+77.4099,
+"site",
+0,
+"the Union Carbide plant, Bhopal",
+"https://en.wikipedia.org/wiki/Bhopal_disaster"
+],
+"india-opens-its-economy": [
+28.6139,
+77.2089,
+"site",
+0,
+"New Delhi",
+"https://en.wikipedia.org/wiki/New_Delhi"
+],
+"cardenas-s-reforms": [
+19.433,
+-99.133,
+"site",
+0,
+"Mexico City",
+"https://en.wikipedia.org/wiki/Mexico_City"
+],
+"tlatelolco-massacre": [
+19.45111,
+-99.13722,
+"site",
+0,
+"Plaza de las Tres Culturas, Tlatelolco",
+"https://en.wikipedia.org/wiki/Plaza_de_las_Tres_Culturas"
+],
+"zapatista-uprising": [
+16.73667,
+-92.63833,
+"site",
+0,
+"San Cristóbal de las Casas",
+"https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
+],
+"pri-loses-the-presidency": [
+19.433,
+-99.133,
+"site",
+0,
+"Mexico City",
+"https://en.wikipedia.org/wiki/Mexico_City"
+],
+"british-nuclear-tests-in-australia-and-the-pacific": [
+-30.15,
+131.583,
+"site",
+0,
+"Maralinga, South Australia",
+"https://en.wikipedia.org/wiki/Maralinga"
+],
+"french-nuclear-tests-in-polynesia": [
+-21.833,
+-138.833,
+"site",
+0,
+"Moruroa atoll",
+"https://en.wikipedia.org/wiki/Moruroa"
+],
+"rainbow-warrior-sunk": [
+-36.84222,
+174.77167,
+"site",
+0,
+"Marsden Wharf, Auckland",
+"https://en.wikipedia.org/wiki/Sinking_of_the_Rainbow_Warrior"
+],
+"comprehensive-test-ban-treaty": [
+40.74944,
+-73.96806,
+"site",
+0,
+"UN Headquarters, New York",
+"https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
 ]
 }

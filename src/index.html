@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A synchronized chart of world history from 10,000 BCE to the present: twelve regional lanes and a worldwide band on one time axis, more than a thousand sourced events, and themed threads linking causes and parallels across regions.">
+<meta property="og:title" content="Synchronized World Timeline">
+<meta property="og:description" content="A synchronized chart of world history from 10,000 BCE to the present: twelve regional lanes and a worldwide band on one time axis, more than a thousand sourced events, and themed threads linking causes and parallels across regions.">
+<meta property="og:type" content="website">
+<script id="boot">(function(){try{var n=navigator,c=n.connection||{},m=n.deviceMemory,h=n.hardwareConcurrency,q=localStorage.getItem("wt.lite");if(q==="1"||(q!=="0"&&((m&&m<=2)||(h&&h<=2)||c.saveData||matchMedia("(prefers-reduced-data: reduce)").matches)))document.documentElement.classList.add("lite");var l=localStorage.getItem("wt.layout");if(l==="down"||(!l&&innerWidth<760))document.documentElement.classList.add("down")}catch(e){}})()</script>
+<title>Synchronized World Timeline</title>
+<meta name="claude:search" content="A synchronoptic chart of world history from 10,000 BCE to the present, with twelve regional lanes on one shared time axis plus a band for worldwide environmental shocks. Select any event to see its date range, how the date is known, numbered scholarly references, and what was happening in other regions at the same time. Also called a parallel timeline, comparative chronology or histomap.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* Plan: a survey-chart look. Cool paper ground, ink text, four pigment colours for event types. Lanes stacked on one smooth, widening time axis; detail panel beside the chart. */
+:root{--hk:100%;--bg:#f1f3f0;--surface:#fbfcfa;--ink:#1a232e;--muted:#566270;--rule:#d3d8d5;--sel:#0c5f80;--c-state:#93323c;--c-tech:#1c6c8a;--c-ideas:#8a6200;--c-env:#2a7848;
+--f-display:"IBM Plex Serif",Georgia,serif;--f-body:"IBM Plex Sans",system-ui,sans-serif;--f-cond:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b}}
+:root[data-theme="dark"]{color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body)}
+a{color:var(--sel)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.wrap{margin:0 auto;padding:0 clamp(12px,1.6vw,36px)}
+h1,h2,h3{text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.head{padding-block:18px 4px;display:flex;flex-wrap:wrap;gap:2px 18px;align-items:baseline}
+.head h1{font:500 25px/1.15 var(--f-display)}
+.head p{margin:0;color:var(--muted);font-size:14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding-block:8px 10px}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group>span:first-child{font:500 12px var(--f-cond);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--surface);border-radius:3px;padding:4px 9px;font:500 13px var(--f-cond);cursor:pointer}
+.chip[aria-pressed="false"]{opacity:.45;text-decoration:line-through}
+.chip:hover{border-color:var(--muted)}
+.chip.go{background:var(--sel);border-color:var(--sel);color:var(--bg);opacity:1;text-decoration:none}
+.chip.go b{font:500 11px var(--f-mono);opacity:.8}
+.find{position:relative;margin-left:auto}
+#q{font:400 13px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:3px;padding:4px 8px;width:230px}
+#qres{position:absolute;top:100%;right:0;z-index:20;margin-top:4px;width:330px;max-width:86vw;background:var(--surface);border:1px solid var(--muted);border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.18);padding:4px}
+#qres button{display:block;width:100%;text-align:left;border:0;background:none;padding:5px 7px;border-radius:2px;cursor:pointer;font-size:13px}
+#qres button:hover{background:color-mix(in srgb,var(--sel) 12%,transparent)}
+#qres b{font-weight:500;display:block}#qres span{font:400 11.5px var(--f-mono);color:var(--muted)}
+#qres .none{padding:6px 8px;font-size:13px;color:var(--muted)}
+.key{display:inline-flex;align-items:center;gap:5px;font:400 12.5px var(--f-cond);color:var(--muted)}
+svg.mk{width:11px;height:11px;flex:none;overflow:visible}
+@media (max-width:700px){.find{margin-left:0}}
+</style>
+<style id="down5">
+/* ===== patch5: phones, slow machines, and the Down layout ===== */
+/* The vignette sits on its own fixed layer, so scrolling the page does not repaint the paper. */
+body{background:var(--grain),var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,transparent 55%,color-mix(in srgb,var(--sepia) 16%,transparent))}
+/* Lite: plain paper, no easing of lane heights. Chosen automatically on low-memory or data-saving devices. */
+html.lite{--grain:none;--wash:none}
+html.lite body{background:var(--bg)}html.lite body::before{display:none}
+html.lite .track,html.lite .rl,html.lite .ev,html.lite .row{transition:none!important}
+.below section{content-visibility:auto;contain-intrinsic-block-size:auto 1200px}
+.refs{content-visibility:auto;contain-intrinsic-block-size:auto 80000px}
+.lay .chip[aria-pressed="false"]{opacity:.62;text-decoration:none}
+.lay .chip[aria-pressed="true"]{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,var(--surface))}
+button,a,input,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+
+/* Across on a phone: a framed chart that scrolls inside itself, so the entry below stays within reach. */
+@media (max-width:760px){
+  html:not(.down) .scroller{max-height:68vh;max-height:68dvh;overflow:auto}
+  html:not(.down) .row.axis{position:sticky;top:0;z-index:6}
+  html:not(.down) .rl{width:76px;font-size:12.5px;padding:6px 4px 6px 9px;line-height:1.1}
+  html:not(.down) .rl .tog{transform:scale(.85)}
+  html:not(.down) .per span{left:82px}
+  .head h1{font-size:28px}
+  .controls{gap:8px 14px}
+}
+
+/* ---------- Down layout ---------- */
+html.down .main>div:first-child>#ovw,html.down .main>div:first-child>#scroller,html.down .main>div:first-child>.legend,html.down .main>div:first-child>.hint{display:none}
+html.down .main.autoing>div:first-child{position:static;padding:0;background:none}
+.vview{position:relative;padding:0 30px 24px 0}
+html.down.sheet .vview{padding-bottom:62vh}
+.vview .vcol,.vview .vcell,.vview .vp,.vview .vln,.vpl label{--hc:color-mix(in srgb,color-mix(in srgb,var(--h,var(--muted)) 74%,var(--sepia)) var(--hk),var(--ink))}
+.vhead{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:46px repeat(var(--n),minmax(0,1fr));gap:4px;align-items:stretch;background:var(--bg);padding:6px 0 5px;border-bottom:3px double var(--ink)}
+html:not(.lite) .vhead{background:var(--grain),var(--bg)}
+.vreg{border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);background:var(--surface);border-radius:2px;font:600 12.5px/1.05 var(--f-sc);letter-spacing:.03em;padding:4px 2px;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.vreg span{font-size:10px}
+.vcol{border-top:4px solid var(--hc);background:color-mix(in srgb,var(--hc) 9%,var(--surface));padding:4px 5px 4px;min-width:0}
+.vcol b{display:block;font:600 14.5px/1.08 var(--f-display);overflow-wrap:anywhere}
+.vcol.merged{border-top-color:var(--ink)}.vcol small{display:block;font:italic 12px var(--f-body);color:var(--muted)}
+.vr{display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 4px;border-bottom:1px solid color-mix(in srgb,var(--rule) 80%,transparent)}
+.vy{align-self:start;position:sticky;top:48px;border:0;background:none;padding:6px 2px 4px 0;text-align:right;font:600 14px/1 var(--f-display);color:var(--ink);cursor:pointer;font-variant-numeric:lining-nums}
+.vy small{display:block;font:600 10px var(--f-sc);letter-spacing:.05em;color:var(--muted);text-transform:lowercase;font-variant-caps:all-small-caps;margin-top:1px}
+@media (hover:hover){.vy:hover{color:var(--sel)}}
+.vcells{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 4px;padding:3px 0}
+.vg{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;margin:1px 0 3px}
+.vcell{min-width:0;background:color-mix(in srgb,var(--hc) 7%,transparent);padding:1px 2px 2px;border-radius:2px}
+.vc{display:block;width:100%;text-align:left;background:none;border:0;padding:5px 4px 5px 4px;margin:1px 0;font:500 14px/1.17 var(--f-body);color:var(--ink);border-radius:3px;cursor:pointer;position:relative;transition:background-color .18s}
+.vc .vm{display:inline-block;margin-right:4px;vertical-align:-1px;line-height:0}.vc .vm svg.mk{width:11px;height:11px}
+.vc .vt{display:block;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.vc .vd{display:block;font:400 12px/1.25 var(--f-body);color:var(--muted);margin-top:2px;font-variant-numeric:lining-nums}
+.vc .lo{font-style:normal;color:var(--c-ideas);font-size:10px;margin-left:3px;vertical-align:2px}
+.vc .stp{display:inline-block;min-width:17px;height:17px;border-radius:9px;background:var(--sel);color:var(--surface);font:600 11px/17px var(--f-body);text-align:center;margin-right:4px;vertical-align:1px;font-variant-numeric:lining-nums}
+.vc:active{background:color-mix(in srgb,var(--sel) 14%,transparent)}
+@media (hover:hover){.vc:hover .vt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}}
+.vc[aria-pressed="true"]{background:var(--sel);color:var(--surface)}
+.vc[aria-pressed="true"] .vd,.vc[aria-pressed="true"] .vm,.vc[aria-pressed="true"] .lo,.vc[aria-pressed="true"] .wl,.vc[aria-pressed="true"] .vln{color:inherit;opacity:.9}
+.vc[aria-pressed="true"] .stp{background:var(--surface);color:var(--sel)}
+.vc.arrive{animation:vflash 1.2s ease-out}
+@keyframes vflash{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sel) 55%,transparent)}100%{box-shadow:0 0 0 12px color-mix(in srgb,var(--sel) 0%,transparent)}}
+.vw{background:color-mix(in srgb,var(--c-env) 9%,transparent);border-left:3px solid var(--c-env);border-radius:0 3px 3px 0}
+
+.wl,.vln{font:600 11.5px var(--f-sc);letter-spacing:.05em;text-transform:lowercase;font-variant-caps:all-small-caps}
+.wl{color:var(--c-env)}.vln{color:var(--hc)}
+.vp{display:block;width:100%;text-align:left;border:0;border-top:1.5px solid var(--hc);background:none;padding:3px 4px 2px;margin:3px 0 1px;font:600 12.5px/1.15 var(--f-sc);letter-spacing:.03em;color:var(--hc);cursor:pointer;overflow-wrap:anywhere}
+.vp i{display:block;font:italic 400 11px var(--f-body);color:var(--muted);letter-spacing:0}
+.vp[aria-pressed="true"]{background:color-mix(in srgb,var(--hc) 16%,transparent)}
+.vgap .vy{cursor:default;color:var(--muted)}
+.vgl{font:italic 13px/1.3 var(--f-body);color:var(--muted);padding:7px 6px;border-left:1px dashed var(--rule);margin:2px 0}
+.vstep{font:italic 13px var(--f-body);color:var(--muted);text-align:center;padding:9px 0 5px;border-bottom:1px solid color-mix(in srgb,var(--rule) 80%,transparent)}
+.vnote{font:14px/1.35 var(--f-body);background:var(--surface);border:1px solid var(--rule);border-left:3px solid var(--sel);padding:6px 9px;margin:6px 0}
+.vnote .lk,.vnote button{font:inherit;color:var(--sel);text-decoration:underline;background:none;border:0;padding:0;cursor:pointer}
+.vrail{position:fixed;top:96px;bottom:84px;width:28px;z-index:6;touch-action:none;border-left:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.vrail button{position:absolute;top:var(--p);left:3px;transform:translateY(-50%);border:0;background:var(--bg);padding:1px 0;font:600 10.5px/1 var(--f-display);color:var(--muted);cursor:pointer;font-variant-numeric:lining-nums;width:26px;text-align:left}
+.vrail button small{display:block;font:600 8.5px var(--f-sc);text-transform:lowercase;font-variant-caps:all-small-caps}
+html.sheet .vrail{opacity:0;pointer-events:none}
+.vrail{transition:opacity .25s}
+@media (max-height:520px){.vrail{display:none}}
+.vpick{position:fixed;inset:0;z-index:60;background:color-mix(in srgb,#000 38%,transparent);display:flex;align-items:flex-end;justify-content:center}
+.vpick[hidden]{display:none}
+.vpin{background:var(--surface);border:1px solid var(--ink);width:100%;max-width:540px;max-height:86vh;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bottom));border-radius:12px 12px 0 0;animation:vup .28s cubic-bezier(.2,.8,.25,1)}
+@media (min-width:700px){.vpick{align-items:center}.vpin{border-radius:4px}}
+@keyframes vup{from{transform:translateY(40px);opacity:.4}}
+.vpin p{font-size:14px;color:var(--muted);margin:4px 0 10px}
+.vpl{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.vpl label,.vmg{display:flex;gap:8px;align-items:center;padding:8px 9px;font:500 15px/1.15 var(--f-body);cursor:pointer}
+.vpl label{border-left:4px solid var(--hc);background:color-mix(in srgb,var(--hc) 8%,var(--surface))}
+.vmg{margin-top:8px;border:1px solid var(--rule)}
+.vpl input,.vmg input{width:18px;height:18px;accent-color:var(--sel);flex:none}
+.vsm{font-size:13px!important}
+/* the sheet: entries slide up from the bottom on narrow screens */
+@media (max-width:980px){
+  html.down .panel{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:40;margin:0;max-height:none;height:62vh;height:62dvh;overflow-y:auto;overscroll-behavior:contain;transform:translateY(calc(100% + 30px));visibility:hidden;transition:transform .36s cubic-bezier(.2,.8,.25,1),visibility 0s linear .36s;border-radius:12px 12px 0 0;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 22px rgba(0,0,0,.18)}
+  html.down .panel.open{transform:none;visibility:visible;transition:transform .36s cubic-bezier(.2,.8,.25,1)}
+  html.down .panel.drag{transition:none}
+  html.down .panel .fig svg{max-height:84px}
+  html.down .panel .bars{top:34px}
+  .grab{position:sticky;top:0;z-index:8;height:34px;margin:-1px -1px 0;display:flex;align-items:center;justify-content:center;background:var(--surface);border-bottom:1px solid var(--rule);touch-action:none;cursor:grab}
+  .grab .gh{width:44px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+  .grab .sx{position:absolute;right:6px;top:2px;width:30px;height:30px;border:0;background:none;font:400 24px/1 var(--f-body);color:var(--muted);cursor:pointer}
+}
+@media (min-width:981px){.grab{display:none}}
+.peek{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:35;max-width:86vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--ink);color:var(--surface);border:0;border-radius:22px;padding:9px 18px;font:500 15px var(--f-body);box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;animation:vup .25s ease-out}
+.peek[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){html.down .panel,html.down .panel.open{transition:none}}
+
+.vview.tight .vc{font-size:13.5px;padding:4px 3px}.vview.tight .vc .vd{font-size:11.5px}.vview.tight .vcol b{font-size:13.5px}.vview.tight .vp{font-size:12px}
+.vview.tight .vcells,.vview.tight .vhead{gap:0 3px}
+@media (max-width:980px){
+  html.down .panel .abar>.trow:nth-of-type(3),html.down .panel .tbar .tstep{display:none}
+  html.down .main.autoing .panel{height:70vh;height:70dvh}
+}
+
+</style>
+<header class="wrap head">
+  <h1>Synchronized World Timeline</h1>
+  <p>Twelve regions and a band for worldwide shocks on one time axis, 10,000 BCE to the present. <span id="counts"></span></p>
+</header>
+<div class="wrap controls">
+  <div class="group"><button class="chip go" id="autoBtn" type="button" aria-pressed="false">▶ Auto tour</button><button class="chip go" id="threadBtn" type="button">Threads <b id="threadN"></b></button><!-- MAP-LINK: remove this anchor and the "seeMap" pill to drop the map view --><a class="chip" id="mapLink" href="map.html">Map view</a></div>
+  <div class="group lay" role="group" aria-label="Layout"><span>Layout</span><button class="chip" type="button" data-layout="across" aria-pressed="true" title="Time runs left to right; every region is a lane">Across</button><button class="chip" type="button" data-layout="down" aria-pressed="false" title="Time runs down the page; a few regions side by side. Suits phones">Down</button></div>
+  <div class="group zm" role="group" aria-label="Zoom"><span>Zoom</span><button class="chip" type="button" id="zOut" data-zoom="out" aria-label="Zoom out" title="Zoom out ( - )">−</button><span id="zLab" class="zlab" aria-live="polite">1×</span><button class="chip" type="button" id="zIn" data-zoom="in" aria-label="Zoom in" title="Zoom in ( + )">+</button><button class="chip" type="button" data-zoom="all" title="Fit all 12,000 years in the window">All</button><button class="chip" type="button" data-zoom="one" title="Back to the normal scale ( 0 )">Reset</button></div>
+  <div class="group" id="typeChips"><span>Show</span></div>
+  <div class="group find"><span>Find</span><input id="q" type="search" placeholder="Event, thread, place or word" autocomplete="off" aria-label="Find an event or a thread"><div id="qres" hidden></div></div>
+</div>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:18px;align-items:start;padding-bottom:28px}
+.scroller{overflow-x:auto;border:1px solid var(--rule);background:var(--surface);border-radius:4px;scrollbar-gutter:stable}
+.chart{position:relative;width:max-content}
+.row{display:flex;position:relative;z-index:1;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row,.panel,.ovw g{--hc:color-mix(in srgb,var(--h,var(--muted)) var(--hk),var(--ink))}
+.rl{position:sticky;left:0;z-index:4;flex:none;width:112px;padding:8px 8px 8px 10px;background:var(--surface);border-right:1px solid var(--rule);border-left:5px solid var(--hc);font:600 13px/1.2 var(--f-cond);overflow:hidden}
+.row:not(.tall):not(.axis) .rl small.sub{display:none}
+.rl small{display:block;font-weight:400;color:var(--muted);margin-top:3px;font-size:11.5px;line-height:1.25}
+.track{position:relative;flex:none;overflow-y:clip;background:color-mix(in srgb,var(--hc) 7%,transparent)}
+.axis .track{height:46px;background:var(--surface)}
+.axis .rl{border-left-color:transparent}
+@media (min-width:981px){.scroller{max-height:calc(100vh - 96px);overflow:auto}.row.axis{position:sticky;top:0;z-index:6;box-shadow:0 1px 0 var(--rule)}}
+.tick{position:absolute;top:0;font:400 11px var(--f-mono);color:var(--muted);padding:5px 0 0 4px;white-space:nowrap;border-left:1px solid var(--rule);height:100%}
+.segcap{position:absolute;bottom:3px;font:400 10.5px var(--f-cond);color:var(--muted);padding-left:4px;white-space:nowrap}
+.overlay{position:absolute;top:0;bottom:0;z-index:0;pointer-events:none}
+.overlay .gl{position:absolute;top:0;bottom:0;width:1px;background:var(--rule);opacity:.6}
+.overlay .seg{position:absolute;top:0;bottom:0}
+.overlay .seg.alt{background:var(--ink);opacity:.025}
+.overlay .shock{position:absolute;top:0;bottom:0;border-left:1px dashed var(--c-env);background:var(--c-env);background-clip:padding-box;opacity:.16}
+.overlay .shock.long{background:none;border-right:1px dashed var(--c-env);opacity:.3}
+.overlay .selband{position:absolute;top:0;bottom:0;background:var(--sel);opacity:.1;border-left:1px solid var(--sel);min-width:1px}
+.overlay .cross{position:absolute;top:0;bottom:0;width:1px;background:var(--ink);opacity:.55;display:none}
+.readout{position:absolute;top:26px;transform:translateX(6px);font:500 11px var(--f-mono);background:var(--ink);color:var(--bg);padding:1px 5px;border-radius:2px;white-space:nowrap;display:none;z-index:2}
+.ev{position:absolute;height:30px;padding:0;border:0;background:none;text-align:left;cursor:pointer;display:block}
+.ev .lbl{display:flex;align-items:center;gap:4px;height:18px;font:500 12.5px/18px var(--f-cond);white-space:nowrap;border-radius:2px;padding-right:4px}
+.ev .bar{display:block;height:5px;margin:2px 0 0 5px;border:1.5px solid currentColor;border-radius:1px}
+.ev .stem{display:block;width:1px;height:7px;margin-left:5px;background:currentColor;opacity:.6}
+.ev.c-A .bar{background:currentColor}
+.ev.c-B .bar{background:color-mix(in srgb,currentColor 30%,transparent)}
+.ev .lbl span{color:var(--ink)}
+.ev:hover .lbl span{text-decoration:underline}
+.ev[aria-pressed="true"] .lbl{background:var(--sel)}
+.ev[aria-pressed="true"] .lbl span{color:var(--bg)}
+.ev[aria-pressed="true"] .lbl svg{color:var(--bg)}
+.t-state{color:var(--c-state)}.t-tech{color:var(--c-tech)}.t-ideas{color:var(--c-ideas)}.t-env{color:var(--c-env)}
+.rib{position:absolute;left:0;top:0;right:0;height:17px}
+.per{position:absolute;top:0;height:17px;border:0;border-right:1px solid var(--surface);padding:0;font:500 10.5px/17px var(--f-cond);color:var(--ink);background:color-mix(in srgb,var(--hc) 24%,var(--surface));overflow:clip;white-space:nowrap;text-align:left;cursor:pointer}
+.per:nth-child(even){background:color-mix(in srgb,var(--hc) 13%,var(--surface))}
+.per span{position:sticky;left:122px;display:inline-block;padding:0 5px}
+.per:hover{color:var(--sel)}
+.per[aria-pressed="true"]{outline:2px solid var(--sel);outline-offset:-2px}
+.tog{float:right;width:18px;height:18px;line-height:14px;padding:0;border:1px solid var(--rule);border-radius:2px;background:var(--surface);color:var(--muted);cursor:pointer;font:500 13px var(--f-mono)}
+.tog:hover{border-color:var(--muted);color:var(--ink)}
+#conn{position:absolute;left:0;top:0;overflow:visible}
+#conn path{fill:none;stroke:var(--sel);stroke-width:1.6;opacity:.75}
+#conn circle{fill:var(--sel)}
+#conn path.gP{stroke-dasharray:7 4}
+#conn path.gS{stroke-dasharray:1.5 5;stroke-linecap:round;stroke-width:2}
+#conn path.gX{stroke-dasharray:2 7;opacity:.45}
+#axisTrack{cursor:crosshair}
+.xs{border-left:3px solid var(--h);padding-left:10px}
+.xs .lab{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.xs .lab button{font:inherit;letter-spacing:0;text-transform:none}
+#conn path.th{stroke-width:2.6;opacity:.95}
+.chart.threading .ev:not(.inth){opacity:.3}
+.chart.threading .ev:not(.inth):hover,.chart.threading .ev:not(.inth):focus-visible,.chart.threading .ev[aria-pressed="true"],.chart.threading .ev.linked{opacity:1}
+.stp{flex:none;min-width:15px;height:15px;border-radius:8px;background:var(--sel);color:var(--bg);font:500 10px/15px var(--f-mono);text-align:center;padding:0 3px}
+.ev[aria-pressed="true"] .stp{background:var(--bg);color:var(--sel)}
+.ovw{position:relative;height:66px;margin-bottom:8px;border:1px solid var(--rule);border-radius:4px;background:var(--surface);overflow:hidden;cursor:pointer;touch-action:none;user-select:none}
+.ovw svg{display:block;position:absolute;left:0;top:2px;pointer-events:none}
+.ovw g rect{fill:var(--hc);opacity:.75}
+.ovw.th g rect{opacity:.28}
+.ovw .sg{fill:var(--ink);opacity:.04}
+.ovw .tp{fill:none;stroke:var(--sel);stroke-width:1.4;stroke-linejoin:round}
+.ovw circle{fill:var(--surface);stroke:var(--sel);stroke-width:1.4}
+.ovw circle.cur{fill:var(--sel);stroke:var(--surface)}
+.ot{position:absolute;bottom:0;height:20px;border:0;border-left:1px solid var(--rule);background:none;padding:0 4px;font:400 10.5px/20px var(--f-mono);color:var(--muted);cursor:pointer;white-space:nowrap}
+.ot:hover{color:var(--sel)}
+.ovwin{position:absolute;top:0;bottom:0;border:1.5px solid var(--sel);background:color-mix(in srgb,var(--sel) 9%,transparent);border-radius:3px;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:8px 2px 0}
+.legend .lg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.legend b{font:500 12px var(--f-cond);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.legend svg.ln{width:26px;height:8px;flex:none;color:var(--sel)}
+.legend svg.ln.sh{color:var(--c-env)}
+.ev.linked .lbl{outline:1.5px solid var(--sel);outline-offset:1px}
+.hint{font:400 12.5px var(--f-cond);color:var(--muted);padding:6px 2px 0;max-width:110ch}
+</style>
+<div class="wrap main">
+  <div>
+    <div class="ovw" id="ovw" aria-label="Overview of the whole time span. Click or drag to move the chart." title="The whole span at a glance. Click or drag to move the chart."></div>
+    <div class="scroller" id="scroller" tabindex="0" aria-label="Timeline chart, scrolls sideways">
+      <div class="chart" id="chart"></div>
+    </div>
+    <div class="legend">
+      <span class="lg"><b>Date</b>
+        <span class="key"><svg class="mk" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.6" fill="currentColor" stroke="currentColor" stroke-width="1.5"/></svg>fixed to the year</span>
+        <span class="key"><svg class="mk" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.6" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.5"/></svg>within decades</span>
+        <span class="key"><svg class="mk" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>a century or more, or disputed</span></span>
+      <span class="lg"><b>Connection</b>
+        <span class="key"><svg class="ln" viewBox="0 0 26 8"><path d="M1 4h24" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>documented</span>
+        <span class="key"><svg class="ln" viewBox="0 0 26 8"><path d="M1 4h24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="7 4"/></svg>proposed</span>
+        <span class="key"><svg class="ln" viewBox="0 0 26 8"><path d="M1 4h24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1.5 5"/></svg>speculative</span>
+        <span class="key"><svg class="ln" viewBox="0 0 26 8"><path d="M1 4h24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2 7" opacity=".55"/></svg>parallel only</span></span>
+      <span class="lg"><span class="key"><svg class="ln sh" viewBox="0 0 26 8"><path d="M13 0v8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 2"/></svg>worldwide shock</span><span class="key"><span style="color:var(--c-ideas);font-size:11px">✦</span>has a story, legend or quote attached</span></span>
+    </div>
+    <div class="hint">Scroll sideways to move through time, or drag the strip above the chart. Zoom with the buttons, with + and −, by pinching, or by holding Ctrl (⌘ on a Mac) while you scroll; double-click an empty spot to zoom in there. Bars show how long something lasted and small marks show single moments. Every bar is named. The small marks get their titles as there is room, the best-connected events first; hover over any mark to see its name. Each lane grows and shrinks to fit the events in view, so every region stays on screen where the record is thin. The scale widens toward the present. Click the year scale for a cross-section of every lane at that date. With a thread open, the left and right arrow keys step through it. Stepping through a thread or following a connection travels along the line between the two events. The auto tour moves through threads, chains of connections and single events on its own and scrolls each entry at reading pace; the space bar pauses it.</div>
+  <div class="vview" id="vview" hidden></div>
+</div>
+
+<style>
+.panel{position:sticky;top:12px;max-height:calc(100vh - 24px);scrollbar-gutter:stable;overflow:auto;border:1px solid var(--rule);background:var(--surface);border-radius:4px}
+.pbody{padding:14px 16px 18px;display:grid;gap:12px}
+.panel h2{font:500 21px/1.2 var(--f-display)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font:500 12px var(--f-cond)}
+.pill{border:1px solid currentColor;border-radius:2px;padding:1px 6px;display:inline-flex;gap:5px;align-items:center}
+.pill.lane{color:var(--hc)}
+.fig{margin:0;background:color-mix(in srgb,var(--hc) 13%,var(--surface));border-bottom:1px solid var(--rule)}
+.fig svg{display:block;width:100%;height:auto}
+.fig .ia{fill:var(--hc)}.fig .ib{fill:color-mix(in srgb,var(--hc) 45%,var(--surface))}.fig .ig{fill:color-mix(in srgb,var(--hc) 26%,var(--surface))}.fig .ik{fill:var(--ink)}.fig .iw{fill:var(--surface)}
+.fig .il{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.when{font:500 14px/1.4 var(--f-mono);font-variant-numeric:tabular-nums}
+.panel p{margin:0}
+.lab{font:600 11.5px var(--f-cond);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.cites{margin:0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;line-height:1.4}
+.cites li{display:grid;grid-template-columns:40px 1fr;gap:4px}
+.cites a.n{font:500 12px var(--f-mono);text-decoration:none}
+.else{margin:0;padding:0;list-style:none;display:grid;gap:2px}
+.else button{width:100%;display:grid;grid-template-columns:96px 1fr;gap:8px;text-align:left;border:0;background:none;padding:4px 4px;border-radius:2px;cursor:pointer;font-size:13px;line-height:1.35}
+.else button:hover{background:color-mix(in srgb,var(--sel) 12%,transparent)}
+.else .ln{font:500 12px var(--f-cond);color:var(--muted)}
+.else .why{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.gr{font:600 10.5px var(--f-cond);letter-spacing:.04em;text-transform:uppercase;border:1px solid currentColor;border-radius:2px;padding:0 4px;margin-right:2px;white-space:nowrap}
+.gr.gD{color:var(--c-env)}.gr.gP{color:var(--c-ideas)}.gr.gS{color:var(--c-state)}.gr.gX{color:var(--muted)}
+.why a.n{font:500 11px var(--f-mono);text-decoration:none}
+.perlink{background:none;cursor:pointer;font:inherit}
+.perlink:hover{background:color-mix(in srgb,var(--hc) 14%,transparent)}
+.else .dt,.nextb .dt{display:block;font:400 11.5px var(--f-mono);color:var(--muted)}
+.intro{font-size:14px;color:var(--muted)}
+.bars{position:sticky;top:0;z-index:3;background:var(--surface)}
+.tbar{border-bottom:1px solid var(--rule);border-left:4px solid var(--sel);padding:9px 12px 9px 12px;display:grid;gap:7px}
+.tbar .trow{display:flex;align-items:center;gap:8px}
+.tbar .lab{margin:0}
+.tbar .tt{font:600 14px/1.2 var(--f-cond);flex:1;min-width:0}
+.tbar .x{flex:none;width:22px;height:22px;border:1px solid var(--rule);border-radius:3px;background:var(--surface);color:var(--muted);cursor:pointer;font:500 15px/18px var(--f-mono);padding:0}
+.tbar .x:hover,.nb:hover:not(:disabled){border-color:var(--muted);color:var(--ink)}
+.nb{flex:none;border:1px solid var(--rule);background:var(--surface);border-radius:3px;padding:3px 9px;font:500 12.5px var(--f-cond);cursor:pointer;white-space:nowrap}
+.nb:disabled{opacity:.4;cursor:default}
+.dots{flex:1;display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.dot{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--sel);background:none;padding:0;cursor:pointer}
+.dot.done{background:color-mix(in srgb,var(--sel) 40%,transparent)}
+.dot.on{background:var(--sel);box-shadow:0 0 0 2.5px color-mix(in srgb,var(--sel) 28%,transparent)}
+.tstep{font:400 12px var(--f-mono);color:var(--muted)}
+.back,.lk{border:0;background:none;padding:0;color:var(--sel);text-decoration:underline;cursor:pointer;font:500 13px var(--f-cond);text-align:left}
+.via{border-left:3px solid var(--sel);padding:1px 0 2px 10px;font-size:13.5px;line-height:1.45}
+.via p{color:var(--ink)}
+.via a.n{font:500 11px var(--f-mono);text-decoration:none}
+.nextb{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid var(--sel);background:color-mix(in srgb,var(--sel) 8%,var(--surface));border-radius:4px;padding:8px 10px;cursor:pointer;font-size:13.5px;line-height:1.35}
+.nextb:hover{background:color-mix(in srgb,var(--sel) 16%,var(--surface))}
+.nextb .ln{font:500 12px var(--f-cond);color:var(--muted)}
+.nextb .ar{font:500 18px var(--f-mono);color:var(--sel)}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:1px}
+.tlist button{display:grid;grid-template-columns:1fr auto;gap:3px 8px;width:100%;text-align:left;border:0;background:none;padding:6px 6px 8px;border-radius:3px;cursor:pointer}
+.tlist button:hover,.tlist button[aria-current="true"]{background:color-mix(in srgb,var(--sel) 11%,transparent)}
+.tn{font:500 14px/1.25 var(--f-cond)}
+.tm{font:400 11px var(--f-mono);color:var(--muted);align-self:center;white-space:nowrap}
+.spark{grid-column:1/-1;position:relative;height:7px;background:linear-gradient(var(--rule),var(--rule)) center/100% 1px no-repeat}
+.spark i{position:absolute;top:0;width:3px;height:7px;margin-left:-1px;border-radius:1px;background:color-mix(in srgb,var(--h) var(--hk),var(--ink))}
+.spark i.run{height:1px;top:3px;margin:0;border-radius:0;background:var(--muted)}
+.steps button{grid-template-columns:22px 1fr}
+.steps button[aria-current="true"]{background:color-mix(in srgb,var(--sel) 14%,transparent)}
+.tchip{cursor:pointer;background:none;font:inherit;color:var(--sel)}
+.tchip span{color:var(--muted);font-weight:400}
+.tchip:hover{background:color-mix(in srgb,var(--sel) 12%,transparent)}
+.lore{border:1px dashed color-mix(in srgb,var(--c-ideas) 60%,var(--rule));border-radius:4px;padding:9px 11px 10px;background:color-mix(in srgb,var(--c-ideas) 6%,var(--surface));display:grid;gap:7px;font-size:13.5px;line-height:1.45}
+.lore .lab{margin:0;color:var(--c-ideas)}
+.lore .lab span{font-weight:400;font-style:italic;letter-spacing:0;text-transform:none;color:var(--muted);margin-left:4px}
+.lore a.n{font:500 11px var(--f-mono);text-decoration:none}
+.qt q{font-family:var(--f-serif,Georgia,serif);font-size:15px;font-style:italic;quotes:"\201C" "\201D"}
+.qt .by{display:block;margin-top:3px;font-size:12.5px;color:var(--ink)}
+.qt .by::before{content:"\2014\00a0"}
+.qt .qn{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+.qt .qv{display:block;margin-top:3px;font:500 11px var(--f-cond);letter-spacing:.02em;color:var(--muted)}
+.qt .qv::before{content:"\25CB\00a0"}
+.qt .qv.qc{color:var(--c-env)}.qt .qv.qc::before{content:"\2713\00a0"}
+.qt .qv.qp::before{content:"\25D0\00a0"}
+.srcchk .how{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
+.srcs{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13px;line-height:1.4}
+.srcs b{font:600 10.5px var(--f-cond);letter-spacing:.04em;text-transform:uppercase;border:1px solid currentColor;border-radius:2px;padding:0 4px;margin-right:2px;white-space:nowrap}
+.srcs .vs b{color:var(--c-env)}.srcs .vp b{color:var(--c-tech)}.srcs .vu b{color:var(--muted)}.srcs .vf b{color:var(--c-state)}
+.srcs a.n{font:500 11px var(--f-mono);text-decoration:none}
+.kt{font:600 10.5px var(--f-cond);letter-spacing:.04em;text-transform:uppercase;border:1px dashed currentColor;border-radius:2px;padding:0 4px;margin-right:2px;color:var(--c-ideas);white-space:nowrap}
+.ev .lo{font-style:normal;font-size:9px;line-height:18px;color:var(--c-ideas);margin-left:1px}
+.ev[aria-pressed="true"] .lo{color:var(--bg)}
+.abar{border-bottom:1px solid var(--rule);border-left:4px solid var(--ink);padding:9px 12px 0;display:grid;gap:7px;background:color-mix(in srgb,var(--ink) 5%,var(--surface))}
+.abar .trow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.abar .lab{margin:0}
+.abar .ast{flex:1;min-width:0;font:600 14px/1.2 var(--f-cond)}
+.abar .x{flex:none;width:22px;height:22px;border:1px solid var(--rule);border-radius:3px;background:var(--surface);color:var(--muted);cursor:pointer;font:500 15px/18px var(--f-mono);padding:0}
+.abar .x:hover{border-color:var(--muted);color:var(--ink)}
+.abar .spd{margin-left:auto;display:flex;gap:5px;align-items:center;font:500 12px var(--f-cond);color:var(--muted)}
+.abar select{font:500 12.5px var(--f-cond);border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;padding:2px 4px}
+.chip.sm{padding:1px 7px;font-size:12px}
+.pbar{height:3px;margin:1px -12px 0 -16px;background:var(--rule)}
+.pbar i{display:block;height:100%;width:var(--from,0%);background:var(--ink)}
+@keyframes prog{from{width:var(--from,0%)}to{width:100%}}
+.cta{border:1px solid var(--rule);border-radius:4px;padding:12px 12px 13px;display:grid;gap:8px;background:color-mix(in srgb,var(--sel) 6%,var(--surface))}
+.big{justify-self:start;font:600 15px var(--f-cond);border:0;border-radius:4px;padding:9px 16px;background:var(--sel);color:var(--bg);cursor:pointer}
+.big:hover{filter:brightness(1.1)}
+@media (max-width:980px){.main.autoing>div:first-child{position:sticky;top:0;z-index:8;background:var(--bg);padding:6px 0}.main.autoing .scroller{max-height:38vh;overflow:auto}.main.autoing .row.axis{position:sticky;top:0;z-index:6}.main.autoing .legend,.main.autoing .hint,.main.autoing .fig{display:none}}
+@media (min-width:1800px){.main{grid-template-columns:minmax(0,1fr) 420px;gap:22px}}
+@media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.rl{width:86px;font-size:12px}.rl small{display:none}}
+</style>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+<button class="peek" id="peek" type="button" hidden></button>
+</div>
+
+<style>
+.below{border-top:1px solid var(--rule);padding-block:26px 48px;display:grid;gap:30px}
+.below h2{font:500 21px/1.2 var(--f-display);margin-bottom:10px}
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px 30px}
+.method h3{font:600 14px var(--f-cond);letter-spacing:.03em;margin-bottom:4px}
+.method p{margin:0;font-size:14px;color:var(--muted)}
+.method strong{color:var(--ink);font-weight:500}
+ol.refs{margin:0;padding:0;list-style:none;columns:2 420px;column-gap:34px;font-size:13.5px;line-height:1.45}
+ol.refs li{break-inside:avoid;display:grid;grid-template-columns:44px 1fr;gap:4px;padding:4px 0;scroll-margin-top:12px}
+ol.refs li:target{background:color-mix(in srgb,var(--sel) 14%,transparent)}
+ol.refs .n{font:500 12px/1.6 var(--f-mono);color:var(--muted)}
+.chk.loc{color:var(--c-ideas)}
+.chk{font:500 11px var(--f-cond);color:var(--c-env);border:1px solid currentColor;border-radius:2px;padding:0 4px;white-space:nowrap}
+</style>
+<div class="wrap below">
+  <section>
+    <h2>How to read this chart</h2>
+    <div class="method">
+      <div><h3>What gets a place</h3><p>An event is included when it changed how a whole region was organised, fed, governed or understood, and when a <strong>specific published source</strong> supports its date. Four kinds are shown: states and peoples, firsts and technologies, religion and ideas, and environmental shocks.</p></div>
+      <div><h3>Certainty grades</h3><p><strong>Fixed</strong> means tied to a year by contemporary records, an astronomical observation, or annual ice and tree-ring layers. <strong>Within decades</strong> covers modelled radiocarbon ranges and well-bounded reigns. <strong>A century or more</strong> covers archaeological horizons and dates scholars still dispute. The grade is my judgement of the cited literature.</p></div>
+      <div><h3>Date conventions</h3><p>BCE and CE, with no year zero. Radiocarbon dates are calibrated calendar years. Early Mesopotamian reigns follow the middle chronology. Maya dates use the standard correlation of the Long Count with the European calendar.</p></div>
+      <div><h3>No single yardstick</h3><p>Nineteenth-century charts hung every culture on one scriptural chronology. Here each lane is dated from its own evidence, and the lanes meet only where independent dating says they do.</p></div>
+      <div><h3>Period bands</h3><p>The strip at the top of each lane gives the <strong>conventional period names</strong> used by specialists for that region, taken from the survey works cited when you select one. They are labels of convenience. Boundaries vary between authors, and one name rarely fits a whole lane.</p></div>
+      <div><h3>Bars, marks and zoom</h3><p>Anything that lasted is a <strong>bar</strong> running from its start to its end: solid when the dates are fixed, paler when they are known to within decades, dashed when they are known only to a century or more. A single moment is a small <strong>mark</strong>. A title is shown inside its bar or beside its mark when there is room. Every bar carries its title. Where single moments crowd together, the ones with the most threads and connections get their titles first and the rest wait as bare marks; hover over one, or zoom in, to read it. Zooming out past a point switches to a compact view that shows mainly how busy each age was, and there short bars lose their titles too.</p></div>
+      <div><h3>Threads</h3><p>A thread is a chain of events that tells one story across lanes and centuries: a region from its first villages to the present, a crop or a metal, an idea, a disease. Choosing one fades the rest of the chart, numbers its steps and lets you walk it one step at a time, with a note at each step saying how the last one led to it. Every thread has at least six steps, and each step keeps the grade of its own connection, so a thread is only as strong as its weakest link. Some steps are marked as parallels or as sequence only: the events belong to the same story, and nothing is claimed to have caused anything. Many events belong to no thread and a few have no connections at all. That is deliberate, since a link is drawn only where a source supports one.</p></div>
+      <div><h3>Stories and legends</h3><p>Some events carry a tinted box of flavour, marked ✦ on the chart: a <strong>legend</strong> told about the event, a <strong>story</strong> from the sources, something <strong>often said</strong> that is doubtful or wrong, a <strong>possible influence</strong> on later art or ideas, or its <strong>later memory</strong>. Each note says how far it can be trusted. None of it is used as evidence for a date or a connection, and a reference is given only where the cited work discusses the story.</p><p><strong>Quotes</strong> sit in the same box. Each names the speaker, the work or occasion, the date and, for older translations, the translator. Where the words were written down by someone else, composed by a historian, translated or shortened by me, or only attributed, the line or the note under it says so. Quotes from sources still in copyright are kept to a few words.</p></div>
+      <div><h3>Auto tour</h3><p>While the tour runs, only the lanes it is passing through stay open: the regions of the current thread or chain, or the one region of a single event. The rest fold down to their period strips and come back when the tour stops. The auto tour chooses at random among three things: a whole thread, a short chain that follows connections forward from one event, and a single event on its own. Single events are drawn mostly from those that belong to no thread, including the few with no connections. It travels to each along the connecting line where there is one, gliding where there is not, and scrolls the entry at a steady reading pace, lingering where there is more to read. Scrolling the entry yourself pauses it. The order is random and means nothing, and choosing anything yourself pauses it.</p></div>
+      <div><h3>Connections, graded</h3><p>Each connection carries one of four grades. <strong>Documented</strong>: contact or consequence attested in the sources. <strong>Proposed, debated</strong>: a published argument that specialists still dispute. <strong>Speculative</strong>: a suggestion with thin evidence, shown so the idea can be weighed and never as a finding. <strong>Parallel or coincidence</strong>: similar or simultaneous developments with no contact or causal link shown, including a few ties that were once proposed and have since been ruled out by better dates. Coincidence in time is not treated as cause.</p></div>
+      <div><h3>Known gaps</h3><p>Siberia, the Arctic and Central America south of the Maya have no lanes of their own: Siberia sits in the steppe lane, the American Arctic in North America, and the isthmus with Mesoamerica, each with only a handful of events. The last two centuries are deliberately selective. Each lane could still carry several times as many events, and coverage is uneven: Europe has more than twice as many as Oceania. Descriptions and dates rest on the cited works as the compiler knows them. The reference check confirms that each work exists as cited, not what it says on a given page.</p></div>
+      <div><h3>Illustrations</h3><p>The picture above each entry is a <strong>schematic motif</strong> for that kind of event, such as a ship for a voyage or stacked dots for an epidemic, drawn for this page in the colour of the lane. It does not depict the actual object or place. The page cannot load photographs from other sites.</p></div>
+      <div><h3>Source checks</h3><p>A reference that exists is not the same as a reference that says what the entry says. Where a <strong>Source check</strong> appears in an event panel, the abstract of the cited paper was read against the entry, and the panel reports what it found: the abstract <strong>supports the entry</strong>, <strong>supports the main point</strong> but not every detail, <strong>does not cover</strong> the claim, or disagreed with it, in which case the <strong>entry was corrected</strong>. These checks use abstracts, not full texts, so a detail can be right and still not be confirmed here. So far <span id="srcn"></span>. Every other entry says plainly that its sources have not yet been re-read. The <a href="sources.html">source ledger</a> lists every reference with what it is, what its abstract says and what it was found to support.</p><p>Each <strong>quote</strong> carries its own line: wording checked against a named institutional or scholarly source, found only in secondary or popular sources, searched for without success, or still from memory.</p></div>
+      <div><h3>Status of the references</h3><p>References marked <span class="chk">checked</span> were matched against the publisher or the OpenAlex index while this page was built: title and year, and for articles the volume and first page. They link to the source where one was found. For books, the title was matched and the year to within one, since print and online dates differ. <span class="chk loc">located</span> means the work was found but not every detail could be confirmed: an article indexed under its online-first year without volume and page, or a book for which the index holds only another edition, a later printing or a published review. Unmarked references are cited from knowledge of the literature and have not yet been re-verified.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>References</h2>
+    <p class="how">Each event panel lists its own references. The <a href="references.html">full numbered reference list</a> and the <a href="sources.html">source ledger</a>, which gives each source's abstract and how it bears on the entries that cite it, are on their own pages.</p>
+  </section>
+</div>
+
+<style id="atlas">
+/* ===== Atlas theme: a late-19th-century histomap. Warm laid paper, iron-gall ink, hand-tinted lanes, engraved numerals. ===== */
+:root{--bg:#ede2c8;--surface:#f6eedb;--ink:#2b2118;--muted:#6f5e47;--rule:#c9b48e;--sel:#8a2f1d;
+--c-state:#9a3322;--c-tech:#2c5578;--c-ideas:#8c650e;--c-env:#3e6b44;--hk:100%;--sepia:#6b4a24;
+--f-display:"Cormorant Garamond","EB Garamond",Georgia,serif;--f-body:"EB Garamond",Georgia,serif;--f-cond:"EB Garamond",Georgia,serif;--f-mono:"EB Garamond",Georgia,serif;--f-sc:"Cormorant SC","Cormorant Garamond",Georgia,serif;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+--wash:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .02' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='600' height='300' filter='url(%23w)'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1711;--surface:#251e16;--ink:#ede2c9;--muted:#ae9d80;--rule:#4a3c2b;--sel:#e39a76;--c-state:#e38c76;--c-tech:#94b9da;--c-ideas:#e2bd66;--c-env:#93c89c;--hk:62%;--sepia:#c8a36a}}
+:root[data-theme="dark"]{--bg:#1c1711;--surface:#251e16;--ink:#ede2c9;--muted:#ae9d80;--rule:#4a3c2b;--sel:#e39a76;--c-state:#e38c76;--c-tech:#94b9da;--c-ideas:#e2bd66;--c-env:#93c89c;--hk:62%;--sepia:#c8a36a}
+body{background:var(--grain),radial-gradient(ellipse at 50% 30%,transparent 55%,color-mix(in srgb,var(--sepia) 16%,transparent)) fixed,var(--bg);font:400 16px/1.5 var(--f-body);font-variant-numeric:oldstyle-nums proportional-nums}
+::selection{background:color-mix(in srgb,var(--sel) 25%,transparent)}
+.row,.panel,.ovw g{--hc:color-mix(in srgb,color-mix(in srgb,var(--h,var(--muted)) 74%,var(--sepia)) var(--hk),var(--ink))}
+
+/* title block */
+.head{padding-block:26px 6px;display:grid;gap:4px;justify-items:start}
+.head h1{font:600 clamp(30px,3.6vw,44px)/1 var(--f-display);letter-spacing:.01em}
+.head h1::after{content:"";display:block;width:min(560px,80vw);height:7px;margin-top:10px;border-top:2px solid var(--ink);border-bottom:.75px solid var(--ink)}
+.head p{font:italic 400 16.5px/1.4 var(--f-body);color:var(--muted)}
+.group>span:first-child,.legend b,.lab,.tbar .lab,.abar .lab{font:600 13.5px var(--f-sc);letter-spacing:.06em;text-transform:lowercase;font-variant-caps:all-small-caps;color:var(--muted)}
+.lab{font-size:14px;letter-spacing:.07em}
+.chip{border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);background:transparent;border-radius:2px;padding:3px 10px 4px;font:500 15px var(--f-body);box-shadow:inset 0 0 0 2px var(--surface),inset 0 0 0 2.75px color-mix(in srgb,var(--ink) 18%,transparent)}
+.chip:hover{border-color:var(--ink)}
+.chip.go{background:var(--sel);border-color:var(--sel);color:var(--surface);box-shadow:inset 0 0 0 2px var(--sel),inset 0 0 0 2.75px color-mix(in srgb,var(--surface) 45%,transparent)}
+.chip.go b{font:500 13px var(--f-body)}
+#q{font:400 15px var(--f-body);background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:2px;padding:4px 9px}
+#q::placeholder{font-style:italic;color:var(--muted)}
+#qres{background:var(--surface);border:1px solid var(--ink);border-radius:2px;box-shadow:3px 4px 0 color-mix(in srgb,var(--ink) 15%,transparent)}
+#qres button{font-size:15px}#qres span{font:italic 400 13px var(--f-body)}
+.key{font:400 14px var(--f-body)}
+
+/* the chart frame: an engraved double border */
+.scroller{border:0;outline:1px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 2px var(--ink);border-radius:0;background:var(--grain),var(--surface);margin:5px}
+.ovw{border:1px solid color-mix(in srgb,var(--ink) 55%,transparent);border-radius:0;background:var(--grain),var(--surface);margin:5px 5px 12px}
+.ovw .ot{font:400 13px var(--f-body);color:var(--muted)}
+.ovwin{border:1.5px solid var(--sel);border-radius:0;background:color-mix(in srgb,var(--sel) 8%,transparent)}
+.ovw .yr{stroke:var(--ink);stroke-width:.6;opacity:.25}
+
+/* lanes */
+.row{border-bottom:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}
+.rl{width:132px;padding:7px 8px 8px 12px;background:var(--grain),var(--surface);border-right:2px solid var(--ink);border-left:0;box-shadow:inset 7px 0 0 var(--hc),inset 8.5px 0 0 color-mix(in srgb,var(--ink) 55%,transparent);font:600 16px/1.05 var(--f-sc);letter-spacing:.01em}
+.rl small{font:italic 400 13px/1.25 var(--f-body);letter-spacing:0;margin-top:4px}
+.track{background:var(--wash),linear-gradient(180deg,color-mix(in srgb,var(--hc) 15%,transparent),color-mix(in srgb,var(--hc) 7%,transparent) 70%,color-mix(in srgb,var(--hc) 11%,transparent));background-size:600px 300px,auto}
+.track,.rl{transition:height .42s cubic-bezier(.25,.7,.25,1)}
+.chart.instant .track,.chart.instant .rl{transition:none}
+.axis .track{height:50px;background:var(--grain),var(--surface);border-bottom:0}
+.row.axis{border-bottom:4px double var(--ink);box-shadow:none}
+@media (min-width:981px){.row.axis{box-shadow:none}}
+.axis .rl{box-shadow:none;font:600 15px var(--f-sc)}
+.axis .rl small{font-size:12.5px}
+.tick{font:500 15px var(--f-display);font-variant-numeric:oldstyle-nums;color:var(--ink);padding:4px 0 0 5px;border-left:1px solid color-mix(in srgb,var(--ink) 55%,transparent)}
+.tick.mn{font-size:13px;color:var(--muted);border-left-color:color-mix(in srgb,var(--ink) 25%,transparent);padding-top:22px}
+.tick small{font:600 11px var(--f-sc);letter-spacing:.05em;margin-left:2px;color:var(--muted)}
+.overlay .gl{background:none;border-left:1px dotted color-mix(in srgb,var(--ink) 40%,transparent);opacity:.55;width:0}
+.overlay .gl.mn{opacity:.25}
+.overlay .shock{border-left:1px solid var(--c-env);background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--c-env) 55%,transparent) 0 1px,transparent 1px 5px);opacity:.38}
+.overlay .shock.long{background:none;border-left:1px dashed var(--c-env);border-right:1px dashed var(--c-env);opacity:.5}
+.overlay .selband{background:var(--sel);opacity:.09;border-left:1px solid var(--sel)}
+.overlay .cross{background:var(--sel);opacity:.7}
+.readout{font:500 13px var(--f-body);background:var(--ink);color:var(--surface);border-radius:0;padding:1px 6px}
+.per{height:17px;font:600 13px/17px var(--f-sc);letter-spacing:.03em;color:var(--ink);background:color-mix(in srgb,var(--hc) 30%,var(--surface));border-right:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}
+.per:nth-child(even){background:color-mix(in srgb,var(--hc) 17%,var(--surface))}
+.per span{left:142px}
+.per[aria-pressed="true"]{outline:2px solid var(--sel)}
+.tog{border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:0;background:transparent;font:500 14px/14px var(--f-body)}
+
+/* events */
+.ev .lbl{font:500 14px/18px var(--f-body);letter-spacing:0;border-radius:1px;padding-right:5px}
+.ev .lbl span{color:var(--ink);text-shadow:0 0 3px var(--surface),0 0 2px var(--surface)}
+.ev:hover .lbl span{text-decoration:underline;text-decoration-thickness:.5px;text-underline-offset:2px}
+.ev[aria-pressed="true"] .lbl{background:var(--sel)}
+.ev[aria-pressed="true"] .lbl span{color:var(--surface);text-shadow:none}
+.ev[aria-pressed="true"] .lbl svg{color:var(--surface)}
+.ev .bar{height:5px;border-width:1px;border-radius:0}
+.ev .stem{opacity:.7}
+.ev.linked .lbl{outline:1.5px solid var(--sel);outline-offset:1px}
+.ev .lo{font-size:10px;color:var(--c-ideas)}
+.stp{font:600 11px/15px var(--f-body);font-variant-numeric:lining-nums}
+#conn path{stroke:var(--sel);stroke-width:1.5}
+#conn circle{fill:var(--sel)}
+.legend{gap:6px 24px;padding:12px 4px 0}
+.hint{font:italic 400 15px/1.5 var(--f-body);max-width:105ch}
+
+/* panel: a museum caption card */
+.panel{background:var(--grain),var(--surface);border:1px solid var(--ink);border-radius:0;box-shadow:inset 0 0 0 4px var(--surface),inset 0 0 0 4.75px color-mix(in srgb,var(--ink) 50%,transparent),4px 5px 0 color-mix(in srgb,var(--ink) 10%,transparent)}
+.pbody{padding:18px 20px 22px;gap:14px}
+.panel h2{font:600 28px/1.08 var(--f-display)}
+.panel p{font-size:16px;line-height:1.55}
+.when{font:500 17px/1.4 var(--f-display);font-variant-numeric:oldstyle-nums;color:var(--muted)}
+.meta{font:500 13.5px var(--f-body)}
+.pill{border-radius:0;padding:0 7px;font:600 13px var(--f-sc);letter-spacing:.03em}
+.fig{background:color-mix(in srgb,var(--hc) 16%,var(--surface));border-bottom:1px solid var(--ink);margin:5px 5px 0}
+.fig .il{stroke:var(--ink)}
+.cites{font-size:14.5px}
+.cites a.n,.why a.n,.via a.n,.lore a.n,.srcs a.n,ol.refs .n{font:500 13px var(--f-body);font-variant-numeric:lining-nums}
+.else button,.tlist button{font-size:15px}
+.else .ln,.nextb .ln{font:600 13px var(--f-sc);letter-spacing:.03em}
+.else .why{font-size:14px}
+.else .dt,.nextb .dt,.tm,.tstep{font:italic 400 13.5px var(--f-body)}
+.gr,.srcs b,.kt{font:600 12px var(--f-sc);letter-spacing:.04em;border-radius:0}
+.tn{font:600 16px/1.2 var(--f-body)}
+.tbar,.abar{border-bottom:1px solid var(--ink)}
+.tbar .tt,.abar .ast{font:600 17px/1.15 var(--f-display)}
+.nb,.tbar .x,.abar .x{border-radius:0;font-family:var(--f-body)}
+.nb{font-size:14.5px}
+.nextb{border-radius:0;font-size:15px}
+.via{font-size:15px;border-left-width:2px}
+.lore{border:1px solid color-mix(in srgb,var(--c-ideas) 55%,var(--rule));border-radius:0;background:var(--wash),color-mix(in srgb,var(--c-ideas) 8%,var(--surface));font-size:15px;box-shadow:inset 0 0 0 3px color-mix(in srgb,var(--c-ideas) 4%,var(--surface)),inset 0 0 0 3.75px color-mix(in srgb,var(--c-ideas) 30%,transparent)}
+.qt q{font:italic 400 18px/1.4 var(--f-display)}
+.qt .by,.qt .qn{font-size:14px}
+.cta{border:1px solid var(--rule);border-radius:0;background:color-mix(in srgb,var(--sel) 5%,var(--surface))}
+.big{font:600 17px var(--f-display);border-radius:0;background:var(--sel);color:var(--surface)}
+.intro{font-size:16px;font-style:italic}
+.spark i{border-radius:0}
+
+/* below the chart */
+.below{border-top:0;position:relative}
+.below::before{content:"\2766";position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:0 14px;background:var(--bg);font-size:20px;color:var(--muted);line-height:1}
+.below{background-image:linear-gradient(var(--ink),var(--ink)),linear-gradient(var(--ink),var(--ink));background-size:100% 1px,100% .6px;background-position:0 0,0 4px;background-repeat:no-repeat}
+.below h2{font:600 27px/1.15 var(--f-display)}
+.method h3{font:600 16px var(--f-sc);letter-spacing:.04em}
+.method p{font-size:15.5px}
+ol.refs{font-size:14.5px}
+.chk{font:600 12px var(--f-sc);border-radius:0}
+@media (max-width:980px){.rl{width:96px;font-size:14px}.per span{left:104px}}
+/* travel and reading */
+.refbox{border-top:1px solid color-mix(in srgb,var(--ink) 35%,transparent);padding-top:8px}
+.refbox summary{display:flex;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
+.refbox summary::-webkit-details-marker{display:none}
+.refbox summary::before{content:"\25B8";font-size:13px;color:var(--muted);transition:transform .2s;display:inline-block}
+.refbox[open] summary::before{transform:rotate(90deg)}
+.refbox summary .lab{margin:0}
+.refbox .rn{font:italic 400 14px var(--f-body);color:var(--muted)}
+.refbox summary:hover .lab{color:var(--ink)}
+.refin{display:grid;gap:12px;padding-top:10px}
+.cp{cursor:pointer;background:none;font:inherit;color:var(--sel)}
+a.chip{text-decoration:none;color:var(--ink)}
+.cp:hover{background:color-mix(in srgb,var(--sel) 10%,transparent)}
+.linkbox{font:400 13.5px var(--f-body);width:100%;padding:4px 7px;border:1px solid var(--rule);background:var(--surface);color:var(--ink)}
+
+#tripsvg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+#tripsvg path{fill:none;stroke:var(--sel);stroke-width:2.8;stroke-linecap:round}
+#tripsvg path.gP,#tripsvg path.gS,#tripsvg path.gX{stroke-width:2.4}
+#tripsvg circle{fill:var(--sel)}
+#tripsvg circle.halo{fill:none;stroke:var(--sel);stroke-width:1.5;opacity:.45}
+.panel .pbody,.panel>.fig{transition:opacity .35s ease,transform .35s ease}
+.panel.leaving .pbody,.panel.leaving>.fig{opacity:.18;transform:translateY(4px)}
+@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel:not(.leaving) .pbody,.panel:not(.leaving)>.fig{animation:arrive .55s cubic-bezier(.2,.7,.3,1)}
+
+
+/* ---------- lifelines ---------- */
+.ev{height:19px;white-space:nowrap}
+.ev .lbl{position:relative;height:19px;font:500 14px/19px var(--f-body);padding-right:5px}
+.ev.sp .bar{position:absolute;left:6px;top:2px;height:15px;margin:0;box-sizing:border-box;border:1px solid currentColor;border-radius:8px}
+.ev.sp.c-A .bar{background:currentColor}
+.ev.sp.c-B .bar{background:color-mix(in srgb,currentColor 42%,var(--surface))}
+.ev.sp.c-C .bar{background:color-mix(in srgb,currentColor 12%,var(--surface));border-style:dashed}
+.ev.sp:hover .bar{box-shadow:0 0 0 2px color-mix(in srgb,currentColor 35%,transparent)}
+.ev.sp[aria-pressed="true"] .bar,.ev.sp.linked .bar{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--sel)}
+.ev.m-in .lbl{position:sticky;left:calc(var(--rlw,120px) + 6px);display:flex;width:max-content;margin-left:16px;padding:0 6px 0 0;max-width:calc(100% - 22px);overflow:hidden;background:none!important;outline:0!important}
+.ev.m-in.c-A .lbl span,.ev.m-in.c-A .lo{color:var(--surface);text-shadow:none}
+.ev.m-in.c-B .lbl span,.ev.m-in.c-C .lbl span{text-shadow:none}
+.ev.m-in .stp{margin-top:2px}
+.ev.m-no .tt,.ev.m-no .lo,.ev.m-no.sp .lbl{display:none}
+.ev.m-no:hover,.ev.m-no:focus-visible,.ev.m-no[aria-pressed="true"],.ev.m-no.linked,.ev:hover{z-index:7}
+.ev.m-no:hover .tt,.ev.m-no:focus-visible .tt,.ev.m-no[aria-pressed="true"] .tt,.ev.m-no.linked .tt{display:inline;background:var(--surface);box-shadow:0 0 0 1px var(--rule);padding:0 5px;text-shadow:none}
+.ev.m-no[aria-pressed="true"] .tt{background:var(--sel);color:var(--surface)}
+.ev.m-no.sp:hover .lbl,.ev.m-no.sp:focus-visible .lbl,.ev.m-no.sp[aria-pressed="true"] .lbl,.ev.m-no.sp.linked .lbl{display:flex;position:absolute;left:10px;top:0;margin:0!important;background:none}
+.ev.m-no:not(.sp) .lbl{background:none!important;outline:0!important}
+.ev.m-no:not(.sp)[aria-pressed="true"] svg,.ev.m-no:not(.sp).linked svg{color:inherit;filter:drop-shadow(0 0 0 var(--sel)) drop-shadow(0 0 2px var(--sel))}
+.zm .chip{min-width:34px;justify-content:center}.zm .chip:disabled{opacity:.4;cursor:default}
+.zlab{display:inline-block;min-width:34px;text-align:center;font:500 14px var(--f-body);color:var(--muted);font-variant-numeric:lining-nums}
+html.down .zm{display:none}
+.row:has(.tog[aria-expanded="false"]) .rl{padding-top:3px;padding-bottom:3px;white-space:nowrap}
+.row:has(.tog[aria-expanded="false"]) .rl small{display:none}
+.chart.compact .ev{height:12px}
+.chart.compact .ev .lbl{height:12px;font-size:12px;line-height:12px}
+.chart.compact .ev.sp .bar{top:1px;height:10px;border-radius:5px}
+.chart.compact .ev .mk{width:9px;height:9px}
+.chart.compact .ev .lo{display:none}
+.chart.compact .ev .stp{height:12px;line-height:12px;min-width:12px;margin-top:0}
+</style>
+<script>
+const LANES=[
+ ["global","Whole world","Shocks felt across regions","#2a7848"],
+ ["wasia","West Asia","Mesopotamia, Levant, Anatolia, Iran, Arabia","#b3541e"],
+ ["nile","Egypt & Nile","Egypt and Nubia","#a87d0a"],
+ ["africa","Africa","Outside the Nile valley","#8a5a2b"],
+ ["eur","Mediterranean & Europe","","#4b4fa8"],
+ ["steppe","Central Asia & Steppe","Black Sea to Mongolia, and Siberia","#7a6a3a"],
+ ["sasia","South Asia","","#a8327a"],
+ ["seasia","Southeast Asia","Mainland and islands","#0f8a7e"],
+ ["easia","East Asia","China, Korea, Japan","#c0392b"],
+ ["oceania","Oceania","Australia, New Guinea, Pacific","#1479b8"],
+ ["namer","North America","North of Mesoamerica","#5b7f2a"],
+ ["meso","Mesoamerica","Central America and the Caribbean","#6a3fa0"],
+ ["andes","South America","Andes and Amazonia","#47708a"]];
+const TYPES={state:"States and peoples",tech:"Firsts and technologies",ideas:"Religion and ideas",env:"Environmental shocks"};
+const CERT={A:"Fixed to the year",B:"Within decades",C:"A century or more, or disputed"};
+
+// key: [citation, link or "", checked?]
+/*@@REFS@@*/
+
+// [lane, type, start, end|null, certainty, title, date text, description, basis of date, refs]
+/*@@EV@@*/
+
+// Named periods per lane: [start, end, name]. Conventional labels; boundaries differ between authors.
+/*@@PERIODS@@*/
+/*@@PSRC@@*/
+
+// Connections between events: [earlier or source, later or affected, note]
+/*@@LINKS@@*/
+
+// Stories, legends, popular claims and possible influences attached to events. Flavour, never evidence for a date.
+// title: [[kind, text, [reference keys], attribution?, note?], ...]   kind: legend | story | claim | influence | memory | quote
+/*@@LORE@@*/
+
+// Source checks: the abstract of the cited work was read against the entry.
+// title: [[reference key, verdict, what the abstract says], ...]   verdict: s supports | p supports the main point | u abstract does not cover it | f entry corrected
+/*@@SRC@@*/
+
+/* ---------- scale ---------- */
+/* One smooth scale: distance from 10,000 BCE grows with the logarithm of time before 2105, so the chart widens steadily toward the present with no sudden changes of speed. */
+const T0=2105,SB1=1240,Y0=-10000,Y1=2030;let ZM=1,SB=SB1;
+function X(y){return SB*Math.log((T0-Y0)/(T0-Math.min(Math.max(y,Y0),Y1)))}
+function Y(px){return T0-(T0-Y0)*Math.exp(-px/SB)}
+let W=Math.round(X(Y1));
+function TICKS(){const out=[],NICE=[5000,2000,1000,500,250,100,50,25,10,5,2,1];let y=Y0;while(y<2026){out.push(y);let st=NICE[0];for(const s of NICE){if(X(y+s)-X(y)>=92)st=s;else break}y=Math.floor(y/st)*st+st}return out}
+function tickLab(y){if(y<0)return nf.format(-y)+"<small>bce</small>";if(y===0)return "1<small>ce</small>";return y+(y<1000?"<small>ce</small>":"")}
+const nf=new Intl.NumberFormat("en-US");
+function yr(y){y=Math.round(y);if(y<0)return (-y>=10000?nf.format(-y):-y)+" BCE";if(y===0)return "1 CE";return y+(y<1000?" CE":"")}
+function win(y){return y<-4000?400:y<-1000?120:y<1000?60:y<1800?30:12}
+
+/* ---------- prepare ---------- */
+const refKeys=Object.keys(REFS);const refNo={};refKeys.forEach((k,i)=>refNo[k]=i+1);
+const events=EV.map((e,i)=>({id:i,lane:e[0],type:e[1],s:e[2],e:e[3]===null?e[2]:e[3],span:e[3]!==null,c:e[4],title:e[5],date:e[6],d:e[7],b:e[8],refs:e[9],ill:e[10]||null}));
+const laneCol={};LANES.forEach(l=>laneCol[l[0]]=l[3]);
+events.forEach(e=>{e.lore=LORE[e.title]||[];e.src=SRC[e.title]||[]});
+const SV={s:"Supports the entry",p:"Supports the main point",u:"Does not cover this",f:"Entry corrected"};
+const QVL={c:"Wording checked",p:"Found only in secondary or popular sources",n:"Not confirmed"};const loreIds=events.filter(e=>e.lore.length).map(e=>e.id);
+const LORE_LAB={legend:"Legend",story:"Story",claim:"Often said",influence:"Possible influence",memory:"Later memory",quote:"Quote"};
+/* ---------- illustrations: schematic motifs, drawn here ---------- */
+const GR='<rect class="ig" y="98" width="320" height="22"/>';
+const WV='c10-6 20-6 30 0s20 6 30 0 20-6 30 0 20 6 30 0 20-6 30 0 20 6 30 0 20-6 30 0 20 6 30 0 20-6 30 0 20 6 30 0 20-6 30 0';
+const ART={
+pyramid:GR+'<circle class="ib" cx="62" cy="34" r="13"/><path class="ia" d="M92 98 162 26l70 72z"/><path class="ik" opacity=".22" d="M162 26l70 72h-52z"/><path class="ib" d="M218 98l34-36 34 36z"/>',
+volcano:GR+'<path class="ik" opacity=".5" d="M146 42c-16-10-6-22-18-30 22-4 30 4 34 12 6-10 22-12 34-6-10 6-4 18-18 24z"/><path class="ia" d="M64 98l70-58h52l70 58z"/><path class="iw" d="M134 40h52l-8 10-9-5-9 7-9-6-8 5z"/>',
+sun:GR+'<circle class="ia" cx="160" cy="46" r="24"/><g class="il"><path d="M160 12V5M160 87v-7M194 46h9M117 46h9M135 21l-6-6M185 21l6-6M135 71l-6 6M185 71l6 6"/><path d="M30 104l22 6 14-8 26 10M120 102l18 10 24-6 20 8M214 108l22-6 18 8 30-6"/></g>',
+plague:(()=>{let s="";for(let i=0;i<14;i++)for(let j=0;j<4;j++){const f=(i*7+j*3)%5<2;s+=`<circle cx="${43+i*18}" cy="${24+j*24}" r="6" class="${f?"ia":"il"}"${f?"":' style="stroke-width:1.5;opacity:.55"'}/>`}return s})(),
+tablet:GR+'<rect class="ia" x="104" y="18" width="112" height="80" rx="10"/><g class="il" style="stroke:var(--surface)"><path d="M120 36h14M142 36h22M172 36h28M120 50h26M154 50h12M174 50h26M120 64h10M138 64h30M176 64h24M120 78h22M150 78h18M176 78h14"/></g>',
+book:GR+'<path class="ia" d="M160 34c-18-10-44-12-66-6v62c22-6 48-4 66 6z"/><path class="ib" d="M160 34c18-10 44-12 66-6v62c-22-6-48-4-66 6z"/><g class="il" style="stroke:var(--surface)"><path d="M106 44c14-2 28-1 42 4M106 58c14-2 28-1 42 4M106 72c14-2 28-1 42 4"/></g><g class="il"><path d="M172 48c14-5 28-6 42-4M172 62c14-5 28-6 42-4M172 76c14-5 28-6 42-4"/></g>',
+grain:GR+[110,160,210].map((x,n)=>{let s=`<path class="il" d="M${x} 98V${30+n%2*8}"/>`;for(let y=34+n%2*8;y<74;y+=10)s+=`<ellipse class="ia" cx="${x-7}" cy="${y}" rx="6.5" ry="3.4" transform="rotate(35 ${x-7} ${y})"/><ellipse class="ia" cx="${x+7}" cy="${y}" rx="6.5" ry="3.4" transform="rotate(-35 ${x+7} ${y})"/>`;return s}).join(""),
+wheel:GR+[112,196].map(cx=>{let s=`<circle class="il" cx="${cx}" cy="66" r="30" style="stroke-width:4"/>`;for(let a=0;a<8;a++){const r=a*Math.PI/4;s+=`<path class="il" d="M${cx} 66L${(cx+Math.cos(r)*30).toFixed(1)} ${(66+Math.sin(r)*30).toFixed(1)}"/>`}return s+`<circle class="ia" cx="${cx}" cy="66" r="7"/>`}).join("")+'<rect class="ia" x="112" y="40" width="84" height="9" rx="2"/><path class="il" d="M196 45l76-16" style="stroke-width:3"/>',
+ship:'<rect class="ig" y="98" width="320" height="22"/><path class="ia" d="M84 78h152l-22 24H106z"/><path class="il" d="M160 78V16"/><path class="ib" d="M164 20c26 10 38 28 40 50h-40z"/><path class="ib" d="M156 30c-18 8-28 22-30 40h30z"/><path class="il" style="stroke:var(--surface)" d="M0 108'+WV+'"/>',
+furnace:GR+'<path class="ia" d="M124 98l10-52h52l10 52z"/><path class="ik" d="M146 98V82a14 14 0 0 1 28 0v16z"/><path class="ib" d="M160 44c-10-10 2-16-2-28 12 6 16 16 10 28z"/><rect class="ib" x="214" y="88" width="34" height="10" rx="2"/><rect class="ib" x="222" y="78" width="34" height="10" rx="2"/><path class="il" d="M66 98l20-30 12 30"/>',
+megalith:GR+'<rect class="ia" x="84" y="44" width="16" height="54"/><rect class="ia" x="124" y="44" width="16" height="54"/><rect class="ia" x="78" y="32" width="68" height="12"/><rect class="ib" x="172" y="50" width="14" height="48"/><rect class="ib" x="206" y="50" width="14" height="48"/><rect class="ib" x="166" y="40" width="60" height="10"/><rect class="ia" x="246" y="58" width="14" height="40"/>',
+mound:GR+'<path class="ia" d="M70 98l36-44h108l36 44z"/><path class="ik" opacity=".2" d="M146 98l8-44h12l8 44z"/><rect class="ib" x="138" y="40" width="44" height="14"/><path class="ib" d="M134 40l26-12 26 12z"/>',
+temple:GR+'<rect class="ia" x="96" y="80" width="128" height="18"/><rect class="ia" x="112" y="64" width="96" height="16"/><rect class="ia" x="128" y="48" width="64" height="16"/><rect class="ia" x="144" y="34" width="32" height="14"/><path class="ia" d="M152 34l8-22 8 22z"/><rect class="ik" x="152" y="82" width="16" height="16"/><g class="il" style="stroke:var(--surface)"><path d="M112 80h96M128 64h64M144 48h32"/></g>',
+battle:GR+'<g class="il" style="stroke-width:3"><path d="M96 98l112-80M224 98L112 18"/></g><path class="ik" d="M214 12l-18 6 12 12zM106 12l18 6-12 12z"/><circle class="ia" cx="160" cy="64" r="24"/><circle class="ib" cx="160" cy="64" r="9"/>',
+city:GR+'<rect class="ib" x="96" y="34" width="30" height="30"/><rect class="ib" x="140" y="20" width="24" height="44"/><rect class="ib" x="186" y="38" width="36" height="26"/><path class="ia" d="M60 98V62h14v8h14v-8h14v8h14v-8h14v8h14v-8h14v8h14v-8h14v8h14v-8h14v8h14v-8h14v8h14v-8h14v36z"/><path class="ik" d="M150 98V86a10 10 0 0 1 20 0v12z"/>',
+factory:GR+'<path class="ik" opacity=".4" d="M232 22c-8-6 6-8 2-14 14 2 18 8 30 6-8 6-16 10-32 8z"/><path class="ia" d="M70 98V62l36-18v18l36-18v18l36-18v18h40v36z"/><rect class="ia" x="226" y="24" width="14" height="74"/><rect class="ia" x="250" y="36" width="12" height="62"/><g class="iw"><rect x="84" y="74" width="14" height="12"/><rect x="120" y="74" width="14" height="12"/><rect x="156" y="74" width="14" height="12"/><rect x="192" y="74" width="14" height="12"/></g>',
+ice:GR+'<path class="ia" d="M40 98l60-62 34 36 26-24 50 50z"/><path class="iw" d="M100 36l18 19-10 5-8-8-8 9-9-6z"/><rect class="iw" x="236" y="18" width="26" height="80" rx="4"/><g class="il" style="stroke-width:1.5"><rect x="236" y="18" width="26" height="80" rx="4"/><path d="M236 30h26M236 40h26M236 47h26M236 58h26M236 64h26M236 76h26M236 86h26"/></g>',
+stela:GR+'<path class="ia" d="M136 98V40a24 24 0 0 1 48 0v58z"/><g class="il" style="stroke:var(--surface)"><path d="M146 46h28M146 58h28M146 70h28M146 82h28"/></g><rect class="ib" x="116" y="90" width="88" height="8"/><path class="il" d="M236 98V30"/><path class="ib" d="M238 32h34l-8 10 8 10h-34z"/>',
+people:'<path class="ig" d="M0 98c40-30 80-30 120-8s80 20 120-6 60-14 80 0v36H0z"/><path class="il" stroke-dasharray="2 9" d="M40 78c50-40 90-30 130-12s70 8 96-14"/><path class="ik" d="M278 42l-19 3 11 14z"/><circle class="ia" cx="40" cy="78" r="7"/><circle class="ia" cx="118" cy="52" r="4"/><circle class="ia" cx="196" cy="72" r="4"/>',
+flood:'<rect class="ib" x="70" y="50" width="40" height="48"/><path class="ia" d="M64 52l26-20 26 20z"/><rect class="ib" x="196" y="58" width="34" height="40"/><path class="ia" d="M190 60l23-18 23 18z"/><rect class="ia" opacity=".8" y="80" width="320" height="40"/><path class="il" style="stroke:var(--surface)" d="M0 92'+WV+'"/><path class="il" style="stroke:var(--surface)" d="M-14 106'+WV+'"/>'
+};
+const RULES=[[/industrial/,"factory"],[/age collapse|maya collapse/,"battle"],[/decline/,"sun"],[/pilgrimage/,"people"],[/pyramid/,"pyramid"],[/erupt|volcan/,"volcano"],[/buddh|temple|church|borobudur|khmer|pagan|christian|aten|chavín/,"temple"],[/plague|pandemic|influenza|death|dying|epidemic|rinderpest|covid/,"plague"],[/drought|sahara|famine/,"sun"],[/holocene|cold|winter|ice age/,"ice"],[/writing|alphabet|script|laws|edict|hieroglyph|glyph|long count|treaty|grammar/,"tablet"],[/print|bible|sutra|rigveda|zero|reformation|confucius|democracy|paper|hijra|crucifixion|jerusalem, bab/,"book"],[/millet|rice|maize|cereal|farming|squash|potato|sorghum|crop|farm/,"grain"],[/horse|chariot|wheel|herd|xiongnu|türk|mongol empire/,"wheel"],[/voyage|fleet|lapita|norse|portuguese|slave trade|swahili/,"ship"],[/copper|bronze|iron|gold|smelting|silver|gunpowder/,"furnace"],[/stonehenge|megalith|enclosure|göbekli|nan madol/,"megalith"],[/mound|platform|cahokia|hopewell/,"mound"],[/migration|spread|ancestry|reach/,"people"],[/\bwar\b|battle|conquest|sack|take|fall|defeat|revolt|rebellion|revolution|stop|seize|raid/,"battle"],[/city|cities|uruk|caral|teotihuacan|baghdad|tenochtitlan|zimbabwe|alexandria|chaco|jenne|mapungubwe|liangzhu|erlitou|shimao|tiwanaku|çatalhöyük|moche|wari|ghana|aksum/,"city"],[/industrial|acceleration/,"factory"]];
+function pick(e){if(e.ill)return e.ill;const t=e.title.toLowerCase();for(const [re,k] of RULES)if(re.test(t))return k;return {env:"sun",tech:"tablet",ideas:"book",state:"stela"}[e.type]}
+
+const laneName={};LANES.forEach(l=>laneName[l[0]]=l[1]);
+const active={state:true,tech:true,ideas:true,env:true};
+let selected=-1;
+
+function shape(type,c){
+  const fo=c==="A"?"1":c==="B"?".3":"0";
+  const a=`fill="currentColor" fill-opacity="${fo}" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"`;
+  const g=type==="state"?`<rect x="1.6" y="1.6" width="8.8" height="8.8" ${a}/>`:type==="tech"?`<circle cx="6" cy="6" r="4.6" ${a}/>`:type==="ideas"?`<path d="M6 .8 11.2 6 6 11.2 .8 6z" ${a}/>`:`<path d="M6 1.2 11.2 10.6H.8z" ${a}/>`;
+  return `<svg class="mk" viewBox="0 0 12 12" aria-hidden="true">${g}</svg>`;
+}
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+/* ---------- controls ---------- */
+const chips=document.getElementById("typeChips");
+for(const t in TYPES){const b=document.createElement("button");b.className="chip t-"+t;b.id="chip-"+t;b.setAttribute("aria-pressed","true");b.innerHTML=shape(t,"A")+`<span style="color:var(--ink)">${TYPES[t]}</span>`;b.onclick=()=>{active[t]=!active[t];b.setAttribute("aria-pressed",active[t]);draw()};chips.appendChild(b)}
+const scroller=document.getElementById("scroller");
+function labelW(){return document.querySelector(".rl")?document.querySelector(".rl").offsetWidth:112}
+function scrollToYear(y,smooth){scroller.scrollTo({left:Math.max(0,X(y)-20),behavior:smooth?"smooth":"auto"})}
+
+/* ---------- chart ---------- */
+const chart=document.getElementById("chart");
+const cv=document.createElement("canvas").getContext("2d");
+const twc=new Map();let twFont=false;
+function textW(s){let w=twc.get(s);if(w===undefined){cv.font='500 14px "EB Garamond",Georgia,serif';w=cv.measureText(s).width;twc.set(s,w)}return w}
+let ROW=23,compact=false;const RIB=22;
+/* How much an event matters when labels compete for room: threads it belongs to, then connections, then stories. */
+let PRI=null;function pri(){if(PRI)return PRI;PRI=events.map(e=>((inThreads[e.id]||[]).length)*3+(e.lore.length?1:0));LK.forEach(l=>{PRI[l.a]+=1;PRI[l.b]+=1});return PRI}
+const collapsed=new Set();
+let band=null,selPeriod=null;
+const byTitle={};events.forEach(e=>byTitle[e.title]=e.id);
+const PAR=new Set(["Confucius|Death of the Buddha","Death of the Buddha|Death of Socrates","Diamond Sutra printed|Gutenberg's printed Bible"]);
+const OVR={"4.2 ka drought|Akkadian empire": "P", "Mongol empire founded|Black Death": "P", "Samalas eruption|Little Ice Age": "P", "Great Famine|Black Death": "P", "Okmok eruption|Augustus founds the Roman principate": "P", "Okmok eruption|Alexandria and the Ptolemies": "P", "Western megadroughts|Chaco Canyon": "P", "Western megadroughts|Mesa Verde emptied": "P", "Angkor's droughts|Khmer empire": "P", "Drought on the altiplano|Tiwanaku": "P", "Thirty-year drought|Moche": "P", "Volcanic winter and Late Antique Little Ice Age|First Türk khaganate": "S", "Wari empire|Inca empire": "P", "First Opium War|Meiji Restoration": "P", "Ilopango eruption|Volcanic winter and Late Antique Little Ice Age": "S", "Huns move west|Western Roman empire ends": "P", "4.2 ka drought|Old Kingdom ends": "P", "4.2 ka drought|Indus cities decline": "P", "Green Sahara ends|Herders move into East Africa": "P", "Holocene begins|Göbekli Tepe enclosures": "S", "Maize farming in the Midwest|Cahokia": "P", "Polynesians meet Native Americans|Sweet potato in Polynesia": "P", "Zheng He's voyages|Swahili city-states": "D"};
+function grade(l){if(l[3])return l[3];if(OVR[l[0]+"|"+l[1]])return OVR[l[0]+"|"+l[1]];if(PAR.has(l[0]+"|"+l[1]))return "X";if(/conjecture|unproven/i.test(l[2]))return "S";if(/debated|argue|suggest|proposed|doubted|disputed|influential argument|unresolved|usually linked|probably|favoured|how much/i.test(l[2]))return "P";return "D"}
+const GRADE={D:"documented",P:"proposed, debated",S:"speculative",X:"parallel or coincidence"};
+/*@@THREADS@@*/
+let thread=null;
+const LK=LINKS.map(l=>({a:byTitle[l[0]],b:byTitle[l[1]],t:l[2],g:grade(l),r:l[4]||[]})).filter(l=>l.a!==undefined&&l.b!==undefined);
+function linksOf(id){return LK.filter(l=>l.a===id||l.b===id).map(l=>({other:l.a===id?l.b:l.a,out:l.a===id,t:l.t,g:l.g,r:l.r})).sort((p,q)=>"DPSX".indexOf(p.g)-"DPSX".indexOf(q.g))}
+function span(s,e){return yr(s)+" to "+(e>=2025?"the present":yr(e))}
+function periodOf(e){const P=PERIODS[e.lane]||[];return P.findIndex(p=>e.s>=p[0]&&e.s<p[1])}
+const laneH={};let laneRows=[];
+function draw(){
+  compact=ZM<.6;ROW=compact?14:23;
+  let h=`<div class="row axis"><div class="rl">Year<small>widening toward today</small></div><div class="track" id="axisTrack" style="width:${W}px">`;
+  const TK=TICKS();let x0=0;
+  for(const y of TK)h+=`<div class="tick" style="left:${X(y)}px">${tickLab(y)}</div>`;
+  h+=`<div class="readout" id="readout"></div></div></div>`;
+  const stepOf={};if(thread)thread.ids.forEach((t,i)=>stepOf[t]=i+1);
+  laneRows=[];
+  for(const [key,name,sub,col] of LANES){
+    const all=events.filter(e=>e.lane===key),list=all.filter(e=>active[e.type]).sort((p,q)=>p.s-q.s),isC=collapsed.has(key);
+    const rib=(PERIODS[key]||[]).map((p,i)=>`<button class="per" data-per="${key}:${i}" aria-pressed="${selPeriod===key+":"+i}" title="${esc(p[2])}: ${span(p[0],p[1])}" style="left:${X(p[0])}px;width:${X(p[1])-X(p[0])}px"><span>${esc(p[2])}</span></button>`).join("");
+    const rows=[],items=[];let out="";
+    /* Lifelines: anything with a duration is a slim bar as long as it lasted, a single moment is a small mark. Titles go inside the bar when they fit, beside it when there is room, and otherwise wait for a hover or a closer zoom. The events that matter most claim their room first. */
+    if(!isC){
+      const LABROWS=compact?4:7,MAXROWS=compact?16:15,PAD=compact?2:7;
+      const P=pri(),w8=e=>(stepOf[e.id]?1e6:0)+P[e.id],ord=list.slice().sort((p,q)=>w8(q)-w8(p)||p.s-q.s),place={};
+      const free=(r,a,b,g)=>{const R=rows[r];if(!R)return true;for(const it of R)if(a<it[1]+g&&b>it[0]-g)return false;return true};
+      for(const e of ord){
+        const st=stepOf[e.id],x1=X(e.s)-6,bw=e.span?Math.max(8,X(e.e)-X(e.s)):0,tw=textW(e.title)+(st?20:0)+(e.lore.length?12:0);
+        const inside=e.span&&bw>=tw+26,wl=inside?bw+8:e.span?bw+14+tw+6:tw+24,wm=e.span?bw+8:compact?11:16;
+        let r=0,mode;while(r<LABROWS&&!free(r,x1,x1+wl,7))r++;
+        if(r<LABROWS)mode=inside?"in":"rt";
+        else if(st||(e.span&&!compact)){mode=inside?"in":"rt";while(!free(r,x1,x1+wl,7))r++}
+        else{mode="no";r=0;while(r<MAXROWS-1&&!free(r,x1,x1+wm,PAD))r++}
+        const w=mode==="no"?wm:wl;(rows[r]||(rows[r]=[])).push([x1,x1+w]);place[e.id]=[mode,r,w,bw];
+      }
+      for(const e of list){
+        const st=stepOf[e.id],[mode,r,w,bw]=place[e.id],x1=X(e.s)-6;items.push([x1,x1+w,r]);
+        out+=`<button class="ev t-${e.type} c-${e.c} m-${mode}${e.span?" sp":""}${st?" inth":""}" data-id="${e.id}" aria-pressed="${selPeriod===null&&e.id===selected}" title="${esc(e.title)} · ${esc(e.date)}${e.lore.length?" · has a story, legend or quote":""}" style="left:${x1}px;top:${RIB+7+r*ROW}px;width:${w}px">${e.span?`<span class="bar" style="width:${bw}px"></span>`:""}<span class="lbl"${e.span&&mode!=="in"?` style="margin-left:${bw+12}px"`:""}>${st?`<b class="stp">${st}</b>`:""}${e.span?"":shape(e.type,e.c)}<span class="tt">${esc(e.title)}</span>${e.lore.length?`<i class="lo" aria-hidden="true">✦</i>`:""}</span></button>`;
+      }
+    }
+    laneRows.push({key,items,isC});
+    const hh=isC?RIB:(laneH[key]||RIB+12+ROW);
+    h+=`<div class="row${hh>RIB+12+ROW?" tall":""}" data-lane="${key}" style="--h:${col}"><div class="rl"${isC?"":` style="height:${hh}px"`} title="${esc(sub||name)}"><button class="tog" data-tog="${key}" aria-expanded="${!isC}" aria-label="${isC?"Expand":"Collapse"} ${name}">${isC?"+":"–"}</button>${name}<small>${all.length} events</small>${sub&&!isC?`<small class="sub">${sub}</small>`:""}</div><div class="track" style="width:${W}px;height:${hh}px"><div class="rib">${rib}</div>${out}</div></div>`;
+  }
+  chart.classList.add("instant");chart.innerHTML=h;chart.style.setProperty("--rlw",labelW()+"px");chart.classList.toggle("threading",!!thread);chart.classList.toggle("compact",compact);
+  laneRows.forEach(lr=>{lr.el=chart.querySelector(`.row[data-lane="${lr.key}"] .track`)});
+  const ov=document.createElement("div");ov.className="overlay";ov.id="overlay";ov.style.left=labelW()+"px";ov.style.width=W+"px";
+  let o="";for(const y of TK)o+=`<div class="gl" style="left:${X(y)}px"></div>`;
+  if(active.env)events.filter(e=>e.lane==="global").forEach(e=>{const sw=Math.max(0,X(e.e)-X(e.s));o+=`<div class="shock${sw>70?" long":""}" style="left:${X(e.s)}px;width:${sw}px"></div>`});
+  o+=`<div class="selband" id="selband"></div><svg id="conn" width="${W}" height="10"></svg><div class="cross" id="cross"></div>`;
+  ov.innerHTML=o;chart.appendChild(ov);
+  placeBand();fitLanes("full");drawLinks();drawOverview();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>chart.classList.remove("instant")));
+}
+/* Each lane is only as tall as the events near the visible stretch of time need. It looks a little ahead and behind, grows before crowded stretches come into view, eases to its new height, and shrinks only once scrolling has stopped. */
+let ptrY=null,fol=0;
+function fitLanes(mode){
+  if(!laneRows.length)return false;
+  const vis=scroller.clientWidth-labelW(),M=Math.max(180,vis*.35),L=scroller.scrollLeft-M,R=scroller.scrollLeft+vis+M,todo=[];
+  for(const lr of laneRows){if(lr.isC||!lr.el)continue;let m=0;for(const it of lr.items)if(it[1]>=L&&it[0]<=R&&it[2]>m)m=it[2];
+    const hh=RIB+12+(m+1)*ROW,cur=laneH[lr.key]||parseFloat(lr.el.style.height)||0;if(hh>cur||(mode==="full"&&hh<cur))todo.push([lr,hh,m])}
+  if(!todo.length)return false;
+  const sr=scroller.getBoundingClientRect(),py=(ptrY!==null&&ptrY>sr.top+50&&ptrY<sr.bottom)?ptrY:Math.max(sr.top,0)+70;
+  let anchor=null,at=0;for(const lr of laneRows){if(!lr.el)continue;const r=lr.el.getBoundingClientRect();if(r.bottom>py){anchor=lr.el;at=r.top;break}}
+  for(const [lr,hh,m] of todo){laneH[lr.key]=hh;lr.el.style.height=hh+"px";lr.el.previousElementSibling.style.height=hh+"px";lr.el.parentNode.classList.toggle("tall",m>0)}
+  follow(anchor,at);
+  return true;
+}
+/* While lanes ease to their new heights, keep the lane under the pointer still and redraw any connection lines. */
+function follow(anchor,at){cancelAnimationFrame(fol);const t0=performance.now();
+  const step=()=>{if(anchor){const d=anchor.getBoundingClientRect().top-at;if(Math.abs(d)>.5){if(scroller.scrollHeight>scroller.clientHeight+1)scroller.scrollTop+=d;else window.scrollBy(0,d)}}
+    if(performance.now()-t0>30)drawLinks();if(performance.now()-t0<560)fol=requestAnimationFrame(step)};step()}
+/* ---------- zoom ---------- */
+/* Zoom stretches the time scale around the pointer. Titles appear as room opens up, most important first. */
+function fitZoom(){return Math.max(.12,(scroller.clientWidth-labelW()-170)/(SB1*Math.log((T0-Y0)/(T0-Y1))))}
+function zoomUI(){const zi=document.getElementById("zIn"),zo=document.getElementById("zOut"),zl=document.getElementById("zLab");if(!zi)return;zi.disabled=ZM>=7.99;zo.disabled=ZM<=Math.min(.25,fitZoom())+.001;zl.textContent=ZM>=10?Math.round(ZM)+"×":(Math.round(ZM*10)/10)+"×"}
+function setZoom(z,cx){z=Math.min(8,Math.max(Math.min(.25,fitZoom()),z));if(Math.abs(z-ZM)<.002)return;
+  const lw=labelW(),r=scroller.getBoundingClientRect(),vis=scroller.clientWidth-lw,off=cx==null?vis/2:Math.min(vis,Math.max(0,cx-r.left-lw)),yA=Y(scroller.scrollLeft+off);
+  if(trip)trip.arrive();ZM=z;SB=SB1*z;W=Math.round(X(Y1));for(const k in laneH)delete laneH[k];
+  draw();scroller.scrollLeft=Math.max(0,X(yA)-off);fitLanes("full");drawLinks();placeWin();zoomUI();try{localStorage.setItem("wt.zoom",z.toFixed(3))}catch(_){}}
+let zAcc=0,zRaf=0,zX=0;
+scroller.addEventListener("wheel",ev=>{if(!(ev.ctrlKey||ev.metaKey)||document.documentElement.classList.contains("down"))return;ev.preventDefault();zAcc+=ev.deltaY*(ev.deltaMode===1?16:1);zX=ev.clientX;
+  if(!zRaf)zRaf=requestAnimationFrame(()=>{zRaf=0;const f=Math.exp(-Math.max(-240,Math.min(240,zAcc))*.004);zAcc=0;setZoom(ZM*f,zX)})},{passive:false});
+scroller.addEventListener("keydown",ev=>{if(ev.ctrlKey||ev.metaKey||ev.altKey||ev.target.closest("input"))return;if(ev.key==="+"||ev.key==="="){ev.preventDefault();setZoom(ZM*1.5)}else if(ev.key==="-"||ev.key==="_"){ev.preventDefault();setZoom(ZM/1.5)}else if(ev.key==="0"){ev.preventDefault();setZoom(1)}});
+scroller.addEventListener("dblclick",ev=>{if(ev.target.closest(".ev,.per,.rl,.tick,button"))return;setZoom(ZM*1.8,ev.clientX)});
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-zoom]");if(!b)return;const k=b.dataset.zoom;setZoom(k==="in"?ZM*1.5:k==="out"?ZM/1.5:k==="all"?fitZoom():1);if(k==="all")scroller.scrollLeft=0});
+function placeBand(){const b=document.getElementById("selband");if(!b)return;if(!band){b.style.display="none";return}b.style.display="";b.style.left=X(band[0])+"px";b.style.width=Math.max(1,X(band[1])-X(band[0]))+"px"}
+/* ---------- overview strip ---------- */
+const ovw=document.getElementById("ovw");const laneIdx={};LANES.forEach((l,i)=>laneIdx[l[0]]=i);
+function drawOverview(){
+  const ow=ovw.clientWidth;if(!ow)return;const k=ow/W,LH=3,H=LANES.length*LH+4;
+  let s="";for(const y of [-8000,-6000,-4000,-3000,-2000,-1000,0,500,1000,1500,1800,1900,2000])s+=`<line class="yr" x1="${(X(y)*k).toFixed(1)}" x2="${(X(y)*k).toFixed(1)}" y1="0" y2="${H}"/>`;
+  LANES.forEach(([key,,,col],i)=>{s+=`<g style="--h:${col}">`;for(const e of events)if(e.lane===key&&active[e.type])s+=`<rect x="${(X(e.s)*k).toFixed(1)}" y="${i*LH+2}" width="${Math.max(1.5,(X(e.e)-X(e.s))*k).toFixed(1)}" height="2"/>`;s+="</g>"});
+  if(thread){const pts=thread.ids.map(t=>[(X(events[t].s)*k).toFixed(1),laneIdx[events[t].lane]*LH+3]);
+    s+=`<polyline class="tp" points="${pts.map(p=>p.join(",")).join(" ")}"/>`+pts.map((p,i)=>i===thread.at?"":`<circle cx="${p[0]}" cy="${p[1]}" r="2.6"/>`).join("")+`<circle class="cur" cx="${pts[thread.at][0]}" cy="${pts[thread.at][1]}" r="4.2"/>`}
+  else if(selected>=0&&selPeriod===null){const e=events[selected];s+=`<circle class="cur" cx="${(X(e.s)*k).toFixed(1)}" cy="${laneIdx[e.lane]*LH+3}" r="4.2"/>`}
+  let t="",last=-99;[-10000,-8000,-6000,-4000,-3000,-2000,-1000,1,500,1000,1500,1800,1900,2000].forEach(y=>{const x=X(y)*k;if(x-last<74||x>ow-40)return;last=x;t+=`<button class="ot" type="button" data-y="${y}" style="left:${x.toFixed(1)}px" aria-label="Go to ${yr(y)}">${yr(y)}</button>`});
+  ovw.classList.toggle("th",!!thread);
+  ovw.innerHTML=`<svg width="${ow}" height="${H}" aria-hidden="true">${s}</svg>${t}<div class="ovwin" id="ovwin"></div>`;placeWin();
+}
+function placeWin(){const w=document.getElementById("ovwin");if(!w)return;const k=ovw.clientWidth/W;w.style.left=(scroller.scrollLeft*k)+"px";w.style.width=Math.max(10,(scroller.clientWidth-labelW())*k)+"px"}
+let ovDrag=false;
+function ovGo(ev){const r=ovw.getBoundingClientRect(),k=r.width/W,vis=scroller.clientWidth-labelW();scroller.scrollLeft=Math.max(0,(ev.clientX-r.left)/k-vis/2)}
+ovw.addEventListener("pointerdown",ev=>{if(ev.target.closest(".ot"))return;ovDrag=true;ovw.setPointerCapture(ev.pointerId);ovGo(ev)});
+ovw.addEventListener("pointermove",ev=>{if(ovDrag)ovGo(ev)});
+["pointerup","pointercancel"].forEach(n=>ovw.addEventListener(n,()=>{ovDrag=false}));
+ovw.addEventListener("click",ev=>{const b=ev.target.closest(".ot");if(b)scrollToYear(+b.dataset.y,true)});
+function evXY(id){const b=chart.querySelector(`.ev[data-id="${id}"]`);if(!b)return null;return [parseFloat(b.style.left)+6,b.closest(".row").offsetTop+parseFloat(b.style.top)+9,b]}
+function drawLinks(){const svg=document.getElementById("conn");if(!svg)return;svg.setAttribute("height",chart.offsetHeight);
+  chart.querySelectorAll(".ev.linked").forEach(b=>b.classList.remove("linked"));let o="";
+  const onTh=thread&&thread.ids.includes(selected);
+  if(selPeriod===null&&selected>=0&&!onTh){const a=evXY(selected);if(a)for(const l of linksOf(selected)){const b=evXY(l.other);if(!b)continue;const my=(a[1]+b[1])/2+(Math.abs(a[1]-b[1])<4?-26:0);
+    o+=`<path class="g${l.g}" d="M${a[0]} ${a[1]}C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}"/><circle cx="${b[0]}" cy="${b[1]}" r="3.5"/>`;b[2].classList.add("linked")}}
+  if(thread)for(let i=0;i<thread.ids.length-1;i++){const a=evXY(thread.ids[i]),b=evXY(thread.ids[i+1]);if(!a||!b)continue;const l=LK.find(l=>(l.a===thread.ids[i]&&l.b===thread.ids[i+1])||(l.b===thread.ids[i]&&l.a===thread.ids[i+1]));const my=(a[1]+b[1])/2+(Math.abs(a[1]-b[1])<4?-26:0);
+    o+=`<path class="th g${l?l.g:"P"}" d="M${a[0]} ${a[1]}C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}"/><circle cx="${a[0]}" cy="${a[1]}" r="3.5"/><circle cx="${b[0]}" cy="${b[1]}" r="3.5"/>`;a[2].classList.add("linked");b[2].classList.add("linked")}
+  svg.innerHTML=o}
+chart.addEventListener("click",ev=>{
+  const ax=ev.target.closest("#axisTrack");if(ax){autoPause();const y0=Y(ev.clientX-ax.getBoundingClientRect().left),st=y0<-4000?50:y0<-1000?10:y0<1000?5:1;selectYear(Math.round(y0/st)*st||1);return}
+  const t=ev.target.closest(".tog");if(t){const k=t.dataset.tog;collapsed.has(k)?collapsed.delete(k):collapsed.add(k);draw();return}
+  const p=ev.target.closest(".per");if(p){autoPause();const [k,i]=p.dataset.per.split(":");selectPeriod(k,+i,false);return}
+  const b=ev.target.closest(".ev");if(b){autoPause();select(+b.dataset.id,false)}});
+chart.addEventListener("pointermove",ev=>{ptrY=ev.clientY;const ov=document.getElementById("overlay");if(!ov)return;const r=ov.getBoundingClientRect(),px=ev.clientX-r.left,c=document.getElementById("cross"),ro=document.getElementById("readout");
+  if(px<0||px>W){c.style.display=ro.style.display="none";return}
+  const y=Y(px),st=y<-4000?50:y<-1000?10:y<1000?5:1;c.style.display=ro.style.display="block";c.style.left=px+"px";ro.style.left=px+"px";ro.textContent=yr(Math.round(y/st)*st||1)});
+chart.addEventListener("pointerleave",()=>{ptrY=null;const c=document.getElementById("cross"),ro=document.getElementById("readout");if(c){c.style.display="none";ro.style.display="none"}});
+
+/* ---------- panel ---------- */
+const panel=document.getElementById("panel");
+let view="home",pend=null,pt=0,raf=0;
+function settle(){if(fitLanes("full"))drawLinks();placeWin();if(pend===null)return;const id=pend;pend=null;
+  const b=chart.querySelector(`.ev[data-id="${id}"]`);if(!b||scroller.scrollHeight<=scroller.clientHeight+1)return;
+  const r=b.getBoundingClientRect(),s=scroller.getBoundingClientRect(),top=s.top+60,bot=Math.min(s.bottom,innerHeight)-16;
+  if(r.top<top)scroller.scrollBy({top:r.top-top-24,behavior:"smooth"});else if(r.bottom>bot)scroller.scrollBy({top:r.bottom-bot+48,behavior:"smooth"})}
+scroller.addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;if(fitLanes("grow"))drawLinks();placeWin()});clearTimeout(pt);pt=setTimeout(settle,420)},{passive:true});
+let rz=0;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{drawOverview();if(fitLanes("full"))drawLinks()},120)});
+function scrollToX(x){const vis=scroller.clientWidth-labelW();if(x<scroller.scrollLeft+30||x>scroller.scrollLeft+vis-240)scroller.scrollTo({left:Math.max(0,x-vis*0.35),behavior:"smooth"})}
+function citeList(keys){return `<ul class="cites">${keys.map(k=>`<li><a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a><span>${esc(REFS[k][0])}</span></li>`).join("")}</ul>`}
+function refTags(r){return r.map(k=>` <a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a>`).join("")}
+function evButton(o,lead){return `<li><button data-id="${o.id}"><span class="ln">${lead}</span><span>${esc(o.title)}<span class="dt">${esc(o.date)}</span></span></button></li>`}
+function mark(){chart.querySelectorAll(".ev").forEach(b=>b.setAttribute("aria-pressed",selPeriod===null&&+b.dataset.id===selected));chart.querySelectorAll(".per").forEach(b=>b.setAttribute("aria-pressed",b.dataset.per===selPeriod));document.getElementById("threadBtn").setAttribute("aria-pressed",view==="home")}
+
+/* ---------- threads ---------- */
+const TG=[["x","The same thing in many places","Parallels"],["c","Across continents","Across continents"],["w","West Asia, Egypt and Europe","West Asia and Europe"],["f","Africa","Africa"],["a","Asia and the steppe","Asia"],["o","Oceania","Oceania"],["m","The Americas","Americas"],["t","Money and trade","Money"],["k","Drinks and drugs","Drinks, drugs"],["g","Crops, metals and goods","Goods"],["i","Ideas and knowledge","Ideas"],["d","Disease, climate and disaster","Disasters"]];
+const threadOK=THREADS.map(t=>t[1].every(x=>byTitle[x]!==undefined));
+const inThreads={};THREADS.forEach(([n,titles],i)=>{if(threadOK[i])titles.forEach((t,j)=>{(inThreads[byTitle[t]]=inThreads[byTitle[t]]||[]).push([i,j])})});
+document.getElementById("threadN").textContent=threadOK.filter(Boolean).length;
+const pc=y=>+(X(y)/W*100).toFixed(2);
+function linkBetween(a,b){return LK.find(l=>(l.a===a&&l.b===b)||(l.b===a&&l.a===b))}
+function openThread(t){thread=t;if(auto)LANES.forEach(l=>collapsed.add(l[0]));t.ids.forEach(x=>{const e=events[x];if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true")}collapsed.delete(e.lane)});
+  selPeriod=null;draw();goTo(t.ids[t.at])}
+function enterThread(i,at){const [name,titles]=THREADS[i];openThread({i,name,ids:titles.map(t=>byTitle[t]),at:at||0})}
+function exitThread(){thread=null;draw();if(view==="event"&&selected>=0)select(selected,false);else if(view==="home")showHome();else{const tb=panel.querySelector(".tbar");if(tb)tb.remove()}}
+function bars(id){const h=abar()+tbar(id);return h?`<div class="bars">${h}</div>`:""}
+function stepThread(d){if(!thread)return;const on=view==="event"&&thread.ids.indexOf(selected)>=0;goTo(thread.ids[on?Math.min(thread.ids.length-1,Math.max(0,thread.at+d)):thread.at])}
+function tbar(id){if(!thread)return "";const n=thread.ids.length,on=thread.ids.indexOf(id)>=0,at=thread.at;
+  return `<div class="tbar"><div class="trow"><span class="lab">${thread.label||"Thread"}</span><span class="tt">${esc(thread.name)}</span><button class="x" data-nav="exit" aria-label="Leave this thread" title="Leave this thread">×</button></div>
+  <div class="trow"><button class="nb" data-nav="prev"${on&&at===0?" disabled":""}>‹ Back</button><span class="dots">${thread.ids.map((t,i)=>`<button class="dot${on&&i===at?" on":i<at||(!on&&i===at)?" done":""}" data-id="${t}" title="${i+1}. ${esc(events[t].title)}" aria-label="Step ${i+1}: ${esc(events[t].title)}"></button>`).join("")}</span><button class="nb" data-nav="next"${on&&at===n-1?" disabled":""}>Next ›</button></div>
+  ${on?`<div class="tstep">Step ${at+1} of ${n}</div>`:`<button class="back" data-id="${thread.ids[at]}">Return to step ${at+1}: ${esc(events[thread.ids[at]].title)}</button>`}</div>`}
+function threadRow(i){const [name,titles]=THREADS[i],ids=titles.map(t=>byTitle[t]),ss=ids.map(x=>events[x].s),a=Math.min(...ss),b=Math.max(...ss);
+  return `<li><button data-thread="${i}"${thread&&thread.i===i?' aria-current="true"':""}><span class="tn">${esc(name)}</span><span class="tm">${ids.length} steps</span><span class="spark" title="${yr(a)} to ${yr(b)}"><i class="run" style="left:${pc(a)}%;width:${(pc(b)-pc(a)).toFixed(2)}%"></i>${ids.map(x=>`<i style="left:${pc(events[x].s)}%;--h:${laneCol[events[x].lane]}"></i>`).join("")}</span></button></li>`}
+function showHome(){
+  setHash("");view="home";selPeriod=null;selected=-1;band=null;mark();placeBand();drawLinks();drawOverview();
+  panel.style.setProperty("--h","var(--sel)");
+  panel.innerHTML=bars(-1)+`<div class="pbody">${auto?"":`<div class="cta"><button class="big" data-auto="start">▶ Start the auto tour</button><p class="intro">Sit back and watch. It picks threads, chains of connected events and single events at random, moves the chart to each one and leaves time to read. Pause it or take over at any point.</p><div class="meta"><button class="pill tchip" data-rand="thread">A random thread</button><button class="pill tchip" data-rand="event">A random event</button><button class="pill tchip" data-rand="lore">A random story or quote</button></div></div>`}<h2>Follow a thread</h2>
+  <p class="intro">A thread traces one story through the chart, step by step: a region, a crop, an idea, a disease. Each step says how it leads to the next and how sure that is. The first group is different. Its threads line up the same development in places that had no contact, such as farming or cities. The strip under each name shows where its steps fall between 10,000 BCE and today, coloured by lane.</p>
+  <p class="intro">Or select any event on the chart to see its date, its sources, what it is connected to and what was happening elsewhere at the time.</p>
+  <div class="meta">${TG.map(([k,lab,sh])=>`<button class="pill tchip" data-g="${k}">${sh}</button>`).join("")}</div>
+  ${TG.map(([k,lab])=>`<div id="tg-${k}"><div class="lab">${lab}${k==="x"?" (parallels, not connections)":""}</div><ul class="tlist">${THREADS.map((t,i)=>t[2]===k&&threadOK[i]?threadRow(i):"").join("")}</ul></div>`).join("")}</div>`;
+  panel.scrollTop=0;
+}
+document.getElementById("threadBtn").onclick=()=>{autoPause();showHome();if(panel.getBoundingClientRect().top>innerHeight-80)panel.scrollIntoView({behavior:"smooth",block:"start"})};
+function select(id,scroll){
+  if(trip)stopTrip();
+  view="event";
+  let on=-1;if(thread){on=thread.ids.indexOf(id);if(on>=0)thread.at=on}
+  selected=id;selPeriod=null;const e=events[id];band=[e.s,e.e];
+  if(auto){auto.seen.add(id);if(autoMove){auto.cur=id;auto.dur=auto.left=dwell(id);auto.t0=performance.now()}}
+  let redraw=false;if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true");redraw=true}
+  if(collapsed.has(e.lane)){collapsed.delete(e.lane);redraw=true}
+  if(redraw)draw();else{mark();placeBand();drawLinks();drawOverview()}
+  if(scroll){if(auto&&autoMove){const vis=scroller.clientWidth-labelW();scroller.scrollTo({left:Math.max(0,X(e.s)-vis*0.3),behavior:"smooth"})}else scrollToX(X(e.s));pend=id;clearTimeout(pt);pt=setTimeout(settle,380)}
+  const w=win(e.s),near=events.filter(o=>o.id!==id&&o.lane!==e.lane&&o.s<=e.e+w&&o.e>=e.s-w).sort((p,q)=>LANES.findIndex(l=>l[0]===p.lane)-LANES.findIndex(l=>l[0]===q.lane)||p.s-q.s).slice(0,24);
+  const pi=periodOf(e),P=pi>=0?PERIODS[e.lane][pi]:null,lk=linksOf(id);
+  let via="",nxt="",steps="";
+  if(on>0){const pv=events[thread.ids[on-1]],l=linkBetween(pv.id,id);via=`<div class="via"><div class="lab">From step ${on}: ${esc(pv.title)}</div>${l?`<p><b class="gr g${l.g}">${GRADE[l.g]}</b> ${esc(l.t)}${refTags(l.r)}</p>`:""}</div>`}
+  if(on>=0){const n=thread.ids.length;
+    if(on<n-1){const nx=events[thread.ids[on+1]];nxt=`<button class="nextb" data-nav="next"><span class="ln">Next<br>step ${on+2}</span><span>${esc(nx.title)}<span class="dt">${esc(nx.date)}</span></span><span class="ar" aria-hidden="true">›</span></button>`}
+    else nxt=`<div class="via"><div class="lab">End of ${thread.i<0?"chain":"thread"}</div><p>${n} steps, from ${yr(events[thread.ids[0]].s)} to ${yr(e.s)}. <button class="lk" data-nav="home">Choose another thread</button></p></div>`;
+    steps=`<div><div class="lab">All ${n} steps</div><ol class="else steps">${thread.ids.map((t,i)=>evButton(events[t],String(i+1)).replace("<button",t===id?'<button aria-current="true"':"<button")).join("")}</ol></div>`}
+  const others=(inThreads[id]||[]).filter(([i])=>!thread||thread.i!==i);
+  panel.style.setProperty("--h",laneCol[e.lane]);
+  panel.innerHTML=bars(id)+`<figure class="fig"><svg viewBox="0 0 320 120" role="img" aria-label="Schematic illustration">${ART[pick(e)]}</svg></figure>
+  <div class="pbody"><div class="meta"><span class="pill t-${e.type}">${shape(e.type,e.c)}${TYPES[e.type]}</span><span class="pill lane">${laneName[e.lane]}</span><button class="pill tchip cp" data-copy>Copy link</button><a class="pill tchip cp seeMap" href="map.html#${e.slug}" style="text-decoration:none">See on map</a>${P?`<button class="pill lane perlink" data-per="${e.lane}:${pi}">${esc(P[2])}</button>`:""}</div>
+  <input class="linkbox" hidden readonly aria-label="Link to this entry">
+  <h2>${esc(e.title)}</h2>
+  <div><div class="when">${esc(e.date)}</div><div style="font-size:13px;color:var(--muted)">${CERT[e.c]}</div></div>
+  ${via}
+  <p>${esc(e.d)}</p>
+  ${e.lore.length?`<div class="lore"><div class="lab">Stories, legends and quotes <span>flavour, not evidence for the date</span></div>${e.lore.map(([k,t,r,by,n,qv])=>k==="quote"?`<p class="qt"><b class="kt">Quote</b> <q>${esc(t)}</q><span class="by">${esc(by)}</span>${n?`<span class="qn">${esc(n)}</span>`:""}<span class="qv q${qv?qv[0]:"0"}">${qv?QVL[qv[0]]+": "+esc(qv[1]):"Wording from memory, not yet checked against a source"}</span></p>`:`<p><b class="kt">${LORE_LAB[k]}</b> ${esc(t)}${refTags(r)}</p>`).join("")}</div>`:""}
+  ${nxt}
+  <div class="hd"><div class="lab">How the date is known</div><p style="font-size:14px">${esc(e.b)}</p></div>
+  ${others.length?`<div><div class="lab">${thread?"Other threads":"Threads"} through this event</div><div class="meta tchips">${others.map(([i,j])=>`<button class="pill tchip" data-thread="${i}" data-at="${j}">${esc(THREADS[i][0])} <span>step ${j+1} of ${THREADS[i][1].length}</span></button>`).join("")}</div></div>`:""}
+  ${lk.length?`<div><div class="lab">Connections</div><ul class="else conn">${lk.map(l=>{const o=events[l.other];return `<li><button data-id="${o.id}"><span class="ln">${l.out?"leads to":"follows from"}<br>${laneName[o.lane]}</span><span>${esc(o.title)}<span class="dt">${esc(o.date)}</span><span class="why"><b class="gr g${l.g}">${GRADE[l.g]}</b> ${esc(l.t)}${refTags(l.r)}</span></span></button></li>`}).join("")}</ul></div>`:""}
+  <div><div class="lab">Elsewhere within ${w} years</div>${near.length?`<ul class="else near">${near.map(o=>evButton(o,laneName[o.lane])).join("")}</ul>`:`<p style="font-size:13.5px;color:var(--muted)">Nothing charted in other lanes for this window.</p>`}</div>
+  ${steps}
+  <details class="refbox"${refOpen?" open":""}><summary><span class="lab">References and source check</span><span class="rn">${e.refs.length} ${e.refs.length===1?"work":"works"}</span></summary><div class="refin"><div><div class="lab">References</div>${citeList(e.refs)}</div>
+  <div class="srcchk"><div class="lab">Source check</div>${e.src.length?`<ul class="srcs">${e.src.map(([k,v,n])=>`<li class="v${v}"><b>${SV[v]}</b> <a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a> <span>${esc(n)}</span></li>`).join("")}</ul><p class="how">From the abstract of the cited paper or, for a book, from other reputable sources; not from the full text. <a href="sources.html">Source ledger</a></p>`:`<p class="how">Not yet done for this entry. The references have been confirmed to exist, but their content has not been re-read against what is written here.</p>`}</div></div></details></div>`;
+  panel.scrollTop=0;
+  if(auto&&autoMove){auto.dur=auto.left=crawlDur();if(auto.playing)autoArm(auto.dur);if(innerWidth<=980&&vmode!=="down"){const m=document.querySelector(".main");window.scrollTo({top:m.getBoundingClientRect().top+scrollY-2})}startCrawl()}
+  setHash(thread&&thread.i>=0&&on>=0?"thread-"+THREADS[thread.i].slug+"-step-"+(on+1):e.slug);
+}
+function selectYear(y){
+  view="year";const w=win(y);selPeriod="@"+y;band=[y-w,y+w];mark();placeBand();drawLinks();drawOverview();
+  let n=0;const blocks=LANES.map(([k,name])=>{const P=PERIODS[k]||[],pi=P.findIndex(p=>y>=p[0]&&y<p[1]);
+    const ev=events.filter(e=>e.lane===k&&active[e.type]&&e.s<=y+w&&e.e>=y-w).sort((a,b)=>a.s-b.s);n+=ev.length;
+    if(!ev.length&&pi<0)return "";
+    return `<div class="xs" style="--h:${laneCol[k]}"><div class="lab"><span>${esc(name)}</span>${pi>=0?`<button class="pill lane perlink" data-per="${k}:${pi}">${esc(P[pi][2])}</button>`:""}</div>${ev.length?`<ul class="else">${ev.map(o=>evButton(o,TYPES[o.type].split(" ")[0])).join("")}</ul>`:`<p style="font-size:13px;color:var(--muted);margin:2px 0 0">Nothing charted in this window.</p>`}</div>`}).join("");
+  panel.style.setProperty("--h","var(--sel)");
+  panel.innerHTML=bars(-1)+`<div class="pbody"><div class="meta"><span class="pill plain">Cross-section</span><button class="pill tchip cp" data-copy>Copy link</button></div><input class="linkbox" hidden readonly aria-label="Link to this cross-section">
+  <h2>Around ${yr(y)}</h2>
+  <div><div class="when">${span(y-w,y+w)}</div><div style="font-size:13px;color:var(--muted)">${n} charted events within ${w} years, lane by lane, with the period each region was in. Being listed together means only that they were contemporary.</div></div>
+  ${blocks}</div>`;
+  panel.scrollTop=0;setHash(yearSlug(y||1));
+}
+function selectPeriod(k,i,scroll){
+  view="period";const p=PERIODS[k][i];selPeriod=k+":"+i;band=[p[0],p[1]];mark();placeBand();drawLinks();drawOverview();
+  if(scroll)scrollToX(X(p[0]));
+  const inside=events.filter(e=>e.lane===k&&e.s<p[1]&&e.e>=p[0]).sort((a,b)=>a.s-b.s);
+  const P=PERIODS[k],prev=P[i-1],next=P[i+1];
+  panel.style.setProperty("--h",laneCol[k]);
+  panel.innerHTML=bars(-1)+`<div class="pbody"><div class="meta"><span class="pill lane">${laneName[k]}</span><span class="pill plain">Period</span></div>
+  <h2>${esc(p[2])}</h2>
+  <div><div class="when">${span(p[0],p[1])}</div><div style="font-size:13px;color:var(--muted)">A conventional label. Authors and subregions draw the boundaries differently.</div></div>
+  <div class="meta">${prev?`<button class="pill lane perlink" data-per="${k}:${i-1}">← ${esc(prev[2])}</button>`:""}${next?`<button class="pill lane perlink" data-per="${k}:${i+1}">${esc(next[2])} →</button>`:""}</div>
+  <div><div class="lab">Periodisation follows</div>${citeList(PSRC[k]||[])}</div>
+  <div><div class="lab">${inside.length} charted events in this period</div><ul class="else">${inside.map(o=>evButton(o,TYPES[o.type].split(" ")[0])).join("")}</ul></div></div>`;
+  panel.scrollTop=0;
+}
+panel.addEventListener("click",ev=>{
+  const au=ev.target.closest("[data-auto]");if(au){const k=au.dataset.auto;
+    if(k==="start"){autoStart();return}
+    if(!auto)return;
+    if(k==="stop")autoStop();else if(k==="toggle"){auto.playing?autoPause():autoResume()}
+    else if(k==="skip"){auto.playing=true;autoAdvance()}else if(k==="jump"){auto.playing=true;autoPick()}
+    else if(k.startsWith("kind:")){const kk=k.slice(5),n=AUTO_KINDS.filter(([x])=>auto.kinds[x]).length;if(auto.kinds[kk]&&n===1)return;auto.kinds[kk]=!auto.kinds[kk];refreshAbar()}
+    const f=panel.querySelector(`.abar [data-auto="${k}"]`);if(f)f.focus({preventScroll:true});return}
+  const rd=ev.target.closest("[data-rand]");if(rd){if(rd.dataset.rand==="lore"){if(thread){thread=null;draw()}goTo(rnd(loreIds))}else if(rd.dataset.rand==="thread")enterThread(rnd(THREADS.map((t,i)=>i).filter(i=>threadOK[i])),0);else{if(thread){thread=null;draw()}goTo(rnd(events).id)}return}
+  const n=ev.target.closest("[data-nav]");if(n){const k=n.dataset.nav;
+    if(k==="exit"){autoPause();exitThread()}else if(k==="home"){autoPause();showHome()}
+    else{const d=k==="next"?1:-1;if(auto&&auto.playing)autoRun(()=>stepThread(d));else stepThread(d)}
+    const f=panel.querySelector(`.tbar [data-nav="${k}"]`);if(f&&!f.disabled)f.focus({preventScroll:true});return}
+  const g=ev.target.closest("[data-g]");if(g){const el=document.getElementById("tg-"+g.dataset.g);if(el){if(panel.scrollHeight>panel.clientHeight+1&&el.offsetParent===panel){const tb=panel.querySelector(".bars");panel.scrollTo({top:el.offsetTop-(tb?tb.offsetHeight:0)-8,behavior:"smooth"})}else el.scrollIntoView({behavior:"smooth",block:"start"})}return}
+  const t=ev.target.closest("[data-thread]");if(t){autoPause();enterThread(+t.dataset.thread,+(t.dataset.at||0));return}
+  const p=ev.target.closest("[data-per]");if(p){autoPause();const [k,i]=p.dataset.per.split(":");selectPeriod(k,+i,true);return}
+  const b=ev.target.closest("button[data-id]");if(b){autoPause();goTo(+b.dataset.id)}});
+panel.addEventListener("change",ev=>{if(ev.target.id==="autoSpeed"&&auto){const was=auto.speed;auto.speed=+ev.target.value;if(auto.playing&&auto.timer){const left=Math.max(800,(auto.left-(performance.now()-auto.t0))*was/auto.speed);auto.dur=auto.dur*was/auto.speed;autoArm(left);refreshAbar();const f=document.getElementById("autoSpeed");if(f)f.focus({preventScroll:true})}}});
+
+let refOpen=false;
+panel.addEventListener("toggle",ev=>{if(ev.target.classList&&ev.target.classList.contains("refbox"))refOpen=ev.target.open},true);
+/* ---------- shareable links ---------- */
+/* Each event, thread step and cross-section has a plain name in the address, such as #black-death, #thread-paper-and-printing-step-3 or #at-1450, so a copied link opens on it. */
+const ART_URL="https://claude.ai/artifact/TDttDAL94STD2kCaX3GZDQ";
+const slugify=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+events.forEach(e=>e.slug=slugify(e.title));const bySlug={};events.forEach(e=>bySlug[e.slug]=e.id);
+THREADS.forEach(t=>t.slug=slugify(t[0]));
+let hashNow="",shareH="",noTrip=false;
+function setHash(h){hashNow=h;shareH=h;const ml=document.getElementById("mapLink");if(ml)ml.href="map.html"+(h&&!h.startsWith("thread-")?"#"+h:"");if(location.hash.slice(1)===h)return;try{history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}catch(_){}}
+function yearSlug(y){return "at-"+(y<0?-y+"-bce":y)}
+function route(h,instant){h=decodeURIComponent(h||"").toLowerCase();if(!h||h.startsWith("ref-"))return false;
+  if(bySlug[h]!==undefined){const id=bySlug[h];if(thread){thread=null;draw()}if(instant){select(id,true);scroller.scrollTo({left:Math.max(0,X(events[id].s)-(scroller.clientWidth-labelW())*.35),behavior:"auto"});fitLanes("full");drawLinks();placeWin()}else goTo(id);return true}
+  let m=h.match(/^thread-(.+?)(?:-step-(\d+))?$/);if(m){const i=THREADS.findIndex(t=>t.slug===m[1]);if(i>=0&&threadOK[i]){noTrip=!!instant;try{enterThread(i,Math.max(0,Math.min(THREADS[i][1].length-1,(+m[2]||1)-1)))}finally{noTrip=false}return true}}
+  m=h.match(/^at-(\d+)(-bce)?$/);if(m){const y=m[2]?-m[1]:+m[1];if(y>=-10000&&y<=2025){selectYear(y||1);scrollToYear(y-40,!instant);return true}}
+  return false}
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h===hashNow)return;hashNow=h;if(route(h,false))autoPause()});
+function shareLink(){return ART_URL+(shareH?"#"+shareH:"")}
+panel.addEventListener("click",ev=>{const c=ev.target.closest("[data-copy]");if(!c)return;ev.stopPropagation();const u=shareLink(),done=t=>{c.textContent=t;setTimeout(()=>{c.textContent="Copy link"},2200)};
+  const fall=()=>{const f=panel.querySelector(".linkbox");if(f){f.hidden=false;f.value=u;f.select()}done("Select and copy")};
+  try{navigator.clipboard.writeText(u).then(()=>done("Link copied"),fall)}catch(_){fall()}},true);
+/* ---------- smooth travel ---------- */
+/* Moving from one event to another never cuts. If the two are connected, a line draws itself along the connection and the view rides along it; otherwise the view glides. The panel fades out on departure and the new entry fades in on arrival. */
+const RMQ=matchMedia("(prefers-reduced-motion: reduce)");
+let trip=null;
+function easeIO(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function camAt(x,y){const vis=scroller.clientWidth-labelW(),L=Math.max(0,Math.min(x-vis*.3,scroller.scrollWidth-scroller.clientWidth));
+  const T=scroller.scrollHeight>scroller.clientHeight+1?Math.max(0,Math.min(y-scroller.clientHeight*.45,scroller.scrollHeight-scroller.clientHeight)):null;return [L,T]}
+function stopTrip(){if(!trip)return;cancelAnimationFrame(trip.raf);const s=document.getElementById("tripsvg");if(s)s.remove();panel.classList.remove("leaving");trip=null}
+function curvePath(a,b){const my=(a[1]+b[1])/2+(Math.abs(a[1]-b[1])<4?-26:0);return `M${a[0]} ${a[1]}C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}`}
+function goTo(id){
+  const from=view==="event"&&selected>=0&&selPeriod===null?selected:-1,am=autoMove;
+  if(RMQ.matches||from===id||noTrip){select(id,true);return}
+  stopTrip();
+  const e=events[id];let rd=false;
+  if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true");rd=true}
+  if(collapsed.has(e.lane)){collapsed.delete(e.lane);rd=true}
+  if(rd)draw();
+  const a=from>=0?evXY(from):null,b=evXY(id);
+  if(!b){select(id,true);return}
+  const lk=a&&linkBetween(from,id)?linkBetween(from,id):null;
+  const x0=scroller.scrollLeft,y0=scroller.scrollTop,[L1,T1]=camAt(b[0],b[1]);
+  const dist=Math.hypot(L1-x0,(T1===null?y0:T1)-y0)+(lk?Math.hypot(b[0]-a[0],b[1]-a[1])*.35:0);
+  const dur=Math.min(lk?3600:3000,Math.max(lk?1300:800,650+dist*.8))*(auto&&am?1.2/auto.speed:1);
+  panel.classList.add("leaving");
+  let path=null,dot=null,halo=null;
+  if(lk){const ov=document.getElementById("overlay"),NS="http://www.w3.org/2000/svg",s=document.createElementNS(NS,"svg");s.id="tripsvg";s.setAttribute("width",W);s.setAttribute("height",chart.offsetHeight);
+    path=document.createElementNS(NS,"path");path.setAttribute("class","g"+lk.g);halo=document.createElementNS(NS,"circle");halo.setAttribute("r","9");halo.setAttribute("class","halo");dot=document.createElementNS(NS,"circle");dot.setAttribute("r","4.5");
+    s.append(path,halo,dot);ov.appendChild(s)}
+  const t0=performance.now();
+  const frame=now=>{if(!trip)return;const t=Math.min(1,(now-t0)/dur),k=easeIO(t);let L,T;
+    if(lk){const A=evXY(from)||a,B=evXY(id)||b;path.setAttribute("d",curvePath(A,B));const len=path.getTotalLength();
+      path.style.strokeDasharray=len+" "+len;path.style.strokeDashoffset=String(len*(1-k));
+      const p=path.getPointAtLength(len*k);dot.setAttribute("cx",p.x);dot.setAttribute("cy",p.y);halo.setAttribute("cx",p.x);halo.setAttribute("cy",p.y);
+      const [Lp,Tp]=camAt(p.x,p.y),w=easeIO(Math.min(1,t*2.2));L=x0+(Lp-x0)*w;T=Tp===null?null:y0+(Tp-y0)*w}
+    else{const B=evXY(id)||b,[Lb,Tb]=camAt(B[0],B[1]);L=x0+(Lb-x0)*k;T=Tb===null?null:y0+(Tb-y0)*k}
+    scroller.scrollLeft=L;if(T!==null)scroller.scrollTop=T;
+    if(t<1)trip.raf=requestAnimationFrame(frame);else arrive()};
+  const arrive=()=>{stopTrip();if(am)autoRun(()=>select(id,true));else select(id,true)};
+  trip={raf:requestAnimationFrame(frame),id,arrive};
+}
+/* Taking the wheel or the scrollbar mid-journey ends it at the destination. */
+["wheel","touchstart"].forEach(n=>scroller.addEventListener(n,()=>{if(trip)trip.arrive()},{passive:true}));
+
+/* ---------- reading crawl ---------- */
+/* During the auto tour the panel scrolls itself at reading pace: it holds on the title and picture, then keeps the line being read about a third of the way down, so it lingers on long passages and moves quickly past short ones. */
+let crawl=0,crawlId=-1,crawlPos=0;
+const MPW=300,LEAD0=2200;
+function words(s){return s?s.trim().split(/\s+/).length:0}
+/* What is read, in page order, and how closely: prose in full, connection notes nearly so, lists of other events and thread steps at a skim. References stay folded and are not timed. */
+const RW=[[".pbody>h2",1],[".pbody .via",1],[".pbody>p",1],[".pbody .lore>p",1],[".pbody .hd p",1],[".pbody .tchips",.3],[".pbody .conn>li",.8],[".pbody .near>li",.4],[".pbody .steps>li",.25]];
+function crawlBlocks(){const set=new Map();for(const [q,k] of RW)panel.querySelectorAll(q).forEach(el=>{if(!el.closest(".refbox"))set.set(el,k)});
+  return [...set].sort((a,b)=>a[0].compareDocumentPosition(b[0])&Node.DOCUMENT_POSITION_FOLLOWING?-1:1).map(([el,k])=>({el,w:Math.max(1,words(el.textContent))*k}))}
+const TAIL=2600;
+function crawlDur(){return Math.round((LEAD0+crawlBlocks().reduce((t,b)=>t+b.w*MPW,0)+TAIL)/auto.speed)}
+function crawlBox(){if(panel.scrollHeight>panel.clientHeight+2&&getComputedStyle(panel).overflowY!=="visible")return "panel";return innerWidth<=980&&vmode!=="down"?"page":null}
+function startCrawl(){cancelAnimationFrame(crawl);if(!auto||RMQ.matches)return;crawlId=selected;const box=crawlBox();if(!box)return;
+  const blocks=crawlBlocks();crawlPos=box==="panel"?panel.scrollTop:scrollY;
+  const tick=now=>{if(!auto||view!=="event"||selected!==crawlId||auto.cur!==crawlId)return;
+    const el=auto.playing&&auto.timer?auto.dur-(auto.left-(now-auto.t0)):auto.dur-auto.left;
+    let tt=(el*auto.speed)-LEAD0,pos=null;
+    const pr=panel.getBoundingClientRect(),base=box==="panel"?pr.top-panel.scrollTop:-scrollY;
+    let end=false;if(tt<0){pos=0}else{end=true;for(const b of blocks){const d=b.w*MPW;const r=b.el.getBoundingClientRect();if(tt<=d){pos=(r.top-base)+r.height*(tt/d);end=false;break}tt-=d;pos=r.bottom-base}}
+    let target;
+    if(box==="panel"){const bars=panel.querySelector(".bars"),bh=bars?bars.offsetHeight:0;const mx=panel.scrollHeight-panel.clientHeight;target=end?mx:pos===0?0:pos-bh-(panel.clientHeight-bh)*.34;target=Math.max(0,Math.min(target,mx))}
+    else{const st=document.querySelector(".main>div:first-child").getBoundingClientRect().bottom,top=Math.max(0,st);target=pos===0?null:end?panel.getBoundingClientRect().bottom+scrollY-innerHeight+16:pos-top-(innerHeight-top)*.3;if(target!==null)target=Math.max(0,Math.min(target,document.documentElement.scrollHeight-innerHeight))}
+    if(target!==null){crawlPos+=(target-crawlPos)*.06;if(Math.abs(target-crawlPos)<.4)crawlPos=target;
+      if(box==="panel"){if(Math.abs(panel.scrollTop-crawlPos)>.5)panel.scrollTop=crawlPos}else if(Math.abs(scrollY-crawlPos)>.5)window.scrollTo(0,crawlPos)}
+    crawl=requestAnimationFrame(tick)};
+  crawl=requestAnimationFrame(tick)}
+/* Scrolling the panel by hand pauses the tour, so the reader is never pulled along against their will. */
+["wheel","touchstart"].forEach(n=>panel.addEventListener(n,ev=>{if(auto&&auto.playing&&view==="event"&&!ev.target.closest(".bars"))autoPause()},{passive:true}));
+
+/* ---------- auto tour ---------- */
+/* Picks at random among whole threads, short chains that follow connections forward, and single events (many of which belong to no thread, and a few have no connections). Any navigation by the user pauses it. */
+let auto=null,autoMove=false;
+const AUTO_KINDS=[["thread","Threads"],["walk","Chains"],["single","Single events"]];
+const outLinks={};LK.forEach(l=>{(outLinks[l.a]=outLinks[l.a]||[]).push(l)});
+const inAnyThread=new Set(Object.keys(inThreads).map(Number));const linked=new Set();LK.forEach(l=>{linked.add(l.a);linked.add(l.b)});
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+function dwell(id){const e=events[id];let w=(e.title+" "+e.d+" "+e.b).split(/\s+/).length;e.lore.forEach(l=>{w+=(l[1]+" "+(l[3]||"")+" "+(l[4]||"")).split(/\s+/).length});if(thread){const on=thread.ids.indexOf(id);if(on>0){const l=linkBetween(thread.ids[on-1],id);if(l)w+=l.t.split(/\s+/).length}}return Math.round((4000+w*300)/auto.speed)}
+function abar(){if(!auto)return "";
+  const st=!auto.playing?"Paused":auto.kind==="thread"?"Following a thread":auto.kind==="walk"?"Following connections":auto.kind==="single"?"A random event":"Starting";
+  let bar="";if(auto.playing&&auto.dur){const rem=Math.max(0,auto.left-(performance.now()-auto.t0));bar=` style="--from:${(100*(1-rem/auto.dur)).toFixed(1)}%;animation:prog ${Math.round(rem)}ms linear forwards"`}
+  return `<div class="abar"><div class="trow"><span class="lab">Auto tour</span><span class="ast">${st}</span><button class="x" data-auto="stop" aria-label="Stop the auto tour" title="Stop the auto tour">×</button></div>
+  <div class="trow"><button class="nb" data-auto="toggle">${auto.playing?"❚❚ Pause":"▶ Resume"}</button><button class="nb" data-auto="skip" title="Go to the next step now">Next ›</button><button class="nb" data-auto="jump" title="Leave this and pick something else at random">Shuffle</button><label class="spd"><select id="autoSpeed" aria-label="Speed" title="Speed">${[[.65,"Slow"],[1,"Normal"],[1.6,"Fast"]].map(([v,l])=>`<option value="${v}"${auto.speed===v?" selected":""}>${l}</option>`).join("")}</select></label></div>
+  <div class="trow"><span class="lab">Include</span>${AUTO_KINDS.map(([k,lab])=>`<button class="chip sm" data-auto="kind:${k}" aria-pressed="${auto.kinds[k]}">${lab}</button>`).join("")}</div>
+  <div class="pbar"><i${bar}></i></div></div>`}
+function refreshAbar(){const b=panel.querySelector(".abar");if(b)b.outerHTML=abar()}
+function autoArm(ms){clearTimeout(auto.timer);auto.left=ms;auto.t0=performance.now();auto.timer=setTimeout(autoAdvance,ms)}
+function autoRun(fn){autoMove=true;try{fn()}finally{autoMove=false}}
+function autoWalk(){
+  for(let n=0;n<14;n++){const starts=events.filter(e=>outLinks[e.id]&&!auto.seen.has(e.id));if(!starts.length)return null;
+    const path=[rnd(starts).id],want=4+Math.floor(Math.random()*3);
+    while(path.length<want){let ls=(outLinks[path[path.length-1]]||[]).filter(l=>!path.includes(l.b));const nx=ls.filter(l=>l.g!=="X");if(nx.length)ls=nx;if(!ls.length)break;const fr=ls.filter(l=>!auto.seen.has(l.b));path.push(rnd(fr.length?fr:ls).b)}
+    if(path.length>=3)return path}
+  return null}
+function autoPick(){
+  if(!auto)return;auto.playing=true;
+  const ks=AUTO_KINDS.map(k=>k[0]).filter(k=>auto.kinds[k]);let pool=ks.filter(k=>!(auto.hist[0]===k&&auto.hist[1]===k));if(!pool.length)pool=ks;
+  const wt={thread:4,walk:3.5,single:2.5};let r=Math.random()*pool.reduce((t,k)=>t+wt[k],0),kind=pool[0];for(const k of pool){r-=wt[k];if(r<=0){kind=k;break}}
+  if(kind==="walk"){const path=autoWalk();if(path){auto.kind="walk";auto.hist.unshift("walk");autoRun(()=>openThread({i:-1,name:"From "+events[path[0]].title,ids:path,at:0,label:"Chain of connections"}));return}kind=ks.includes("single")?"single":"thread"}
+  if(kind==="thread"&&ks.includes("thread")){let c=THREADS.map((t,i)=>i).filter(i=>threadOK[i]&&!auto.seenT.has(i));if(!c.length){auto.seenT.clear();c=THREADS.map((t,i)=>i).filter(i=>threadOK[i])}
+    const i=rnd(c);auto.seenT.add(i);auto.kind="thread";auto.hist.unshift("thread");autoRun(()=>enterThread(i,0));return}
+  let c=events.filter(e=>!auto.seen.has(e.id));if(!c.length){auto.seen.clear();c=events}
+  const loose=c.filter(e=>!inAnyThread.has(e.id)),alone=c.filter(e=>!linked.has(e.id)),tales=c.filter(e=>e.lore.length),r2=Math.random(),e=rnd(alone.length&&r2<.15?alone:tales.length&&r2<.45?tales:loose.length&&r2<.8?loose:c);
+  auto.kind="single";auto.hist.unshift("single");autoRun(()=>{thread=null;LANES.forEach(l=>collapsed.add(l[0]));collapsed.delete(e.lane);draw();goTo(e.id)})}
+function autoAdvance(){if(!auto)return;auto.playing=true;
+  if(thread&&view==="event"&&thread.ids.indexOf(selected)>=0&&thread.at<thread.ids.length-1){if(!auto.kind||auto.kind==="single")auto.kind=thread.i<0?"walk":"thread";autoRun(()=>stepThread(1));return}
+  autoPick()}
+function autoPause(){if(!auto||!auto.playing)return;auto.playing=false;clearTimeout(auto.timer);auto.timer=0;auto.left=Math.max(1500,auto.left-(performance.now()-auto.t0));refreshAbar()}
+function autoResume(){if(!auto)return;auto.playing=true;if(view==="event"&&selected===auto.cur&&auto.left){autoArm(auto.left);refreshAbar()}else autoAdvance()}
+function autoBtnState(){const b=document.getElementById("autoBtn");b.textContent=auto?"■ Stop tour":"▶ Auto tour";b.setAttribute("aria-pressed",!!auto)}
+function autoStart(){if(auto)return;auto={playing:true,speed:1,kinds:{thread:true,walk:true,single:true},seen:new Set(),seenT:new Set(),hist:[],dur:0,left:0,t0:0,timer:0,cur:-1,kind:"",keep:[...collapsed]};
+  document.querySelector(".main").classList.add("autoing");autoBtnState();
+  if(thread&&view==="event"&&thread.ids.indexOf(selected)>=0){auto.kind=thread.i<0?"walk":"thread";if(thread.i>=0)auto.seenT.add(thread.i);LANES.forEach(l=>collapsed.add(l[0]));thread.ids.forEach(x=>collapsed.delete(events[x].lane));draw();autoRun(()=>select(selected,true))}else autoPick()}
+function autoStop(){if(!auto)return;clearTimeout(auto.timer);const keep=auto.keep||[];auto=null;stopTrip();collapsed.clear();keep.forEach(k=>collapsed.add(k));draw();if(view==="event"&&selected>=0){const xy=evXY(selected);if(xy)xy[2].scrollIntoView({block:"nearest",inline:"nearest"})}document.querySelector(".main").classList.remove("autoing");autoBtnState();
+  const b=panel.querySelector(".abar");if(b)b.remove();if(view==="home")showHome()}
+document.getElementById("autoBtn").onclick=()=>{auto?autoStop():autoStart()};
+document.addEventListener("visibilitychange",()=>{if(!auto)return;if(document.hidden){if(auto.playing){autoPause();auto.hid=true}}else if(auto.hid){auto.hid=false;autoResume()}});
+document.addEventListener("keydown",ev=>{if(ev.altKey||ev.ctrlKey||ev.metaKey)return;const t=ev.target;
+  if(auto&&ev.key===" "&&!(t.closest&&t.closest("button,input,select,textarea,a,#scroller"))){auto.playing?autoPause():autoResume();ev.preventDefault();return}
+  if(!thread||(t.closest&&t.closest("input,select,textarea,#scroller")))return;
+  const go=d=>{if(auto&&auto.playing)autoRun(()=>stepThread(d));else stepThread(d)};
+  if(ev.key==="ArrowRight"){go(1);ev.preventDefault()}else if(ev.key==="ArrowLeft"){go(-1);ev.preventDefault()}else if(ev.key==="Escape"){autoPause();exitThread()}});
+
+/* ---------- search ---------- */
+const q=document.getElementById("q"),qres=document.getElementById("qres");
+function runSearch(){const s=q.value.trim().toLowerCase();if(s.length<2){qres.hidden=true;return}
+  const th=THREADS.map((t,i)=>[t,i]).filter(([t,i])=>threadOK[i]&&t[0].toLowerCase().includes(s)).slice(0,4);
+  const hit=events.filter(e=>e.title.toLowerCase().includes(s)).concat(events.filter(e=>!e.title.toLowerCase().includes(s)&&(e.d+" "+e.date+" "+e.lore.map(l=>l[1]+" "+(l[3]||"")+" "+(l[4]||"")).join(" ")).toLowerCase().includes(s))).slice(0,10);
+  qres.innerHTML=th.length||hit.length?th.map(([t,i])=>`<button data-thread="${i}"><b>${esc(t[0])}</b><span>Thread · ${t[1].length} steps</span></button>`).join("")+hit.map(e=>`<button data-id="${e.id}"><b>${esc(e.title)}</b><span>${laneName[e.lane]} · ${esc(e.date)}</span></button>`).join(""):`<div class="none">No event or thread matches.</div>`;qres.hidden=false}
+q.addEventListener("input",runSearch);
+q.addEventListener("keydown",ev=>{if(ev.key==="Enter"){runSearch();const b=qres.querySelector("button");if(b)b.click()}else if(ev.key==="Escape"){qres.hidden=true}});
+qres.addEventListener("click",ev=>{const t=ev.target.closest("button[data-thread]"),b=ev.target.closest("button[data-id]");if(t){autoPause();enterThread(+t.dataset.thread,0)}else if(b){autoPause();goTo(+b.dataset.id)}else return;qres.hidden=true;q.value=""});
+document.addEventListener("click",ev=>{if(!ev.target.closest(".find"))qres.hidden=true});
+document.getElementById("counts").textContent=`${events.length} events, ${LK.length} connections, ${threadOK.filter(Boolean).length} threads, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]!=="quote").length,0)} stories and legends, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote").length,0)} quotes, and ${refKeys.length} references so far.`;
+{const ne=events.filter(e=>e.src.length).length,nq=events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote"&&l[5]).length,0),el=document.getElementById("srcn");if(el)el.textContent=`${ne} of ${events.length} entries have a source check, and ${nq} quotes have been looked up`}
+
+/* ---------- references ---------- */
+/* The numbered list is on references.html, which reads REFS from this page. */
+
+
+/* ---------- down layout ---------- */
+/* An alternative to the wide chart for phones and narrow windows: time runs down the page in rows, a few regions sit side by side as columns, worldwide shocks cross the full width, and entries open in a sheet that slides up from the bottom. Rows widen toward the present like the chart's scale: 500 years each before 4000 BCE, then 250, 100, 50, 20 and 10. Stretches with nothing charted in the chosen regions fold into one line. */
+const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem("wt."+k);localStorage.setItem("wt."+k,v)}catch(_){return null}};
+const vv=document.getElementById("vview"),mainEl=document.querySelector(".main"),peek=document.getElementById("peek");
+let booting=false,acrossDirty=true,sheetIsOpen=false;
+const fontsAtStart=!!(document.fonts&&document.fonts.check&&document.fonts.check('500 14px "EB Garamond"'));
+let vmode=document.documentElement.classList.contains("down")?"down":"across";
+const VPRI=["wasia","eur","easia","sasia","africa","namer","meso","andes","nile","steppe","seasia","oceania"];
+const VMIN=96;
+function vAvail(){const r=(vv.offsetWidth||mainEl.clientWidth||innerWidth)-46;return Math.max(1,Math.floor(r/VMIN))}
+function vDefault(){const n=Math.min(vAvail(),innerWidth<480?3:innerWidth<760?4:6);return VPRI.slice(0,Math.max(2,n))}
+let vcols=(LS("cols")||"").split(",").filter(k=>laneName[k]&&k!=="global");if(!vcols.length)vcols=vDefault();
+let vmerge=LS("merge")==="1",vFollow=true;
+function bsize(y){return y<-4000?500:y<-1000?250:y<1000?100:y<1800?50:y<1900?20:10}
+function bstart(y){const z=bsize(y);return Math.floor(y/z)*z}
+function bnext(y){return y+bsize(y)}
+function shortY(y){if(y<0)return `${nf.format(-y)}<small>bce</small>`;if(y===0)return `1<small>ce</small>`;return y<1000?`${y}<small>ce</small>`:String(y)}
+/* While a thread is open, the columns follow it: the regions it passes through, or one merged list if they will not fit. */
+function vLayout(){
+  if(thread&&vFollow){const ls=[];for(const id of thread.ids){const l=events[id].lane;if(l!=="global"&&!ls.includes(l))ls.push(l)}
+    ls.sort((a,b)=>laneIdx[a]-laneIdx[b]);
+    if(!ls.length)return {cols:[],merge:false,auto:true};
+    if(ls.length<=vAvail()&&ls.length<=4)return {cols:ls,merge:false,auto:true};return {cols:ls,merge:true,auto:true}}
+  let c=vcols.filter(k=>laneName[k]);if(!c.length)c=vDefault();
+  if(!vmerge&&c.length>vAvail())return {cols:c,merge:true,auto:false,squeezed:true};
+  return {cols:c,merge:vmerge,auto:false}}
+let vRows=[];
+function vdraw(){
+  if(vmode!=="down")return;
+  const L=vLayout(),cols=L.merge?[L.cols]:L.cols.map(k=>[k]),n=cols.length;
+  const stepOf={};if(thread)thread.ids.forEach((t,i)=>stepOf[t]=i+1);
+  const B=new Map(),get=y=>{const k=bstart(Math.max(Y0,y));let b=B.get(k);if(!b){b={y:k,cells:cols.map(()=>[]),glob:[]};B.set(k,b)}return b};
+  cols.forEach((keys,ci)=>{for(const key of keys){
+      (PERIODS[key]||[]).forEach((p,i)=>{if(p[0]<Y0||p[0]>2025)return;get(p[0]).cells[ci].push({s:p[0],o:0,h:`<button class="vp" data-per="${key}:${i}" style="--h:${laneCol[key]}" aria-pressed="${selPeriod===key+":"+i}">${keys.length>1?`<i>${esc(laneName[key])}</i>`:""}${esc(p[2])}</button>`})});
+      for(const e of events)if(e.lane===key&&active[e.type]){const st=stepOf[e.id];get(e.s).cells[ci].push({s:e.s,o:1,h:vcard(e,st,keys.length>1)})}}});
+  for(const e of events)if(e.lane==="global"&&active[e.type]){const st=stepOf[e.id];get(e.s).glob.push({s:e.s,h:`<button class="vw vc" data-id="${e.id}" aria-pressed="${selPeriod===null&&e.id===selected}"><span class="vt">${st?`<b class="stp">${st}</b>`:""}<span class="vm t-${e.type} c-${e.c}">${shape(e.type,e.c)}</span><span class="wl">Worldwide</span> ${esc(e.title)}${e.lore.length?'<i class="lo" aria-hidden="true">✦</i>':""}</span><span class="vd">${esc(e.date)}</span></button>`})}
+  const narrow=((vv.offsetWidth||innerWidth)-76)/n<150;vv.classList.toggle("tight",((vv.offsetWidth||innerWidth)-76)/n<125);
+  let h=`<div class="vhead" style="--n:${n}"><button class="vreg" type="button" data-vpick aria-label="Choose regions">Regions<span aria-hidden="true">▾</span></button>${cols.map(keys=>keys.length>1?`<div class="vcol merged"><b>${L.auto?"Regions on this thread":"All chosen regions"}</b><small>${keys.length} in one list</small></div>`:`<div class="vcol" style="--h:${laneCol[keys[0]]}" title="${esc(laneName[keys[0]])}"><b>${narrow?VSHORT[keys[0]]:esc(laneName[keys[0]])}</b></div>`).join("")}</div>`;
+  if(L.auto)h+=`<div class="vnote th">The columns follow this thread. <button type="button" class="lk" data-vfollow="0">Keep my regions</button></div>`;
+  else if(thread&&!vFollow)h+=`<div class="vnote th"><button type="button" class="lk" data-vfollow="1">Show the regions this thread passes through</button></div>`;
+  if(L.squeezed)h+=`<div class="vnote">${L.cols.length} regions will not fit side by side here, so they are merged into one list. Choose fewer under Regions to compare them in columns.</div>`;
+  let y=Y0,gap=null,lastSize=0;vRows=[];
+  const flush=()=>{if(!gap)return;h+=`<div class="vr vgap" data-y="${gap[0]}" data-y2="${gap[1]}"><span class="vy">${shortY(gap[0])}</span><div class="vgl">Nothing charted here, ${span(gap[0],gap[1])}</div></div>`;vRows.push([gap[0],gap[1]]);gap=null};
+  while(y<2026){const z=bsize(y),b=B.get(y),y2=Math.min(2030,y+z);
+    if(z!==lastSize){flush();if(lastSize)h+=`<div class="vstep">From ${yr(y)}, each row is ${z} years</div>`;else h+=`<div class="vstep">Each row is ${z} years; rows get shorter toward the present</div>`;lastSize=z}
+    if(!b){gap?gap[1]=y2:gap=[y,y2]}
+    else{flush();
+      b.cells.forEach(c=>c.sort((p,q)=>p.s-q.s||p.o-q.o));b.glob.sort((p,q)=>p.s-q.s);
+      h+=`<div class="vr" data-y="${y}" data-y2="${y2}"><button class="vy" type="button" data-year="${Math.round((y+y2)/2)||1}" title="What was happening around ${yr(Math.round((y+y2)/2)||1)}">${shortY(y)}</button><div class="vcells" style="--n:${n}">${b.glob.length?`<div class="vg">${b.glob.map(o=>o.h).join("")}</div>`:""}${b.cells.map((c,ci)=>`<div class="vcell"${cols[ci].length===1?` style="--h:${laneCol[cols[ci][0]]}"`:""}>${c.map(o=>o.h).join("")}</div>`).join("")}</div></div>`;vRows.push([y,y2])}
+    y=y2}
+  flush();
+  h+=`<nav class="vrail" id="vrail" aria-label="Jump to a date">${[-10000,-6000,-3000,-1000,1,500,1000,1500,1800,1900,2000].map(y=>`<button type="button" data-jump="${y}">${y<0?nf.format(-y):y}<small>${y<0?"bce":y<1000?"ce":""}</small></button>`).join("")}</nav>`;
+  h+=`<div class="vpick" id="vpick" hidden></div>`;
+  vv.innerHTML=h;vPlaceRail();
+}
+function vcard(e,st,showLane){return `<button class="vc" data-id="${e.id}" aria-pressed="${selPeriod===null&&e.id===selected}"><span class="vt">${st?`<b class="stp">${st}</b>`:""}<span class="vm t-${e.type} c-${e.c}">${shape(e.type,e.c)}</span>${esc(e.title)}${e.lore.length?'<i class="lo" aria-hidden="true">✦</i>':""}</span><span class="vd">${esc(e.date)}${showLane?` · <span class="vln" style="--h:${laneCol[e.lane]}">${esc(laneName[e.lane])}</span>`:""}</span></button>`}
+const VSHORT={wasia:"West Asia",nile:"Egypt & Nile",africa:"Africa",eur:"Europe & Med.",steppe:"Central Asia",sasia:"South Asia",seasia:"SE Asia",easia:"East Asia",oceania:"Oceania",namer:"N. America",meso:"Meso­america",andes:"S. America"};
+/* The rail on the right edge jumps through time; its marks sit where those dates fall in the list. */
+function vPlaceRail(){const r=document.getElementById("vrail");if(!r||vmode!=="down")return;const H=vv.offsetHeight||1,top=vv.offsetTop;
+  r.querySelectorAll("button").forEach(b=>{const el=vRowEl(+b.dataset.jump);b.style.setProperty("--p",el?((el.offsetTop)/H*100).toFixed(2)+"%":"0%")});
+  const R=vv.getBoundingClientRect();r.style.left=(Math.min(innerWidth,R.right)-30)+"px"}
+function vRowEl(y){let best=null;for(const el of vv.querySelectorAll(".vr")){if(+el.dataset.y<=y)best=el;else break}return best}
+/* Smooth, eased page scrolling that the reader can interrupt. */
+let vscr=0;
+function vScrollTo(target,dur,done){cancelAnimationFrame(vscr);const y0=scrollY,d=target-y0;if(RMQ.matches||Math.abs(d)<2){scrollTo(0,target);done&&done();return}
+  dur=dur||Math.min(1100,Math.max(380,260+Math.abs(d)*.35));const t0=performance.now();
+  const f=now=>{const t=Math.min(1,(now-t0)/dur);scrollTo(0,y0+d*easeIO(t));if(t<1)vscr=requestAnimationFrame(f);else{vscr=0;done&&done()}};vscr=requestAnimationFrame(f)}
+["wheel","touchstart"].forEach(n=>addEventListener(n,()=>{if(vscr&&!trip){cancelAnimationFrame(vscr);vscr=0;if(vPending){const f=vPending;vPending=null;f()}}},{passive:true}));
+let vPending=null;
+function vTargetOf(id){return vv.querySelector(`.vc[data-id="${id}"]`)||vRowEl(events[id].s)}
+function vTopRoom(){const hd=vv.querySelector(".vhead");return (hd?hd.offsetHeight:0)+10}
+function vBringIntoView(id,smooth,done){const el=vTargetOf(id);if(!el){done&&done();return}
+  const r=el.getBoundingClientRect(),room=vTopRoom(),limit=sheetIsOpen&&innerWidth<=980?innerHeight*.36:innerHeight-40;
+  if(r.top>=room&&r.bottom<=limit){done&&done();return}
+  const want=scrollY+r.top-room-(sheetIsOpen&&innerWidth<=980?12:innerHeight*.28);
+  if(smooth)vScrollTo(Math.max(0,want),0,done);else{scrollTo(0,Math.max(0,want));done&&done()}}
+function vFlash(id){const el=vv.querySelector(`.vc[data-id="${id}"]`);if(!el)return;el.classList.remove("arrive");void el.offsetWidth;el.classList.add("arrive")}
+/* Going to an event in this layout: the entry fades, the page glides to the event, the new entry fades in. */
+function vGoTo(id){
+  if(trip)stopTrip();const am=autoMove,e=events[id];let rd=false;
+  if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true");rd=true}
+  if(rd)vdraw();
+  const arrive=()=>{vPending=null;panel.classList.remove("leaving");if(am)autoRun(()=>select(id,true));else select(id,true);vFlash(id)};
+  if(RMQ.matches||noTrip){arrive();return}
+  panel.classList.add("leaving");vPending=arrive;
+  vBringIntoView(id,true,()=>{if(vPending===arrive)arrive()})}
+/* ---------- the sheet ---------- */
+const GRAB=`<div class="grab"><span class="gh" aria-hidden="true"></span><button type="button" class="sx" data-sheet="close" aria-label="Close" title="Close">×</button></div>`;
+function sheetMode(){return vmode==="down"&&innerWidth<=980}
+function sheetOpen(){if(!sheetMode()||booting)return;sheetIsOpen=true;panel.classList.add("open");peek.hidden=true;document.documentElement.classList.add("sheet")}
+function sheetClose(){sheetIsOpen=false;panel.classList.remove("open");document.documentElement.classList.remove("sheet");panel.style.transform="";
+  const t=view==="event"&&selected>=0?events[selected].title:view==="year"?"Cross-section":view==="period"?"Period":thread?thread.name:"Threads";peek.innerHTML=`<span aria-hidden="true">▴</span> ${esc(t)}`;peek.hidden=!sheetMode()}
+new MutationObserver(()=>{if(sheetMode()&&!panel.querySelector(":scope>.grab"))panel.insertAdjacentHTML("afterbegin",GRAB)}).observe(panel,{childList:true});
+panel.addEventListener("click",ev=>{if(ev.target.closest('[data-sheet="close"]')){ev.stopPropagation();autoPause();sheetClose()}},true);
+peek.addEventListener("click",()=>{sheetOpen();if(view==="event"&&selected>=0)vBringIntoView(selected,true)});
+/* Drag the handle down to close the sheet. */
+{let y0=null,dy=0;
+  panel.addEventListener("pointerdown",ev=>{if(!sheetMode()||!ev.target.closest(".grab")||ev.target.closest(".sx"))return;y0=ev.clientY;dy=0;panel.setPointerCapture(ev.pointerId);panel.classList.add("drag")});
+  panel.addEventListener("pointermove",ev=>{if(y0===null)return;dy=Math.max(0,ev.clientY-y0);panel.style.transform=`translateY(${dy}px)`});
+  const end=()=>{if(y0===null)return;y0=null;panel.classList.remove("drag");panel.style.transform="";if(dy>70){autoPause();sheetClose()}};
+  panel.addEventListener("pointerup",end);panel.addEventListener("pointercancel",end)}
+/* ---------- the region chooser ---------- */
+function vPick(open){const p=document.getElementById("vpick");if(!p)return;if(!open){p.hidden=true;return}
+  const cap=vAvail();
+  p.innerHTML=`<div class="vpin" role="dialog" aria-label="Choose regions"><div class="lab">Regions to show</div><p>Up to ${cap} fit side by side at this width; more are merged into one list.</p>
+  <div class="vpl">${LANES.filter(l=>l[0]!=="global").map(([k,name,sub,col])=>`<label style="--h:${col}"><input type="checkbox" value="${k}"${vcols.includes(k)?" checked":""}><span>${esc(name)}</span></label>`).join("")}</div>
+  <label class="vmg"><input type="checkbox" id="vmergeBox"${vmerge?" checked":""}><span>Merge them into one list, in date order</span></label>
+  <p class="vsm">Worldwide shocks always cross the full width.</p>
+  <div class="meta"><button type="button" class="pill tchip" data-vall>All regions, one list</button><button type="button" class="pill tchip" data-vdef>Default</button><button type="button" class="chip go" data-vdone>Done</button></div></div>`;
+  p.hidden=false;const f=p.querySelector("input");if(f)f.focus({preventScroll:true})}
+vv.addEventListener("click",ev=>{const t=ev.target;
+  if(t.id==="vpick"){vPick(false);return}
+  if(t.closest("[data-vpick]")){const p=document.getElementById("vpick");vPick(p.hidden);return}
+  const pk=t.closest("#vpick");if(pk){
+    if(t.closest("[data-vall]")){vcols=VPRI.slice();vmerge=true}else if(t.closest("[data-vdef]")){vcols=vDefault();vmerge=false}
+    else if(t.closest("[data-vdone]")){const c=[...pk.querySelectorAll(".vpl input:checked")].map(i=>i.value);if(c.length)vcols=c;vmerge=pk.querySelector("#vmergeBox").checked}
+    else return;
+    vcols.sort((a,b)=>laneIdx[a]-laneIdx[b]);LS("cols",vcols.join(","));LS("merge",vmerge?"1":"0");vFollow=!thread?true:vFollow;vdraw();return}
+  const fl=t.closest("[data-vfollow]");if(fl){vFollow=fl.dataset.vfollow==="1";vdraw();if(selected>=0)vBringIntoView(selected,false);return}
+  const j=t.closest("[data-jump]");if(j){const el=vRowEl(+j.dataset.jump);if(el)vScrollTo(Math.max(0,el.getBoundingClientRect().top+scrollY-vTopRoom()+2));return}
+  const p=t.closest(".vp");if(p){autoPause();const [k,i]=p.dataset.per.split(":");selectPeriod(k,+i,false);return}
+  const y=t.closest("[data-year]");if(y){autoPause();selectYear(+y.dataset.year);return}
+  const b=t.closest(".vc");if(b){autoPause();const id=+b.dataset.id;select(id,false);vBringIntoView(id,true)}});
+/* Drag along the rail to scrub through time. */
+{let on=false;const go=ev=>{const r=document.getElementById("vrail");if(!r)return;const R=r.getBoundingClientRect(),k=Math.min(1,Math.max(0,(ev.clientY-R.top)/R.height));scrollTo(0,vv.offsetTop+k*(vv.offsetHeight-innerHeight*.6))};
+  vv.addEventListener("pointerdown",ev=>{if(ev.target.id!=="vrail")return;on=true;ev.target.setPointerCapture(ev.pointerId);go(ev)});
+  vv.addEventListener("pointermove",ev=>{if(on)go(ev)});["pointerup","pointercancel"].forEach(n=>vv.addEventListener(n,()=>{on=false}))}
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"){const p=document.getElementById("vpick");if(p&&!p.hidden){vPick(false);return}if(sheetIsOpen&&!thread)sheetClose()}});
+/* ---------- switching layouts ---------- */
+document.querySelectorAll("[data-layout]").forEach(b=>b.addEventListener("click",()=>{autoPause();setLayout(b.dataset.layout)}));
+function setLayout(m,first){
+  vmode=m;if(!first)LS("layout",m);
+  document.documentElement.classList.toggle("down",m==="down");mainEl.classList.toggle("vmode",m==="down");
+  document.querySelectorAll("[data-layout]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.layout===m));
+  vv.hidden=m!=="down";
+  if(m==="down"){if(!first){vdraw();if(scrollY>mainEl.offsetTop)scrollTo(0,mainEl.offsetTop-8);if(selected>=0&&view==="event")vBringIntoView(selected,false)}
+    if(!panel.querySelector(":scope>.grab")&&sheetMode())panel.insertAdjacentHTML("afterbegin",GRAB);if(!first)sheetClose()}
+  else{sheetIsOpen=false;panel.classList.remove("open");document.documentElement.classList.remove("sheet");peek.hidden=true;const g=panel.querySelector(":scope>.grab");if(g)g.remove();
+    if(!first&&acrossDirty){_draw0();acrossDirty=false}if(!first){if(scrollY>mainEl.offsetTop)scrollTo(0,mainEl.offsetTop-8);drawOverview();if(fitLanes("full"))drawLinks();placeWin();if(selected>=0&&view==="event")scrollToX(X(events[selected].s))}}}
+/* The existing functions keep working in both layouts; in Down they draw the rows instead of the chart and open the sheet. */
+const _draw0=draw;draw=function(){if(vmode==="down"){acrossDirty=true;vdraw();return}acrossDirty=false;_draw0()};
+const _mark0=mark;mark=function(){_mark0();if(vmode!=="down")return;vv.querySelectorAll(".vc").forEach(b=>b.setAttribute("aria-pressed",selPeriod===null&&+b.dataset.id===selected));vv.querySelectorAll(".vp").forEach(b=>b.setAttribute("aria-pressed",b.dataset.per===selPeriod))};
+const _goTo0=goTo;goTo=function(id){if(vmode==="down")return vGoTo(id);return _goTo0(id)};
+const _select0=select;select=function(id,scroll){_select0(id,scroll);if(vmode==="down"){sheetOpen();if(scroll)vBringIntoView(id,false)}};
+const _selectYear0=selectYear;selectYear=function(y){_selectYear0(y);if(vmode==="down"){sheetOpen();const el=vRowEl(y);if(el&&!booting){const r=el.getBoundingClientRect();if(r.top<vTopRoom()||r.top>innerHeight*.4)vScrollTo(Math.max(0,r.top+scrollY-vTopRoom()-8))}}};
+const _selectPeriod0=selectPeriod;selectPeriod=function(k,i,scroll){_selectPeriod0(k,i,scroll);if(vmode==="down")sheetOpen()};
+const _showHome0=showHome;showHome=function(){_showHome0();if(vmode==="down"){if(booting)return;sheetOpen()}};
+const _exit0=exitThread;exitThread=function(){vFollow=true;_exit0()};
+let vrz=0;addEventListener("resize",()=>{clearTimeout(vrz);vrz=setTimeout(()=>{if(vmode!=="down")return;vdraw();if(!sheetMode()){panel.classList.remove("open");peek.hidden=true;const g=panel.querySelector(":scope>.grab");if(g)g.remove()}else if(!sheetIsOpen)sheetClose()},160)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>vPlaceRail());
+
+/* ---------- start ---------- */
+function start(){const h=location.hash.slice(1);booting=true;let zs=1;try{zs=parseFloat(localStorage.getItem("wt.zoom"))}catch(_){}if(zs>=.12&&zs<=8){ZM=zs;SB=SB1*zs;W=Math.round(X(Y1))}setLayout(vmode,true);draw();zoomUI();showHome();scrollToYear(-3700,false);fitLanes("full");drawLinks();placeWin();booting=false;if(h&&!route(h,true))setHash("")}
+start();
+if(document.fonts&&document.fonts.ready&&!fontsAtStart)document.fonts.ready.then(()=>{if(vmode==="down"){acrossDirty=true;return}const l=scroller.scrollLeft;draw();scroller.scrollLeft=l});
+</script>
+</body>
+</html>

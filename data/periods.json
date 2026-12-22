@@ -1,0 +1,868 @@
+{
+ "periods": {
+  "global": [
+   [
+    -9700,
+    -6236,
+    "Early Holocene (Greenlandian)"
+   ],
+   [
+    -6236,
+    -2250,
+    "Middle Holocene (Northgrippian)"
+   ],
+   [
+    -2250,
+    2030,
+    "Late Holocene (Meghalayan)"
+   ]
+  ],
+  "wasia": [
+   [
+    -9700,
+    -7000,
+    "Pre-Pottery Neolithic"
+   ],
+   [
+    -7000,
+    -5500,
+    "Pottery Neolithic"
+   ],
+   [
+    -5500,
+    -4000,
+    "Ubaid"
+   ],
+   [
+    -4000,
+    -3100,
+    "Uruk"
+   ],
+   [
+    -3100,
+    -2334,
+    "Early Dynastic"
+   ],
+   [
+    -2334,
+    -2004,
+    "Akkad and Ur III"
+   ],
+   [
+    -2004,
+    -1595,
+    "Old Babylonian"
+   ],
+   [
+    -1595,
+    -1155,
+    "Late Bronze Age kingdoms"
+   ],
+   [
+    -1155,
+    -911,
+    "Early Iron Age"
+   ],
+   [
+    -911,
+    -609,
+    "Neo-Assyrian"
+   ],
+   [
+    -609,
+    -539,
+    "Neo-Babylonian"
+   ],
+   [
+    -539,
+    -330,
+    "Achaemenid"
+   ],
+   [
+    -330,
+    -141,
+    "Hellenistic"
+   ],
+   [
+    -141,
+    224,
+    "Parthian"
+   ],
+   [
+    224,
+    651,
+    "Sasanian"
+   ],
+   [
+    651,
+    1258,
+    "Caliphates"
+   ],
+   [
+    1258,
+    1501,
+    "Mongol and Timurid"
+   ],
+   [
+    1501,
+    1918,
+    "Ottoman and Safavid"
+   ],
+   [
+    1918,
+    2030,
+    "Modern states"
+   ]
+  ],
+  "nile": [
+   [
+    -9700,
+    -5500,
+    "Early Holocene foragers"
+   ],
+   [
+    -5500,
+    -4400,
+    "Neolithic"
+   ],
+   [
+    -4400,
+    -3100,
+    "Predynastic"
+   ],
+   [
+    -3100,
+    -2686,
+    "Early Dynastic"
+   ],
+   [
+    -2686,
+    -2181,
+    "Old Kingdom"
+   ],
+   [
+    -2181,
+    -2055,
+    "First Intermediate"
+   ],
+   [
+    -2055,
+    -1650,
+    "Middle Kingdom"
+   ],
+   [
+    -1650,
+    -1550,
+    "Second Intermediate"
+   ],
+   [
+    -1550,
+    -1069,
+    "New Kingdom"
+   ],
+   [
+    -1069,
+    -664,
+    "Third Intermediate"
+   ],
+   [
+    -664,
+    -332,
+    "Late Period"
+   ],
+   [
+    -332,
+    -30,
+    "Ptolemaic"
+   ],
+   [
+    -30,
+    641,
+    "Roman and Byzantine"
+   ],
+   [
+    641,
+    969,
+    "Early Islamic"
+   ],
+   [
+    969,
+    1171,
+    "Fatimid"
+   ],
+   [
+    1171,
+    1250,
+    "Ayyubid"
+   ],
+   [
+    1250,
+    1517,
+    "Mamluk"
+   ],
+   [
+    1517,
+    1882,
+    "Ottoman"
+   ],
+   [
+    1882,
+    1952,
+    "British occupation"
+   ],
+   [
+    1952,
+    2030,
+    "Republic"
+   ]
+  ],
+  "africa": [
+   [
+    -9700,
+    -3500,
+    "Later Stone Age and green Sahara"
+   ],
+   [
+    -3500,
+    -800,
+    "Herders and first farmers"
+   ],
+   [
+    -800,
+    900,
+    "Early Iron Age"
+   ],
+   [
+    900,
+    1500,
+    "Later Iron Age kingdoms"
+   ],
+   [
+    1500,
+    1880,
+    "Atlantic era"
+   ],
+   [
+    1880,
+    1960,
+    "Colonial rule"
+   ],
+   [
+    1960,
+    2030,
+    "Independent states"
+   ]
+  ],
+  "eur": [
+   [
+    -9700,
+    -6500,
+    "Mesolithic"
+   ],
+   [
+    -6500,
+    -3300,
+    "Neolithic"
+   ],
+   [
+    -3300,
+    -1200,
+    "Bronze Age"
+   ],
+   [
+    -1200,
+    -500,
+    "Early Iron Age"
+   ],
+   [
+    -500,
+    -323,
+    "Classical Greece"
+   ],
+   [
+    -323,
+    -27,
+    "Hellenistic and Roman Republic"
+   ],
+   [
+    -27,
+    476,
+    "Roman Empire"
+   ],
+   [
+    476,
+    1000,
+    "Early Middle Ages"
+   ],
+   [
+    1000,
+    1300,
+    "High Middle Ages"
+   ],
+   [
+    1300,
+    1500,
+    "Late Middle Ages"
+   ],
+   [
+    1500,
+    1789,
+    "Early modern"
+   ],
+   [
+    1789,
+    1914,
+    "Nineteenth century"
+   ],
+   [
+    1914,
+    2030,
+    "Twentieth century on"
+   ]
+  ],
+  "steppe": [
+   [
+    -9700,
+    -5000,
+    "Foragers"
+   ],
+   [
+    -5000,
+    -3300,
+    "Eneolithic"
+   ],
+   [
+    -3300,
+    -2500,
+    "Early Bronze Age"
+   ],
+   [
+    -2500,
+    -900,
+    "Middle and Late Bronze Age"
+   ],
+   [
+    -900,
+    -200,
+    "Scythian and Saka Iron Age"
+   ],
+   [
+    -200,
+    300,
+    "Xiongnu and Kushan era"
+   ],
+   [
+    300,
+    552,
+    "Huns and Hephthalites"
+   ],
+   [
+    552,
+    840,
+    "Türk and Uyghur khaganates"
+   ],
+   [
+    840,
+    1206,
+    "Samanids, Karakhanids, Seljuks"
+   ],
+   [
+    1206,
+    1370,
+    "Mongol empire"
+   ],
+   [
+    1370,
+    1500,
+    "Timurid"
+   ],
+   [
+    1500,
+    1865,
+    "Khanates"
+   ],
+   [
+    1865,
+    1917,
+    "Russian and Qing rule"
+   ],
+   [
+    1917,
+    1991,
+    "Soviet era"
+   ],
+   [
+    1991,
+    2030,
+    "Independent states"
+   ]
+  ],
+  "sasia": [
+   [
+    -9700,
+    -7000,
+    "Mesolithic"
+   ],
+   [
+    -7000,
+    -3300,
+    "Neolithic"
+   ],
+   [
+    -3300,
+    -2600,
+    "Early Harappan"
+   ],
+   [
+    -2600,
+    -1900,
+    "Mature Harappan"
+   ],
+   [
+    -1900,
+    -1400,
+    "Late Harappan"
+   ],
+   [
+    -1400,
+    -600,
+    "Vedic"
+   ],
+   [
+    -600,
+    -321,
+    "Mahajanapadas"
+   ],
+   [
+    -321,
+    -185,
+    "Maurya"
+   ],
+   [
+    -185,
+    320,
+    "Post-Maurya kingdoms"
+   ],
+   [
+    320,
+    550,
+    "Gupta"
+   ],
+   [
+    550,
+    1206,
+    "Regional kingdoms"
+   ],
+   [
+    1206,
+    1526,
+    "Delhi Sultanate era"
+   ],
+   [
+    1526,
+    1757,
+    "Mughal"
+   ],
+   [
+    1757,
+    1947,
+    "Company and Crown rule"
+   ],
+   [
+    1947,
+    2030,
+    "Independent states"
+   ]
+  ],
+  "seasia": [
+   [
+    -9700,
+    -2000,
+    "Hoabinhian foragers"
+   ],
+   [
+    -2000,
+    -1000,
+    "Neolithic"
+   ],
+   [
+    -1000,
+    -500,
+    "Bronze Age"
+   ],
+   [
+    -500,
+    200,
+    "Iron Age"
+   ],
+   [
+    200,
+    800,
+    "Early states"
+   ],
+   [
+    800,
+    1400,
+    "Classical states"
+   ],
+   [
+    1400,
+    1680,
+    "Age of commerce"
+   ],
+   [
+    1680,
+    1870,
+    "Late pre-colonial"
+   ],
+   [
+    1870,
+    1945,
+    "High colonial"
+   ],
+   [
+    1945,
+    2030,
+    "Independent states"
+   ]
+  ],
+  "easia": [
+   [
+    -9700,
+    -7000,
+    "Late foragers"
+   ],
+   [
+    -7000,
+    -5000,
+    "Early Neolithic"
+   ],
+   [
+    -5000,
+    -3000,
+    "Middle Neolithic"
+   ],
+   [
+    -3000,
+    -1900,
+    "Late Neolithic (Longshan)"
+   ],
+   [
+    -1900,
+    -1250,
+    "Erlitou and early Shang"
+   ],
+   [
+    -1250,
+    -1046,
+    "Late Shang"
+   ],
+   [
+    -1046,
+    -771,
+    "Western Zhou"
+   ],
+   [
+    -771,
+    -476,
+    "Spring and Autumn"
+   ],
+   [
+    -476,
+    -221,
+    "Warring States"
+   ],
+   [
+    -221,
+    -206,
+    "Qin"
+   ],
+   [
+    -206,
+    220,
+    "Han"
+   ],
+   [
+    220,
+    589,
+    "Period of division"
+   ],
+   [
+    589,
+    907,
+    "Sui and Tang"
+   ],
+   [
+    907,
+    960,
+    "Five Dynasties"
+   ],
+   [
+    960,
+    1279,
+    "Song"
+   ],
+   [
+    1279,
+    1368,
+    "Yuan"
+   ],
+   [
+    1368,
+    1644,
+    "Ming"
+   ],
+   [
+    1644,
+    1912,
+    "Qing"
+   ],
+   [
+    1912,
+    1949,
+    "Republic"
+   ],
+   [
+    1949,
+    2030,
+    "People's Republic"
+   ]
+  ],
+  "oceania": [
+   [
+    -9700,
+    -5000,
+    "Rising seas"
+   ],
+   [
+    -5000,
+    -1350,
+    "Mid-Holocene"
+   ],
+   [
+    -1350,
+    -500,
+    "Lapita"
+   ],
+   [
+    -500,
+    1000,
+    "Ancestral Polynesia and the long pause"
+   ],
+   [
+    1000,
+    1300,
+    "East Polynesian expansion"
+   ],
+   [
+    1300,
+    1770,
+    "Island chiefdoms and states"
+   ],
+   [
+    1770,
+    1900,
+    "European contact and colonisation"
+   ],
+   [
+    1900,
+    2030,
+    "Modern"
+   ]
+  ],
+  "namer": [
+   [
+    -9700,
+    -6000,
+    "Early Archaic"
+   ],
+   [
+    -6000,
+    -3000,
+    "Middle Archaic"
+   ],
+   [
+    -3000,
+    -1000,
+    "Late Archaic"
+   ],
+   [
+    -1000,
+    900,
+    "Woodland"
+   ],
+   [
+    900,
+    1540,
+    "Mississippian and Ancestral Pueblo"
+   ],
+   [
+    1540,
+    1776,
+    "Contact and colonial"
+   ],
+   [
+    1776,
+    1890,
+    "Continental expansion"
+   ],
+   [
+    1890,
+    2030,
+    "Modern"
+   ]
+  ],
+  "meso": [
+   [
+    -9700,
+    -2000,
+    "Archaic"
+   ],
+   [
+    -2000,
+    -1000,
+    "Early Preclassic"
+   ],
+   [
+    -1000,
+    -400,
+    "Middle Preclassic"
+   ],
+   [
+    -400,
+    250,
+    "Late Preclassic"
+   ],
+   [
+    250,
+    600,
+    "Early Classic"
+   ],
+   [
+    600,
+    900,
+    "Late Classic"
+   ],
+   [
+    900,
+    1200,
+    "Early Postclassic"
+   ],
+   [
+    1200,
+    1521,
+    "Late Postclassic"
+   ],
+   [
+    1521,
+    1821,
+    "Colonial"
+   ],
+   [
+    1821,
+    2030,
+    "Independent states"
+   ]
+  ],
+  "andes": [
+   [
+    -9700,
+    -3000,
+    "Preceramic"
+   ],
+   [
+    -3000,
+    -1800,
+    "Late Preceramic"
+   ],
+   [
+    -1800,
+    -900,
+    "Initial Period"
+   ],
+   [
+    -900,
+    -200,
+    "Early Horizon"
+   ],
+   [
+    -200,
+    600,
+    "Early Intermediate"
+   ],
+   [
+    600,
+    1000,
+    "Middle Horizon"
+   ],
+   [
+    1000,
+    1450,
+    "Late Intermediate"
+   ],
+   [
+    1450,
+    1532,
+    "Late Horizon (Inca)"
+   ],
+   [
+    1532,
+    1824,
+    "Colonial"
+   ],
+   [
+    1824,
+    2030,
+    "Republics"
+   ]
+  ]
+ },
+ "sources": {
+  "global": [
+   "walker2018"
+  ],
+  "wasia": [
+   "vandemieroop2016",
+   "kennedy2004"
+  ],
+  "nile": [
+   "shaw2000"
+  ],
+  "africa": [
+   "phillipson2005"
+  ],
+  "eur": [
+   "cunliffe2008"
+  ],
+  "steppe": [
+   "golden2011",
+   "anthony2007"
+  ],
+  "sasia": [
+   "thapar2002",
+   "possehl2002"
+  ],
+  "seasia": [
+   "higham2014",
+   "miksic2017",
+   "reid1993"
+  ],
+  "easia": [
+   "liuchen2012",
+   "loewe1999"
+  ],
+  "oceania": [
+   "kirch2017"
+  ],
+  "namer": [
+   "milner2004"
+  ],
+  "meso": [
+   "pool2007",
+   "martin2008"
+  ],
+  "andes": [
+   "moseley2001"
+  ]
+ }
+}
