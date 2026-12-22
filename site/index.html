@@ -13,10 +13,10 @@
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Plan: a survey-chart look. Cool paper ground, ink text, four pigment colours for event types. Lanes stacked on one smooth, widening time axis; detail panel beside the chart. */
-:root{--hk:100%;--bg:#f1f3f0;--surface:#fbfcfa;--ink:#1a232e;--muted:#566270;--rule:#d3d8d5;--sel:#0c5f80;--c-state:#93323c;--c-tech:#1c6c8a;--c-ideas:#8a6200;--c-env:#2a7848;
+:root{--hk:100%;--bg:#f1f3f0;--surface:#fbfcfa;--ink:#1a232e;--muted:#566270;--rule:#d3d8d5;--sel:#0c5f80;--c-state:#93323c;--c-tech:#1c6c8a;--c-ideas:#8a6200;--c-env:#2a7848;--c-person:#5b4b8a;
 --f-display:"IBM Plex Serif",Georgia,serif;--f-body:"IBM Plex Sans",system-ui,sans-serif;--f-cond:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b}}
-:root[data-theme="dark"]{color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b;--c-person:#b9a8ea}}
+:root[data-theme="dark"]{color-scheme:dark;--hk:58%;--bg:#11161c;--surface:#192029;--ink:#e5e9ed;--muted:#9ba6b2;--rule:#2d3742;--sel:#6cc3e6;--c-state:#e58791;--c-tech:#62bcda;--c-ideas:#e2b658;--c-env:#73d19b;--c-person:#b9a8ea}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body)}
 a{color:var(--sel)}
@@ -173,6 +173,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
   <div class="group"><button class="chip go" id="autoBtn" type="button" aria-pressed="false">▶ Auto tour</button><button class="chip go" id="threadBtn" type="button">Threads <b id="threadN"></b></button><!-- MAP-LINK: remove this anchor and the "seeMap" pill to drop the map view --><a class="chip" id="mapLink" href="map.html">Map view</a></div>
   <div class="group lay" role="group" aria-label="Layout"><span>Layout</span><button class="chip" type="button" data-layout="across" aria-pressed="true" title="Time runs left to right; every region is a lane">Across</button><button class="chip" type="button" data-layout="down" aria-pressed="false" title="Time runs down the page; a few regions side by side. Suits phones">Down</button></div>
   <div class="group zm" role="group" aria-label="Zoom"><span>Zoom</span><button class="chip" type="button" id="zOut" data-zoom="out" aria-label="Zoom out" title="Zoom out ( - )">−</button><span id="zLab" class="zlab" aria-live="polite">1×</span><button class="chip" type="button" id="zIn" data-zoom="in" aria-label="Zoom in" title="Zoom in ( + )">+</button><button class="chip" type="button" data-zoom="all" title="Fit all 12,000 years in the window">All</button><button class="chip" type="button" data-zoom="one" title="Back to the normal scale ( 0 )">Reset</button></div>
+  <div class="group cmp" role="group" aria-label="Regions"><span>Regions</span><button class="chip" type="button" id="cmpBtn" aria-pressed="false" aria-expanded="false" aria-controls="cmpBar" title="Show two regions alone, one above the other">Compare two</button><button class="chip" type="button" id="ordReset" hidden title="Put the regions back in their usual order">Reset order</button><button class="chip" type="button" id="mapTog" aria-pressed="false" title="Show a small map beside the chart that follows the event you open">Map panel</button></div>
   <div class="group" id="typeChips"><span>Show</span></div>
   <div class="group find"><span>Find</span><input id="q" type="search" placeholder="Event, thread, place or word" autocomplete="off" aria-label="Find an event or a thread"><div id="qres" hidden></div></div>
 </div>
@@ -213,7 +214,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
 .ev[aria-pressed="true"] .lbl{background:var(--sel)}
 .ev[aria-pressed="true"] .lbl span{color:var(--bg)}
 .ev[aria-pressed="true"] .lbl svg{color:var(--bg)}
-.t-state{color:var(--c-state)}.t-tech{color:var(--c-tech)}.t-ideas{color:var(--c-ideas)}.t-env{color:var(--c-env)}
+.t-state{color:var(--c-state)}.t-tech{color:var(--c-tech)}.t-ideas{color:var(--c-ideas)}.t-env{color:var(--c-env)}.t-person{color:var(--c-person)}
 .rib{position:absolute;left:0;top:0;right:0;height:17px}
 .per{position:absolute;top:0;height:17px;border:0;border-right:1px solid var(--surface);padding:0;font:500 10.5px/17px var(--f-cond);color:var(--ink);background:color-mix(in srgb,var(--hc) 24%,var(--surface));overflow:clip;white-space:nowrap;text-align:left;cursor:pointer}
 .per:nth-child(even){background:color-mix(in srgb,var(--hc) 13%,var(--surface))}
@@ -256,6 +257,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
 .ev.linked .lbl{outline:1.5px solid var(--sel);outline-offset:1px}
 .hint{font:400 12.5px var(--f-cond);color:var(--muted);padding:6px 2px 0;max-width:110ch}
 </style>
+<div class="wrap cmpbar" id="cmpBar" hidden><label>Compare <select id="cmpA" aria-label="First region"></select></label><label>with <select id="cmpB" aria-label="Second region"></select></label><button class="chip" type="button" id="cmpAll" hidden>Show all regions</button><span class="cmpnote">Only these two lanes are drawn, on the same time axis. Opening an event from another region brings all the lanes back.</span></div>
 <div class="wrap main">
   <div>
     <div class="ovw" id="ovw" aria-label="Overview of the whole time span. Click or drag to move the chart." title="The whole span at a glance. Click or drag to move the chart."></div>
@@ -381,6 +383,8 @@ html.sheet .vrail{opacity:0;pointer-events:none}
 @media (min-width:1800px){.main{grid-template-columns:minmax(0,1fr) 420px;gap:22px}}
 @media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.rl{width:86px;font-size:12px}.rl small{display:none}}
 </style>
+  <!-- MAP-PANEL: remove this element, the "mapTog" button and the map panel script block to drop the map beside the chart -->
+  <div id="mapDock" aria-label="Map"></div>
   <aside class="panel" id="panel" aria-live="polite"></aside>
 <button class="peek" id="peek" type="button" hidden></button>
 </div>
@@ -597,7 +601,41 @@ a.chip{text-decoration:none;color:var(--ink)}
 .ev.m-no:not(.sp)[aria-pressed="true"] svg,.ev.m-no:not(.sp).linked svg{color:inherit;filter:drop-shadow(0 0 0 var(--sel)) drop-shadow(0 0 2px var(--sel))}
 .zm .chip{min-width:34px;justify-content:center}.zm .chip:disabled{opacity:.4;cursor:default}
 .zlab{display:inline-block;min-width:34px;text-align:center;font:500 14px var(--f-body);color:var(--muted);font-variant-numeric:lining-nums}
-html.down .zm{display:none}
+html.down .zm,html.down .cmp,html.down .cmpbar,html.down #mapDock{display:none}
+.ev.sp.t-person .bar{top:7px;height:5px;border:0;border-radius:3px;background:currentColor}
+.ev.sp.t-person.c-B .bar{background:color-mix(in srgb,currentColor 55%,var(--surface))}
+.ev.sp.t-person.c-C .bar{background:repeating-linear-gradient(90deg,currentColor 0 5px,transparent 5px 8px)}
+.ev.sp.t-person .bar::before,.ev.sp.t-person .bar::after{content:"";position:absolute;top:-3px;width:2px;height:11px;background:currentColor}
+.ev.sp.t-person .bar::before{left:0}.ev.sp.t-person .bar::after{right:0}
+.ev.t-person .tt{font-style:italic}
+.chart.compact .ev.sp.t-person .bar{top:4px;height:4px}.chart.compact .ev.sp.t-person .bar::before,.chart.compact .ev.sp.t-person .bar::after{top:-2px;height:8px}
+.rl .mv{float:right;clear:right;display:flex;flex-direction:column;gap:1px;margin-top:3px;opacity:0;transition:opacity .15s}
+.rl:hover .mv,.rl:focus-within .mv{opacity:1}
+@media (hover:none){.rl .mv{opacity:.75}}
+.rl .mv button{width:18px;height:13px;padding:0;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);background:var(--surface);color:var(--muted);font:400 8px/11px var(--f-body);cursor:pointer}
+.rl .mv button:hover{color:var(--ink);border-color:var(--ink)}
+.row:first-of-type+.row .mv button:first-child,.row:last-of-type .mv button:last-child{visibility:hidden}
+.row:has(.tog[aria-expanded="false"]) .mv{display:none}
+.cmpbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-block:2px 10px;font:400 15px var(--f-body)}
+.cmpbar[hidden]{display:none}
+.cmpbar select{font:500 15px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);padding:3px 6px}
+.cmpbar .cmpnote{color:var(--muted);font-style:italic;font-size:14px}
+.chip[hidden]{display:none}
+.cmp .chip[aria-pressed="false"]{opacity:1;text-decoration:none}
+.cmp .chip[aria-pressed="true"]{border-color:var(--sel);background:color-mix(in srgb,var(--sel) 12%,var(--surface))}
+.tlist .why{grid-column:1/-1;font:400 14px/1.35 var(--f-body);color:var(--muted)}
+.tlist.start{margin-bottom:6px}.tlist.start button{padding-bottom:10px;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:0}
+/* the optional map beside the chart */
+#mapDock{display:none}
+.main.mapon{grid-template-columns:minmax(0,1fr) clamp(350px,30vw,560px);grid-template-rows:auto 1fr}
+.main.mapon>div:first-child{grid-row:1/span 2}
+.main.mapon #mapDock{display:block;grid-column:2;grid-row:1;position:sticky;top:12px;z-index:3;border:1px solid var(--ink);background:var(--surface);box-shadow:4px 5px 0 color-mix(in srgb,var(--ink) 10%,transparent)}
+.main.mapon #mapDock iframe{display:block;width:100%;aspect-ratio:1.75/1;border:0}
+.main.mapon #mapDock .mdbar{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:3px 8px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font:400 13.5px var(--f-body);color:var(--muted)}
+.main.mapon #mapDock .mdbar a{color:inherit}
+.main.mapon #mapDock .mdbar button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;padding:0}
+.main.mapon .panel{grid-column:2;grid-row:2;top:calc(22px + var(--mapH,220px));max-height:calc(100vh - 34px - var(--mapH,220px))}
+@media (max-width:980px){.main.mapon{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.main.mapon>div:first-child{grid-row:auto}.main.mapon #mapDock{grid-column:1;grid-row:auto;position:static}.main.mapon .panel{grid-column:1;grid-row:auto;top:auto;max-height:none}}
 .row:has(.tog[aria-expanded="false"]) .rl{padding-top:3px;padding-bottom:3px;white-space:nowrap}
 .row:has(.tog[aria-expanded="false"]) .rl small{display:none}
 .chart.compact .ev{height:12px}
@@ -622,7 +660,7 @@ const LANES=[
  ["namer","North America","North of Mesoamerica","#5b7f2a"],
  ["meso","Mesoamerica","Central America and the Caribbean","#6a3fa0"],
  ["andes","South America","Andes and Amazonia","#47708a"]];
-const TYPES={state:"States and peoples",tech:"Firsts and technologies",ideas:"Religion and ideas",env:"Environmental shocks"};
+const TYPES={state:"States and peoples",tech:"Firsts and technologies",ideas:"Religion and ideas",env:"Environmental shocks",person:"People"};
 const CERT={A:"Fixed to the year",B:"Within decades",C:"A century or more, or disputed"};
 
 // key: [citation, link or "", checked?]
@@ -6923,16 +6961,16 @@ people:'<path class="ig" d="M0 98c40-30 80-30 120-8s80 20 120-6 60-14 80 0v36H0z
 flood:'<rect class="ib" x="70" y="50" width="40" height="48"/><path class="ia" d="M64 52l26-20 26 20z"/><rect class="ib" x="196" y="58" width="34" height="40"/><path class="ia" d="M190 60l23-18 23 18z"/><rect class="ia" opacity=".8" y="80" width="320" height="40"/><path class="il" style="stroke:var(--surface)" d="M0 92'+WV+'"/><path class="il" style="stroke:var(--surface)" d="M-14 106'+WV+'"/>'
 };
 const RULES=[[/industrial/,"factory"],[/age collapse|maya collapse/,"battle"],[/decline/,"sun"],[/pilgrimage/,"people"],[/pyramid/,"pyramid"],[/erupt|volcan/,"volcano"],[/buddh|temple|church|borobudur|khmer|pagan|christian|aten|chavín/,"temple"],[/plague|pandemic|influenza|death|dying|epidemic|rinderpest|covid/,"plague"],[/drought|sahara|famine/,"sun"],[/holocene|cold|winter|ice age/,"ice"],[/writing|alphabet|script|laws|edict|hieroglyph|glyph|long count|treaty|grammar/,"tablet"],[/print|bible|sutra|rigveda|zero|reformation|confucius|democracy|paper|hijra|crucifixion|jerusalem, bab/,"book"],[/millet|rice|maize|cereal|farming|squash|potato|sorghum|crop|farm/,"grain"],[/horse|chariot|wheel|herd|xiongnu|türk|mongol empire/,"wheel"],[/voyage|fleet|lapita|norse|portuguese|slave trade|swahili/,"ship"],[/copper|bronze|iron|gold|smelting|silver|gunpowder/,"furnace"],[/stonehenge|megalith|enclosure|göbekli|nan madol/,"megalith"],[/mound|platform|cahokia|hopewell/,"mound"],[/migration|spread|ancestry|reach/,"people"],[/\bwar\b|battle|conquest|sack|take|fall|defeat|revolt|rebellion|revolution|stop|seize|raid/,"battle"],[/city|cities|uruk|caral|teotihuacan|baghdad|tenochtitlan|zimbabwe|alexandria|chaco|jenne|mapungubwe|liangzhu|erlitou|shimao|tiwanaku|çatalhöyük|moche|wari|ghana|aksum/,"city"],[/industrial|acceleration/,"factory"]];
-function pick(e){if(e.ill)return e.ill;const t=e.title.toLowerCase();for(const [re,k] of RULES)if(re.test(t))return k;return {env:"sun",tech:"tablet",ideas:"book",state:"stela"}[e.type]}
+function pick(e){if(e.ill)return e.ill;const t=e.title.toLowerCase();for(const [re,k] of RULES)if(re.test(t))return k;return {env:"sun",tech:"tablet",ideas:"book",state:"stela",person:"people"}[e.type]}
 
 const laneName={};LANES.forEach(l=>laneName[l[0]]=l[1]);
-const active={state:true,tech:true,ideas:true,env:true};
+const active={state:true,tech:true,ideas:true,env:true,person:true};
 let selected=-1;
 
 function shape(type,c){
   const fo=c==="A"?"1":c==="B"?".3":"0";
   const a=`fill="currentColor" fill-opacity="${fo}" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"`;
-  const g=type==="state"?`<rect x="1.6" y="1.6" width="8.8" height="8.8" ${a}/>`:type==="tech"?`<circle cx="6" cy="6" r="4.6" ${a}/>`:type==="ideas"?`<path d="M6 .8 11.2 6 6 11.2 .8 6z" ${a}/>`:`<path d="M6 1.2 11.2 10.6H.8z" ${a}/>`;
+  const g=type==="state"?`<rect x="1.6" y="1.6" width="8.8" height="8.8" ${a}/>`:type==="tech"?`<circle cx="6" cy="6" r="4.6" ${a}/>`:type==="ideas"?`<path d="M6 .8 11.2 6 6 11.2 .8 6z" ${a}/>`:type==="person"?`<circle cx="6" cy="3.3" r="2.3" ${a}/><path d="M1.5 11.2c0-3 2-4.3 4.5-4.3s4.5 1.3 4.5 4.3z" ${a}/>`:`<path d="M6 1.2 11.2 10.6H.8z" ${a}/>`;
   return `<svg class="mk" viewBox="0 0 12 12" aria-hidden="true">${g}</svg>`;
 }
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
@@ -6953,6 +6991,18 @@ let ROW=23,compact=false;const RIB=22;
 /* How much an event matters when labels compete for room: threads it belongs to, then connections, then stories. */
 let PRI=null;function pri(){if(PRI)return PRI;PRI=events.map(e=>((inThreads[e.id]||[]).length)*3+(e.lore.length?1:0));LK.forEach(l=>{PRI[l.a]+=1;PRI[l.b]+=1});return PRI}
 const collapsed=new Set();
+/* The order of the lanes can be changed, and two regions can be shown alone, one above the other. */
+let lorder=LANES.map(l=>l[0]),only=null;
+try{const sv=(localStorage.getItem("wt.order")||"").split(",");if(sv.length===LANES.length&&LANES.every(l=>sv.includes(l[0])))lorder=sv}catch(_){}
+function lanesNow(){const m={};LANES.forEach(l=>m[l[0]]=l);return (only||lorder).map(k=>m[k])}
+function orderUI(){const r=document.getElementById("ordReset");if(r)r.hidden=lorder.every((k,i)=>k===LANES[i][0])}
+function moveLane(k,d){const i=lorder.indexOf(k),j=i+d;if(j<0||j>=lorder.length)return;lorder.splice(i,1);lorder.splice(j,0,k);try{localStorage.setItem("wt.order",lorder.join(","))}catch(_){}
+  draw();orderUI();const b=chart.querySelector(`[data-mv="${k}:${d}"]`);if(b){b.focus({preventScroll:true});b.closest(".row").scrollIntoView({block:"nearest"})}}
+function cmpUI(){const b=document.getElementById("cmpBtn"),bar=document.getElementById("cmpBar");if(!b)return;b.setAttribute("aria-pressed",!!only);b.setAttribute("aria-expanded",!!only);bar.hidden=!only;document.getElementById("cmpAll").hidden=!only;
+  if(only){document.getElementById("cmpA").value=only[0];document.getElementById("cmpB").value=only[1]}}
+function setCompare(a,b){if(a&&b&&a!==b){only=[a,b];collapsed.delete(a);collapsed.delete(b)}else only=null;for(const k in laneH)delete laneH[k];const l=scroller.scrollLeft;draw();scroller.scrollLeft=l;cmpUI();
+  if(view==="event"&&selected>=0&&only&&!only.includes(events[selected].lane))showHome()}
+function laneShown(k){let rd=false;if(only&&!only.includes(k)){only=null;for(const x in laneH)delete laneH[x];cmpUI();rd=true}if(collapsed.has(k)){collapsed.delete(k);rd=true}return rd}
 let band=null,selPeriod=null;
 const byTitle={};events.forEach(e=>byTitle[e.title]=e.id);
 const PAR=new Set(["Confucius|Death of the Buddha","Death of the Buddha|Death of Socrates","Diamond Sutra printed|Gutenberg's printed Bible"]);
@@ -7112,6 +7162,7 @@ const THREADS=[
  ["India since independence", ["Independence and Partition", "Constitution of India", "Green Revolution", "Bhopal gas disaster", "India opens its economy"], "a"],
  ["Mexico after the revolution", ["Mexican Revolution", "Cárdenas's reforms", "Tlatelolco massacre", "Zapatista uprising", "PRI loses the presidency"], "a"],
  ["The nuclear Pacific", ["Nuclear tests in the Marshall Islands", "British nuclear tests in Australia and the Pacific", "Partial Test Ban Treaty", "French nuclear tests in Polynesia", "Rainbow Warrior sunk", "Comprehensive Test Ban Treaty"], "d"]];
+const START=[{"thread": "Farming begins, many times", "why": "Nine places that took up farming on their own, from West Asia to New Guinea. A good first look at how the chart lines regions up."}, {"thread": "The Silk Roads", "why": "From a Han envoy's journey west to the Mongol empire and the Black Death, along the routes across Central Asia."}, {"thread": "Plague", "why": "One disease across 5,000 years: steppe herders, Justinian's empire, the Black Death, and the germ theory and antibiotics that followed."}, {"thread": "The Mongol conquests", "why": "Eighty years of campaigns from Kyiv and Baghdad to Japan and Vietnam, and where they were stopped."}, {"thread": "Sugar", "why": "A crop from New Guinea carried through India and the Mediterranean to Brazil and the Caribbean, and the slavery and emancipation tied to it."}, {"thread": "After Columbus", "why": "What followed 1492 in the Americas: epidemics, the slave trade, the sugar islands and the Haitian Revolution."}, {"thread": "Austronesian voyagers", "why": "Seafarers who settled islands from Madagascar to Rapa Nui over about three thousand years."}, {"thread": "Paper and print", "why": "Paper and printing in China and Korea, then Gutenberg's press and the Reformation."}, {"thread": "Coffee", "why": "From Sufi gatherings in Yemen to coffeehouses in Istanbul and London and plantations in Java and Brazil."}, {"thread": "The West African Sahel", "why": "Early pottery and millet, then Ghana, Mali and Songhay on the southern edge of the Sahara."}, {"thread": "The Andes", "why": "From Caral to the Inca empire, the Spanish conquest and independence."}, {"thread": "The Cold War", "why": "From 1945 to the end of the Soviet Union, by way of Korea, Cuba and Vietnam."}];
 let thread=null;
 const LK=LINKS.map(l=>({a:byTitle[l[0]],b:byTitle[l[1]],t:l[2],g:grade(l),r:l[4]||[]})).filter(l=>l.a!==undefined&&l.b!==undefined);
 function linksOf(id){return LK.filter(l=>l.a===id||l.b===id).map(l=>({other:l.a===id?l.b:l.a,out:l.a===id,t:l.t,g:l.g,r:l.r})).sort((p,q)=>"DPSX".indexOf(p.g)-"DPSX".indexOf(q.g))}
@@ -7126,7 +7177,7 @@ function draw(){
   h+=`<div class="readout" id="readout"></div></div></div>`;
   const stepOf={};if(thread)thread.ids.forEach((t,i)=>stepOf[t]=i+1);
   laneRows=[];
-  for(const [key,name,sub,col] of LANES){
+  for(const [key,name,sub,col] of lanesNow()){
     const all=events.filter(e=>e.lane===key),list=all.filter(e=>active[e.type]).sort((p,q)=>p.s-q.s),isC=collapsed.has(key);
     const rib=(PERIODS[key]||[]).map((p,i)=>`<button class="per" data-per="${key}:${i}" aria-pressed="${selPeriod===key+":"+i}" title="${esc(p[2])}: ${span(p[0],p[1])}" style="left:${X(p[0])}px;width:${X(p[1])-X(p[0])}px"><span>${esc(p[2])}</span></button>`).join("");
     const rows=[],items=[];let out="";
@@ -7137,7 +7188,7 @@ function draw(){
       const free=(r,a,b,g)=>{const R=rows[r];if(!R)return true;for(const it of R)if(a<it[1]+g&&b>it[0]-g)return false;return true};
       for(const e of ord){
         const st=stepOf[e.id],x1=X(e.s)-6,bw=e.span?Math.max(8,X(e.e)-X(e.s)):0,tw=textW(e.title)+(st?20:0)+(e.lore.length?12:0);
-        const inside=e.span&&bw>=tw+26,wl=inside?bw+8:e.span?bw+14+tw+6:tw+24,wm=e.span?bw+8:compact?11:16;
+        const inside=e.span&&e.type!=="person"&&bw>=tw+26,wl=inside?bw+8:e.span?bw+14+tw+6:tw+24,wm=e.span?bw+8:compact?11:16;
         let r=0,mode;while(r<LABROWS&&!free(r,x1,x1+wl,7))r++;
         if(r<LABROWS)mode=inside?"in":"rt";
         else if(st||(e.span&&!compact)){mode=inside?"in":"rt";while(!free(r,x1,x1+wl,7))r++}
@@ -7151,7 +7202,7 @@ function draw(){
     }
     laneRows.push({key,items,isC});
     const hh=isC?RIB:(laneH[key]||RIB+12+ROW);
-    h+=`<div class="row${hh>RIB+12+ROW?" tall":""}" data-lane="${key}" style="--h:${col}"><div class="rl"${isC?"":` style="height:${hh}px"`} title="${esc(sub||name)}"><button class="tog" data-tog="${key}" aria-expanded="${!isC}" aria-label="${isC?"Expand":"Collapse"} ${name}">${isC?"+":"–"}</button>${name}<small>${all.length} events</small>${sub&&!isC?`<small class="sub">${sub}</small>`:""}</div><div class="track" style="width:${W}px;height:${hh}px"><div class="rib">${rib}</div>${out}</div></div>`;
+    h+=`<div class="row${hh>RIB+12+ROW?" tall":""}" data-lane="${key}" style="--h:${col}"><div class="rl"${isC?"":` style="height:${hh}px"`} title="${esc(sub||name)}"><button class="tog" data-tog="${key}" aria-expanded="${!isC}" aria-label="${isC?"Expand":"Collapse"} ${name}">${isC?"+":"–"}</button>${only?"":`<span class="mv"><button data-mv="${key}:-1" aria-label="Move ${name} up" title="Move this region up">▲</button><button data-mv="${key}:1" aria-label="Move ${name} down" title="Move this region down">▼</button></span>`}${name}<small>${all.length} events</small>${sub&&!isC?`<small class="sub">${sub}</small>`:""}</div><div class="track" style="width:${W}px;height:${hh}px"><div class="rib">${rib}</div>${out}</div></div>`;
   }
   chart.classList.add("instant");chart.innerHTML=h;chart.style.setProperty("--rlw",labelW()+"px");chart.classList.toggle("threading",!!thread);chart.classList.toggle("compact",compact);
   laneRows.forEach(lr=>{lr.el=chart.querySelector(`.row[data-lane="${lr.key}"] .track`)});
@@ -7227,6 +7278,7 @@ function drawLinks(){const svg=document.getElementById("conn");if(!svg)return;sv
   svg.innerHTML=o}
 chart.addEventListener("click",ev=>{
   const ax=ev.target.closest("#axisTrack");if(ax){autoPause();const y0=Y(ev.clientX-ax.getBoundingClientRect().left),st=y0<-4000?50:y0<-1000?10:y0<1000?5:1;selectYear(Math.round(y0/st)*st||1);return}
+  const mv=ev.target.closest("[data-mv]");if(mv){const [k,d]=mv.dataset.mv.split(":");moveLane(k,+d);return}
   const t=ev.target.closest(".tog");if(t){const k=t.dataset.tog;collapsed.has(k)?collapsed.delete(k):collapsed.add(k);draw();return}
   const p=ev.target.closest(".per");if(p){autoPause();const [k,i]=p.dataset.per.split(":");selectPeriod(k,+i,false);return}
   const b=ev.target.closest(".ev");if(b){autoPause();select(+b.dataset.id,false)}});
@@ -7257,7 +7309,7 @@ const inThreads={};THREADS.forEach(([n,titles],i)=>{if(threadOK[i])titles.forEac
 document.getElementById("threadN").textContent=threadOK.filter(Boolean).length;
 const pc=y=>+(X(y)/W*100).toFixed(2);
 function linkBetween(a,b){return LK.find(l=>(l.a===a&&l.b===b)||(l.b===a&&l.a===b))}
-function openThread(t){thread=t;if(auto)LANES.forEach(l=>collapsed.add(l[0]));t.ids.forEach(x=>{const e=events[x];if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true")}collapsed.delete(e.lane)});
+function openThread(t){thread=t;if(auto)LANES.forEach(l=>collapsed.add(l[0]));t.ids.forEach(x=>{const e=events[x];if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true")}laneShown(e.lane)});
   selPeriod=null;draw();goTo(t.ids[t.at])}
 function enterThread(i,at){const [name,titles]=THREADS[i];openThread({i,name,ids:titles.map(t=>byTitle[t]),at:at||0})}
 function exitThread(){thread=null;draw();if(view==="event"&&selected>=0)select(selected,false);else if(view==="home")showHome();else{const tb=panel.querySelector(".tbar");if(tb)tb.remove()}}
@@ -7267,12 +7319,12 @@ function tbar(id){if(!thread)return "";const n=thread.ids.length,on=thread.ids.i
   return `<div class="tbar"><div class="trow"><span class="lab">${thread.label||"Thread"}</span><span class="tt">${esc(thread.name)}</span><button class="x" data-nav="exit" aria-label="Leave this thread" title="Leave this thread">×</button></div>
   <div class="trow"><button class="nb" data-nav="prev"${on&&at===0?" disabled":""}>‹ Back</button><span class="dots">${thread.ids.map((t,i)=>`<button class="dot${on&&i===at?" on":i<at||(!on&&i===at)?" done":""}" data-id="${t}" title="${i+1}. ${esc(events[t].title)}" aria-label="Step ${i+1}: ${esc(events[t].title)}"></button>`).join("")}</span><button class="nb" data-nav="next"${on&&at===n-1?" disabled":""}>Next ›</button></div>
   ${on?`<div class="tstep">Step ${at+1} of ${n}</div>`:`<button class="back" data-id="${thread.ids[at]}">Return to step ${at+1}: ${esc(events[thread.ids[at]].title)}</button>`}</div>`}
-function threadRow(i){const [name,titles]=THREADS[i],ids=titles.map(t=>byTitle[t]),ss=ids.map(x=>events[x].s),a=Math.min(...ss),b=Math.max(...ss);
-  return `<li><button data-thread="${i}"${thread&&thread.i===i?' aria-current="true"':""}><span class="tn">${esc(name)}</span><span class="tm">${ids.length} steps</span><span class="spark" title="${yr(a)} to ${yr(b)}"><i class="run" style="left:${pc(a)}%;width:${(pc(b)-pc(a)).toFixed(2)}%"></i>${ids.map(x=>`<i style="left:${pc(events[x].s)}%;--h:${laneCol[events[x].lane]}"></i>`).join("")}</span></button></li>`}
+function threadRow(i,why){const [name,titles]=THREADS[i],ids=titles.map(t=>byTitle[t]),ss=ids.map(x=>events[x].s),a=Math.min(...ss),b=Math.max(...ss);
+  return `<li><button data-thread="${i}"${thread&&thread.i===i?' aria-current="true"':""}><span class="tn">${esc(name)}</span><span class="tm">${ids.length} steps</span>${why?`<span class="why">${esc(why)}</span>`:""}<span class="spark" title="${yr(a)} to ${yr(b)}"><i class="run" style="left:${pc(a)}%;width:${(pc(b)-pc(a)).toFixed(2)}%"></i>${ids.map(x=>`<i style="left:${pc(events[x].s)}%;--h:${laneCol[events[x].lane]}"></i>`).join("")}</span></button></li>`}
 function showHome(){
   setHash("");view="home";selPeriod=null;selected=-1;band=null;mark();placeBand();drawLinks();drawOverview();
   panel.style.setProperty("--h","var(--sel)");
-  panel.innerHTML=bars(-1)+`<div class="pbody">${auto?"":`<div class="cta"><button class="big" data-auto="start">▶ Start the auto tour</button><p class="intro">Sit back and watch. It picks threads, chains of connected events and single events at random, moves the chart to each one and leaves time to read. Pause it or take over at any point.</p><div class="meta"><button class="pill tchip" data-rand="thread">A random thread</button><button class="pill tchip" data-rand="event">A random event</button><button class="pill tchip" data-rand="lore">A random story or quote</button></div></div>`}<h2>Follow a thread</h2>
+  panel.innerHTML=bars(-1)+`<div class="pbody">${auto?"":`<div class="cta"><button class="big" data-auto="start">▶ Start the auto tour</button><p class="intro">Sit back and watch. It picks threads, chains of connected events and single events at random, moves the chart to each one and leaves time to read. Pause it or take over at any point.</p><div class="meta"><button class="pill tchip" data-rand="thread">A random thread</button><button class="pill tchip" data-rand="event">A random event</button><button class="pill tchip" data-rand="lore">A random story or quote</button></div></div>`}${START.length?`<h2>Start here</h2><p class="intro">New to the chart? These ${START.length} threads are a good way in. Each one walks you through a story step by step.</p><ul class="tlist start">${START.map(s=>{const i=THREADS.findIndex(t=>t[0]===s.thread);return i>=0&&threadOK[i]?threadRow(i,s.why):""}).join("")}</ul>`:""}<h2>All threads</h2>
   <p class="intro">A thread traces one story through the chart, step by step: a region, a crop, an idea, a disease. Each step says how it leads to the next and how sure that is. The first group is different. Its threads line up the same development in places that had no contact, such as farming or cities. The strip under each name shows where its steps fall between 10,000 BCE and today, coloured by lane.</p>
   <p class="intro">Or select any event on the chart to see its date, its sources, what it is connected to and what was happening elsewhere at the time.</p>
   <div class="meta">${TG.map(([k,lab,sh])=>`<button class="pill tchip" data-g="${k}">${sh}</button>`).join("")}</div>
@@ -7287,7 +7339,7 @@ function select(id,scroll){
   selected=id;selPeriod=null;const e=events[id];band=[e.s,e.e];
   if(auto){auto.seen.add(id);if(autoMove){auto.cur=id;auto.dur=auto.left=dwell(id);auto.t0=performance.now()}}
   let redraw=false;if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true");redraw=true}
-  if(collapsed.has(e.lane)){collapsed.delete(e.lane);redraw=true}
+  if(laneShown(e.lane))redraw=true;
   if(redraw)draw();else{mark();placeBand();drawLinks();drawOverview()}
   if(scroll){if(auto&&autoMove){const vis=scroller.clientWidth-labelW();scroller.scrollTo({left:Math.max(0,X(e.s)-vis*0.3),behavior:"smooth"})}else scrollToX(X(e.s));pend=id;clearTimeout(pt);pt=setTimeout(settle,380)}
   const w=win(e.s),near=events.filter(o=>o.id!==id&&o.lane!==e.lane&&o.s<=e.e+w&&o.e>=e.s-w).sort((p,q)=>LANES.findIndex(l=>l[0]===p.lane)-LANES.findIndex(l=>l[0]===q.lane)||p.s-q.s).slice(0,24);
@@ -7375,7 +7427,7 @@ const slugify=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
 events.forEach(e=>e.slug=slugify(e.title));const bySlug={};events.forEach(e=>bySlug[e.slug]=e.id);
 THREADS.forEach(t=>t.slug=slugify(t[0]));
 let hashNow="",shareH="",noTrip=false;
-function setHash(h){hashNow=h;shareH=h;const ml=document.getElementById("mapLink");if(ml)ml.href="map.html"+(h&&!h.startsWith("thread-")?"#"+h:"");if(location.hash.slice(1)===h)return;try{history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}catch(_){}}
+function setHash(h){hashNow=h;shareH=h;mapShow();const ml=document.getElementById("mapLink");if(ml)ml.href="map.html"+(h&&!h.startsWith("thread-")?"#"+h:"");if(location.hash.slice(1)===h)return;try{history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}catch(_){}}
 function yearSlug(y){return "at-"+(y<0?-y+"-bce":y)}
 function route(h,instant){h=decodeURIComponent(h||"").toLowerCase();if(!h||h.startsWith("ref-"))return false;
   if(bySlug[h]!==undefined){const id=bySlug[h];if(thread){thread=null;draw()}if(instant){select(id,true);scroller.scrollTo({left:Math.max(0,X(events[id].s)-(scroller.clientWidth-labelW())*.35),behavior:"auto"});fitLanes("full");drawLinks();placeWin()}else goTo(id);return true}
@@ -7397,12 +7449,13 @@ function camAt(x,y){const vis=scroller.clientWidth-labelW(),L=Math.max(0,Math.mi
 function stopTrip(){if(!trip)return;cancelAnimationFrame(trip.raf);const s=document.getElementById("tripsvg");if(s)s.remove();panel.classList.remove("leaving");trip=null}
 function curvePath(a,b){const my=(a[1]+b[1])/2+(Math.abs(a[1]-b[1])<4?-26:0);return `M${a[0]} ${a[1]}C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}`}
 function goTo(id){
+  mapGo(id);
   const from=view==="event"&&selected>=0&&selPeriod===null?selected:-1,am=autoMove;
   if(RMQ.matches||from===id||noTrip){select(id,true);return}
   stopTrip();
   const e=events[id];let rd=false;
   if(!active[e.type]){active[e.type]=true;document.getElementById("chip-"+e.type).setAttribute("aria-pressed","true");rd=true}
-  if(collapsed.has(e.lane)){collapsed.delete(e.lane);rd=true}
+  if(laneShown(e.lane))rd=true;
   if(rd)draw();
   const a=from>=0?evXY(from):null,b=evXY(id);
   if(!b){select(id,true);return}
@@ -7499,7 +7552,7 @@ function autoAdvance(){if(!auto)return;auto.playing=true;
 function autoPause(){if(!auto||!auto.playing)return;auto.playing=false;clearTimeout(auto.timer);auto.timer=0;auto.left=Math.max(1500,auto.left-(performance.now()-auto.t0));refreshAbar()}
 function autoResume(){if(!auto)return;auto.playing=true;if(view==="event"&&selected===auto.cur&&auto.left){autoArm(auto.left);refreshAbar()}else autoAdvance()}
 function autoBtnState(){const b=document.getElementById("autoBtn");b.textContent=auto?"■ Stop tour":"▶ Auto tour";b.setAttribute("aria-pressed",!!auto)}
-function autoStart(){if(auto)return;auto={playing:true,speed:1,kinds:{thread:true,walk:true,single:true},seen:new Set(),seenT:new Set(),hist:[],dur:0,left:0,t0:0,timer:0,cur:-1,kind:"",keep:[...collapsed]};
+function autoStart(){if(auto)return;if(only){only=null;cmpUI()}auto={playing:true,speed:1,kinds:{thread:true,walk:true,single:true},seen:new Set(),seenT:new Set(),hist:[],dur:0,left:0,t0:0,timer:0,cur:-1,kind:"",keep:[...collapsed]};
   document.querySelector(".main").classList.add("autoing");autoBtnState();
   if(thread&&view==="event"&&thread.ids.indexOf(selected)>=0){auto.kind=thread.i<0?"walk":"thread";if(thread.i>=0)auto.seenT.add(thread.i);LANES.forEach(l=>collapsed.add(l[0]));thread.ids.forEach(x=>collapsed.delete(events[x].lane));draw();autoRun(()=>select(selected,true))}else autoPick()}
 function autoStop(){if(!auto)return;clearTimeout(auto.timer);const keep=auto.keep||[];auto=null;stopTrip();collapsed.clear();keep.forEach(k=>collapsed.add(k));draw();if(view==="event"&&selected>=0){const xy=evXY(selected);if(xy)xy[2].scrollIntoView({block:"nearest",inline:"nearest"})}document.querySelector(".main").classList.remove("autoing");autoBtnState();
@@ -7522,7 +7575,7 @@ q.addEventListener("input",runSearch);
 q.addEventListener("keydown",ev=>{if(ev.key==="Enter"){runSearch();const b=qres.querySelector("button");if(b)b.click()}else if(ev.key==="Escape"){qres.hidden=true}});
 qres.addEventListener("click",ev=>{const t=ev.target.closest("button[data-thread]"),b=ev.target.closest("button[data-id]");if(t){autoPause();enterThread(+t.dataset.thread,0)}else if(b){autoPause();goTo(+b.dataset.id)}else return;qres.hidden=true;q.value=""});
 document.addEventListener("click",ev=>{if(!ev.target.closest(".find"))qres.hidden=true});
-document.getElementById("counts").textContent=`${events.length} events, ${LK.length} connections, ${threadOK.filter(Boolean).length} threads, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]!=="quote").length,0)} stories and legends, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote").length,0)} quotes, and ${refKeys.length} references so far.`;
+document.getElementById("counts").textContent=`${events.filter(e=>e.type!=="person").length} events, ${events.some(e=>e.type==="person")?events.filter(e=>e.type==="person").length+" people, ":""}${LK.length} connections, ${threadOK.filter(Boolean).length} threads, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]!=="quote").length,0)} stories and legends, ${events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote").length,0)} quotes, and ${refKeys.length} references so far.`;
 {const ne=events.filter(e=>e.src.length).length,nq=events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote"&&l[5]).length,0),el=document.getElementById("srcn");if(el)el.textContent=`${ne} of ${events.length} entries have a source check, and ${nq} quotes have been looked up`}
 
 /* ---------- references ---------- */
@@ -7681,7 +7734,30 @@ let vrz=0;addEventListener("resize",()=>{clearTimeout(vrz);vrz=setTimeout(()=>{i
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>vPlaceRail());
 
 /* ---------- start ---------- */
-function start(){const h=location.hash.slice(1);booting=true;let zs=1;try{zs=parseFloat(localStorage.getItem("wt.zoom"))}catch(_){}if(zs>=.12&&zs<=8){ZM=zs;SB=SB1*zs;W=Math.round(X(Y1))}setLayout(vmode,true);draw();zoomUI();showHome();scrollToYear(-3700,false);fitLanes("full");drawLinks();placeWin();booting=false;if(h&&!route(h,true))setHash("")}
+/* ---------- compare two regions ---------- */
+{const A=document.getElementById("cmpA"),B=document.getElementById("cmpB"),bar=document.getElementById("cmpBar"),btn=document.getElementById("cmpBtn");
+  const opts=LANES.filter(l=>l[0]!=="global").map(l=>`<option value="${l[0]}">${l[1]}</option>`).join("")+`<option value="global">${laneName.global}</option>`;A.innerHTML=opts;B.innerHTML=opts;A.value="eur";B.value="easia";
+  btn.onclick=()=>{if(!only){autoStop();setCompare(A.value,B.value)}else setCompare(null)};
+  const ch=()=>{if(A.value===B.value){const o=[...B.options].find(o=>o.value!==A.value);(document.activeElement===A?B:A).value=o.value}setCompare(A.value,B.value)};A.onchange=ch;B.onchange=ch;
+  document.getElementById("cmpAll").onclick=()=>setCompare(null);
+  document.getElementById("ordReset").onclick=()=>{lorder=LANES.map(l=>l[0]);try{localStorage.removeItem("wt.order")}catch(_){}draw();orderUI()};orderUI()}
+/* ---------- map panel (optional; see MAP-PANEL above) ---------- */
+let mapOn=false,mapFrame=null,mapReady=false,mapLast="";
+function mapSay(m){if(mapFrame&&mapReady)mapFrame.contentWindow.postMessage(Object.assign({wt:1},m),location.origin)}
+function mapGo(id){if(!mapOn)return;const m={show:slugify(events[id].title),tour:!!auto},k=m.show;if(k===mapLast)return;mapLast=k;mapSay(m)}
+function mapShow(){if(!mapOn)return;if(view==="event"&&selected>=0&&selPeriod===null){mapGo(selected);return}if(!band)return;const m={year:Math.round((band[0]+band[1])/2)},k="y"+m.year;if(k===mapLast)return;mapLast=k;mapSay(m)}
+function mapSize(){const d=document.getElementById("mapDock");mainEl.style.setProperty("--mapH",(mapOn?d.offsetHeight:0)+"px")}
+function setMap(on){mapOn=on;const d=document.getElementById("mapDock"),b=document.getElementById("mapTog");if(!d||!b)return;b.setAttribute("aria-pressed",on);mainEl.classList.toggle("mapon",on);LS("map",on?"1":"0");
+  if(on&&!mapFrame){d.innerHTML=`<iframe title="Map of where the open event took place" src="map.html?embed=1" loading="lazy"></iframe><div class="mdbar"><span>Follows the event you open. Drag or scroll to move it.</span><span><a href="map.html" id="mapFull">Full map</a> · <button type="button" id="mapHide">Hide</button></span></div>`;
+    mapFrame=d.querySelector("iframe");document.getElementById("mapHide").onclick=()=>setMap(false);
+    document.getElementById("mapFull").onclick=ev=>{ev.currentTarget.href="map.html"+(hashNow&&!hashNow.startsWith("thread-")?"#"+hashNow:"")}}
+  mapSize();if(fitLanes("full"))drawLinks();placeWin();if(on){mapLast="";mapShow()}}
+addEventListener("message",ev=>{if(ev.origin!==location.origin||!ev.data||!ev.data.wtmap||!mapFrame||ev.source!==mapFrame.contentWindow)return;
+  if(ev.data.wtmap==="ready"){mapReady=true;mapLast="";mapShow()}
+  else if(ev.data.wtmap==="pick"){const e=events.find(e=>slugify(e.title)===ev.data.slug);if(e&&e.id!==selected){autoPause();mapLast=ev.data.slug;goTo(e.id)}}});
+document.getElementById("mapTog").onclick=()=>setMap(!mapOn);
+addEventListener("resize",()=>setTimeout(mapSize,150));
+function start(){const h=location.hash.slice(1);booting=true;let zs=1;try{zs=parseFloat(localStorage.getItem("wt.zoom"))}catch(_){}if(zs>=.12&&zs<=8){ZM=zs;SB=SB1*zs;W=Math.round(X(Y1))}setLayout(vmode,true);draw();zoomUI();showHome();scrollToYear(-3700,false);fitLanes("full");drawLinks();placeWin();booting=false;if(LS("map")==="1"&&vmode!=="down")setMap(true);if(h&&!route(h,true))setHash("")}
 start();
 if(document.fonts&&document.fonts.ready&&!fontsAtStart)document.fonts.ready.then(()=>{if(vmode==="down"){acrossDirty=true;return}const l=scroller.scrollLeft;draw();scroller.scrollLeft=l});
 </script>

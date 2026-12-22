@@ -13,7 +13,6 @@ Inputs
     data/periods.json  period ribbons per lane
     data/places.json   map coordinates per event
     data/trails.json   the research log per event
-    data/people.json   lifelines of notable people (optional)
     data/start.json    the "start here" set (optional)
     src/index.html     the timeline page, with /*@@NAME@@*/ markers
     src/sources.html   the source ledger page
@@ -27,7 +26,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 LANES = ['global', 'wasia', 'nile', 'eur', 'steppe', 'namer', 'sasia', 'easia', 'africa', 'meso', 'andes', 'seasia', 'oceania']
 KINDS = {'eruption', 'quake', 'flood', 'drought', 'famine', 'disease', 'climate', 'ecology', 'realm', 'city', 'war',
          'collapse', 'revolution', 'law', 'atrocity', 'displacement', 'slavery', 'migration', 'voyage', 'trade',
-         'farming', 'invention', 'writing', 'monument', 'art', 'food', 'religion', 'learning'}
+         'farming', 'invention', 'writing', 'monument', 'art', 'food', 'religion', 'learning', 'person'}
 
 
 def slug(t):
@@ -48,7 +47,7 @@ def js(x):
     return json.dumps(x, ensure_ascii=False)
 
 
-def validate(refs, events, links, threads, lore, periods, places, people):
+def validate(refs, events, links, threads, lore, periods, places):
     errs = []
     def need(ok, *msg):
         if not ok:
@@ -61,7 +60,8 @@ def validate(refs, events, links, threads, lore, periods, places, people):
         t = e['title']
         need(slugs.setdefault(slug(t), t) == t, 'two titles share a slug', t)
         need(e['lane'] in LANES, t, 'lane', e['lane'])
-        need(e['type'] in ('state', 'tech', 'ideas', 'env'), t, 'type', e['type'])
+        need(e['type'] in ('state', 'tech', 'ideas', 'env', 'person'), t, 'type', e['type'])
+        need((e['type'] == 'person') == (e['kind'] == 'person'), t, 'people must have type and kind person')
         need(e['kind'] in KINDS, t, 'kind', e['kind'])
         need(e['certainty'] in ('A', 'B', 'C'), t, 'certainty')
         need(isinstance(e['start'], (int, float)) and (e['end'] is None or e['end'] >= e['start']), t, 'years')
@@ -100,20 +100,13 @@ def validate(refs, events, links, threads, lore, periods, places, people):
     for k, r in refs.items():
         need(r['status'] in ('checked', 'located'), 'ref status', k)
         need(re.match(r'^[A-Za-z0-9_]+$', k), 'ref key', k)
-    for p in people or []:
-        need(p['lane'] in LANES, p['name'], 'lane')
-        need(p['refs'], p['name'], 'has no references')
-        for k in p['refs']:
-            need(k in refs, p['name'], 'unknown ref', k)
-        need(p['died'] is None or p['died'] >= p['born'], p['name'], 'years')
     used = {k for e in events for k in e['refs']} | {k for l in links for k in l['refs']} | \
-           {k for v in lore.values() for it in v for k in it[2]} | {k for v in periods['sources'].values() for k in v} | \
-           {k for p in (people or []) for k in p['refs']}
+           {k for v in lore.values() for it in v for k in it[2]} | {k for v in periods['sources'].values() for k in v}
     unused = [k for k in refs if k not in used]
     return errs, unused
 
 
-def ledger(refs, events, links, lore, trails, people, today):
+def ledger(refs, events, links, lore, trails, today):
     """The source ledger shown on sources.html, derived from the data."""
     S = {k: dict(key=k, citation=r['cit'], url=r['url'], kind=r['kind'], exists=r['status'],
                  abstract_source=r.get('abstract_source', ''), abstract=r.get('abstract', ''),
@@ -129,16 +122,6 @@ def ledger(refs, events, links, lore, trails, people, today):
                             refs=[dict(key=k, exists=S[k]['exists'], verdict=rows.get(k, [k, '', ''])[1],
                                        note=rows.get(k, [k, '', ''])[2]) for k in keys],
                             trail=trails.get(e['title'], [])))
-    for p in people or []:
-        rows = {r[0]: r for r in p.get('checks', [])}
-        date = '%s–%s' % (p['born_text'], p['died_text'])
-        for k in p['refs']:
-            v = rows.get(k, [k, '', ''])
-            S[k]['cites'].append(dict(type='person', entry=p['name'], date=date, verdict=v[1], note=v[2]))
-        entries.append(dict(title=p['name'], date=date,
-                            refs=[dict(key=k, exists=S[k]['exists'], verdict=rows.get(k, [k, '', ''])[1],
-                                       note=rows.get(k, [k, '', ''])[2]) for k in p['refs']],
-                            trail=trails.get(p['name'], [])))
     known = {e['title'] for e in entries}
     for t, tr in trails.items():
         if t not in known:
@@ -160,9 +143,9 @@ def main():
     refs, events, links = load('refs.json'), load('events.json'), load('links.json')
     threads, lore, periods = load('threads.json'), load('lore.json'), load('periods.json')
     places, trails = load('places.json'), load('trails.json')
-    people, start = load('people.json', []), load('start.json', [])
+    start = load('start.json', [])
     meta = load('meta.json', {})
-    errs, unused = validate(refs, events, links, threads, lore, periods, places, people)
+    errs, unused = validate(refs, events, links, threads, lore, periods, places)
     tn = {t['name'] for t in threads}
     for s in start:
         if s['thread'] not in tn:
@@ -173,7 +156,8 @@ def main():
         print('\n'.join('ERROR ' + e for e in errs))
         print(len(errs), 'problems; nothing written')
         sys.exit(1)
-    print('ok: %d events, %d links, %d threads, %d references, %d people' % (len(events), len(links), len(threads), len(refs), len(people)))
+    np = sum(1 for e in events if e['type'] == 'person')
+    print('ok: %d events, %d people, %d links, %d threads, %d references' % (len(events) - np, np, len(links), len(threads), len(refs)))
     if check_only:
         return
 
@@ -191,20 +175,18 @@ def main():
         'LORE': 'const LORE=' + obj(lore.items()),
         'SRC': 'const SRC=' + obj((e['title'], e['checks']) for e in events),
         'THREADS': 'const THREADS=[\n' + ',\n'.join(' ' + js([t['name'], t['steps'], t['category']]) for t in threads) + '];',
-        'PEOPLE': 'const PEOPLE=' + rows([p['lane'], p['born'], p['died'], p['name'], p['born_text'] + '–' + p['died_text'],
-                                          p['text'], p['refs'], p.get('checks', []), p.get('events', [])] for p in people),
         'START': 'const START=' + js(start) + ';',
     }
     html = open(os.path.join(ROOT, 'src', 'index.html'), encoding='utf-8').read()
     for name, text in blocks.items():
         mark = '/*@@%s@@*/' % name
-        if name in ('PEOPLE', 'START') and mark not in html:
+        if name == 'START' and mark not in html:
             continue
         assert html.count(mark) == 1, ('marker', name, html.count(mark))
         html = html.replace(mark, text)
     assert '/*@@' not in html
     today = meta.get('ledger_date', '')
-    L = ledger(refs, events, links, lore, trails, people, today)
+    L = ledger(refs, events, links, lore, trails, today)
     src = open(os.path.join(ROOT, 'src', 'sources.html'), encoding='utf-8').read()
     assert src.count('/*@@LEDGER@@*/') == 1
     src = src.replace('/*@@LEDGER@@*/', json.dumps(L, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))

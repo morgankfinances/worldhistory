@@ -54,6 +54,17 @@ button{font:inherit;color:inherit}
 body.nolist .stage{grid-template-columns:minmax(0,1fr)}
 body.nolist .side{display:none}
 .mapcol{display:flex;flex-direction:column;gap:10px;min-height:0}
+/* embedded beside the timeline (map.html?embed=1): only the map itself, driven by messages from the timeline page */
+#ecap{display:none}
+body.embed{overflow:hidden;background:var(--surface)}
+body.embed .bar,body.embed .side,body.embed .rule,body.embed .tools,body.embed .pop,body.embed #float,body.embed .zhint{display:none!important}
+body.embed .stage{display:block;height:100vh;min-height:0;padding:0}
+body.embed .mapcol{height:100%;gap:0;margin:0}
+body.embed .plate{margin:0;padding:0;box-shadow:none;outline:0;height:100%;flex:1 1 auto}
+body.embed .fig{aspect-ratio:auto;height:100%;max-height:none;min-height:0}
+body.embed #ecap{display:block;position:absolute;left:6px;bottom:6px;max-width:74%;padding:3px 9px 4px;background:color-mix(in srgb,var(--surface) 92%,transparent);border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);font:500 14px/1.25 var(--f-body);pointer-events:none}
+body.embed #ecap:empty{display:none}
+#ecap small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
 .plate{flex:0 1 auto;min-height:0;display:flex;background:var(--grain),var(--surface);box-shadow:0 0 0 2px var(--ink);outline:1px solid var(--ink);outline-offset:3px;margin:5px;padding:6px}
 .fig{position:relative;width:100%;aspect-ratio:1.9/1;max-height:calc(100vh - 205px);max-height:calc(100dvh - 205px);min-height:300px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -210,7 +221,7 @@ body.nolist .side{display:none}
         <p>Zoom with the + and − buttons, by holding Ctrl (⌘ on a Mac) while scrolling, or by pinching. Drag to move about once zoomed in.</p>
         <p class="note" id="status">Loading the timeline's events…</p>
       </section>
-      <div class="float" id="float" hidden></div>
+      <div class="float" id="float" hidden></div><div id="ecap" aria-live="polite"></div>
       </div>
   </div>
 
@@ -308,11 +319,12 @@ religion:`<path class="flame" d="M12 2.8c1.1 3.6 5.2 5.6 5.2 10.4a5.2 5.2 0 0 1-
 learning:`<path d="M12 6.8C10 5.3 7 4.8 3.5 5.3v12.4c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5.3C17 4.8 14 5.3 12 6.8z" fill="currentColor" fill-opacity=".12"/><path d="M12 6.8C10 5.3 7 4.8 3.5 5.3v12.4c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5.3C17 4.8 14 5.3 12 6.8zM12 6.8v12.4M6 8.6h3.6M6 11.4h3.6M14.4 8.6H18M14.4 11.4H18" />`,
 };
 /* label, timeline group. Order is the order of the key. */
+ICON.person=`<circle cx="12" cy="8" r="3.6" fill="currentColor" fill-opacity=".14"/><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.4-4.4 3.4-6.6 7.5-6.6s7.1 2.2 7.5 6.6z" fill="currentColor" fill-opacity=".14"/><path d="M4.5 20c.4-4.4 3.4-6.6 7.5-6.6s7.1 2.2 7.5 6.6z"/>`;
 const KINDS={
 eruption:["Volcanic eruption","env"],quake:["Earthquake or tsunami","env"],flood:["Flood or change of sea level","env"],drought:["Drought","env"],famine:["Famine","env"],disease:["Epidemic","env"],climate:["Climate or solar shift","env"],ecology:["Damage to the land and its life","env"],
 realm:["Kingdom, empire or dynasty","state"],city:["City or settlement","state"],war:["War, conquest or sack","state"],collapse:["Collapse or decline","state"],revolution:["Revolution, revolt or independence","state"],law:["Law, treaty or reform","state"],atrocity:["Massacre or persecution","state"],displacement:["Forced removal","state"],slavery:["Slavery or forced labour","state"],migration:["Migration or spread","state"],voyage:["Voyage or expedition","state"],trade:["Trade, money or boom","state"],
 farming:["Farming, herding or food-getting","tech"],invention:["Invention or engineering","tech"],writing:["Writing or printing","tech"],monument:["Monument or burial","tech"],art:["Art or craft","tech"],food:["Food, drink or drug","tech"],
-religion:["Religion","ideas"],learning:["Learning, science or literature","ideas"]};
+religion:["Religion","ideas"],learning:["Learning, science or literature","ideas"],person:["Person","person"]};
 const ENVK=new Set(Object.keys(KINDS).filter(k=>KINDS[k][1]==="env"));
 
 /* Each lane of the timeline is drawn as a group of modern countries. This is a rough guide to where a lane's events happened, not a historical border. */
@@ -344,7 +356,8 @@ const $=id=>document.getElementById(id);
 const GA=`fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"`;
 let LANES=[],EVS=[],PLACES={},KIND={},topo=null,topo50=null,got50=false,year=-3000,sel=-1,playing=false,speed=1,raf=0,lastT=0,CUR=[];
 const st=$("status"),fig=$("fig");
-const kindOf=e=>KIND[e.slug]||({state:"realm",tech:"invention",ideas:"learning",env:"climate"})[e.type];
+const kindOf=e=>{const k=KIND[e.slug];return KINDS[k]?k:({state:"realm",tech:"invention",ideas:"learning",env:"climate",person:"person"})[e.type]||"realm"};
+const EMBED=new URLSearchParams(location.search).has("embed");if(EMBED)document.body.classList.add("embed");
 
 async function load(){
   const [src,topo110]=await Promise.all([fetch("index.html").then(r=>r.text()),fetch("countries-110m.json").then(r=>r.json())]);
@@ -408,7 +421,7 @@ $("zreset").onclick=()=>svg.transition().duration(750).call(zoom.transform,BW>MW
 function zoomTo(lon,lat,k){const p=proj([lon,lat]);if(!p)return;k=k||Math.max(T.k,STEP*STEP);svg.transition().duration(850).call(zoom.transform,d3.zoomIdentity.translate(MW/2,MH/2).scale(k).translate(-p[0],-p[1]))}
 function inView(q,m=0){return q&&q[0]>=-m&&q[0]<=MW+m&&q[1]>=-m&&q[1]<=MH+m}
 
-function inWin(y){const w=win(y);return EVS.filter(e=>e.s<=y+w&&e.e>=y-w)}
+function inWin(y){const w=win(y);return EVS.filter(e=>e.type!=="person"&&e.s<=y+w&&e.e>=y-w)}
 function paint(){
   if(!proj)return;const list=inWin(year),cnt={};CUR=list;list.forEach(e=>cnt[e.lane]=(cnt[e.lane]||0)+1);
   const sl=sel>=0?EVS[sel]:null;
@@ -539,7 +552,7 @@ function drawKey(){
   $("keySyms").innerHTML=G.map(([g,n])=>`<div class="grp"><h4>${n}</h4>${Object.entries(KINDS).filter(([,v])=>v[1]===g).map(([k,v])=>`<div data-k="${k}" tabindex="0" role="button" aria-pressed="false">${ki(k)}${esc(v[0])}</div>`).join("")}</div>`).join("");
   $("sprite").innerHTML=Object.keys(KINDS).map(k=>`<symbol id="ic-${k}" viewBox="0 0 24 24"><g ${GA}>${ICON[k]}</g></symbol>`).join("");
 }
-function onPick(ev){const t=ev.target.closest&&ev.target.closest("[data-id],[data-pick]");if(t)pick(+(t.dataset.id??t.dataset.pick),false)}
+function onPick(ev){const t=ev.target.closest&&ev.target.closest("[data-id],[data-pick]");if(t){pick(+(t.dataset.id??t.dataset.pick),false);if(EMBED&&sel>=0)parent.postMessage({wtmap:"pick",slug:EVS[sel].slug},location.origin)}}
 svg.on("click",onPick);svg.on("keydown",ev=>{if((ev.key==="Enter"||ev.key===" ")&&ev.target.closest("[data-id],[data-pick]")){ev.preventDefault();onPick(ev)}});
 side.addEventListener("click",ev=>{const b=ev.target.closest("[data-id]");if(b){pick(+b.dataset.id,false);return}
   if(ev.target.closest("[data-clear]")){sel=-1;paint();setHash()}
@@ -547,10 +560,23 @@ side.addEventListener("click",ev=>{const b=ev.target.closest("[data-id]");if(b){
 function pick(id,moveTime){stop();sel=id;const e=EVS[id];if(moveTime||!(e.s<=year+win(year)&&e.e>=year-win(year)))year=e.s;paint();setHash();side.scrollTop=0;
   const pl=PLACES[e.slug];if(pl&&T.k>1.01){const p=proj([pl[1],pl[0]]);if(p&&!inView(T.apply(p),-40))zoomTo(pl[1],pl[0],T.k)}}
 
+/* ---------- embedded beside the timeline ---------- */
+function ecap(){const c=$("ecap");if(!c)return;if(sel<0){c.innerHTML=`<small>Events around ${yr(year)}</small>`;return}const e=EVS[sel],pl=PLACES[e.slug];
+  c.innerHTML=esc(e.title)+`<small>${esc(e.date)} · ${pl?esc(pl[4]||laneName(e.lane)):e.lane==="global"?"worldwide":esc(laneName(e.lane))+", no single place"}</small>`}
+function fly(lon,lat,k,ms){const p=proj([lon,lat]);if(!p)return;const x=Math.min(0,Math.max(MW-BW*k,MW/2-p[0]*k)),y=Math.min(0,Math.max(MH-MH*k,MH/2-p[1]*k));
+  svg.transition().duration(ms).call(zoom.transform,d3.zoomIdentity.translate(x,y).scale(k))}
+function embedShow(slug,tour){const e=EVS.find(e=>e.slug===slug);if(!e||!proj)return;stop();sel=e.id;year=e.s;paint();ecap();
+  const pl=PLACES[e.slug],ms=matchMedia("(prefers-reduced-motion: reduce)").matches?0:tour?2400:1100;
+  if(pl)fly(pl[1],pl[0],pl[2]==="area"&&pl[3]>400?2.4:pl[2]==="area"&&pl[3]>80?3.4:4.6,ms);
+  else if(LABEL[e.lane])fly(LABEL[e.lane][0],LABEL[e.lane][1],1.9,ms);
+  else svg.transition().duration(ms).call(zoom.transform,BW>MW?d3.zoomIdentity.translate(-Math.round((BW-MW)*.42),0):d3.zoomIdentity)}
+if(EMBED)addEventListener("message",ev=>{if(ev.origin!==location.origin||ev.source!==parent||!ev.data||!ev.data.wt)return;
+  if(ev.data.show)embedShow(ev.data.show,!!ev.data.tour);else if(typeof ev.data.year==="number"){sel=-1;setYear(ev.data.year)}});
+
 /* ---------- links ---------- */
 /* Plain names in the address, shared with the timeline: #black-death opens that event, #at-1450 opens that year. */
 let hashNow="";
-function setHash(){const h=sel>=0?EVS[sel].slug:"at-"+(year<0?Math.round(-year)+"-bce":Math.max(1,Math.round(year)));hashNow=h;$("back").href="index.html#"+h;
+function setHash(){const h=sel>=0?EVS[sel].slug:"at-"+(year<0?Math.round(-year)+"-bce":Math.max(1,Math.round(year)));hashNow=h;if(EMBED){ecap();return}$("back").href="index.html#"+h;
   if(!playing&&!drag){try{history.replaceState(null,"","#"+h)}catch(_){}}}
 function route(h){h=decodeURIComponent(h||"").toLowerCase();const e=EVS.find(e=>e.slug===h);if(e){pick(e.id,true);return true}
   const m=h.match(/^at-(\d+)(-bce)?$/);if(m){sel=-1;setYear(m[2]?-m[1]:+m[1]);return true}
@@ -562,6 +588,7 @@ load().then(()=>{drawKey();
   const ls=store.get("list")==="1";document.body.classList.toggle("nolist",!ls);$("listBtn").setAttribute("aria-pressed",ls);
   const pp=store.get("pop");if(pp==="keyp"||pp==="aboutp")setPop(pp,true);
   buildBase();drawRule();if(!route(location.hash.slice(1)))setYear(-3000);
+  if(EMBED)parent.postMessage({wtmap:"ready"},location.origin);
   let lw=fig.clientWidth,lh=fig.clientHeight;new ResizeObserver(()=>{if(fig.clientWidth!==lw||Math.abs(fig.clientHeight-lh)>2){lw=fig.clientWidth;lh=fig.clientHeight;T=d3.zoomIdentity;svg.property("__zoom",T);fig.classList.remove("zoomed");buildBase();zoomUI()}drawRule()}).observe(fig)}).catch(err=>{st.textContent="The map could not load the timeline's data. Open the timeline itself instead.";console.error(err)});
 }
 </script>
