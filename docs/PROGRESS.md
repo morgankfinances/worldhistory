@@ -357,3 +357,4 @@ Morgan chose option B (lifelines) with E (zoom) from five mockups (canvas: https
 - Fixed: a shared link to an event did not scroll the chart to it on first load (the font-ready redraw cancelled the smooth scroll).
 - Not done: touch pinch-zoom in the Across layout on phones; bars are coloured by kind, not by region as in the mockup.
 - Follow-up: at normal zoom every bar now keeps its title (only single-moment marks are hidden by priority); in the compact view below 0.6x short bars can still be bare.
+- Auto tour now folds every lane it is not passing through (thread or chain: the lanes of its steps; single event: its own lane) to a 25px period strip, and restores the lanes as they were when the tour stops.
