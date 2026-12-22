@@ -1039,7 +1039,8 @@ let refOpen=false;
 panel.addEventListener("toggle",ev=>{if(ev.target.classList&&ev.target.classList.contains("refbox"))refOpen=ev.target.open},true);
 /* ---------- shareable links ---------- */
 /* Each event, thread step and cross-section has a plain name in the address, such as #black-death, #thread-paper-and-printing-step-3 or #at-1450, so a copied link opens on it. */
-const ART_URL="https://claude.ai/artifact/TDttDAL94STD2kCaX3GZDQ";
+/* Shared links point at wherever this page is being served from. */
+const ART_URL=/^https?:$/.test(location.protocol)?location.origin+location.pathname:"index.html";
 const slugify=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 events.forEach(e=>e.slug=slugify(e.title));const bySlug={};events.forEach(e=>bySlug[e.slug]=e.id);
 THREADS.forEach(t=>t.slug=slugify(t[0]));

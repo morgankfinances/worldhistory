@@ -1,51 +1,72 @@
 # Synchronized World Timeline
 
-A synchronized chart of world history from 10,000 BCE to the present. Twelve regional lanes and a worldwide band share one time axis. Every event has a date range, a statement of how the date is known, a certainty grade and numbered references. Themed threads link events across regions, and each link is graded as documented, proposed, speculative or a parallel.
+A synchronized chart of world history from 10,000 BCE to the present. Twelve regional lanes and a band for worldwide shocks share one time axis. Every event has a date range, a statement of how the date is known, a certainty grade and numbered references. Themed threads link events across regions, and each link is graded as documented, proposed, speculative or a parallel. A small set of very well-known people appear as lifelines.
 
 Accuracy comes first: less information is better than misinformation. Disputed figures are given as ranges with their sources, and contested arguments are credited to the historians who make them.
-
-Current size: 1,001 events and 152 threads.
 
 ## What's in the repo
 
 ```
+data/                 Everything the site says. Edit here.
+  events.json         Events and people, one per line (people have type "person")
+  links.json          Connections between events, with a grade and references
+  threads.json        Named paths through the events
+  refs.json           Every source, with what was read from it
+  lore.json           Stories, legends and quotes attached to events
+  periods.json        Period ribbons for each lane
+  places.json         Map coordinates, each with where they came from
+  trails.json         The research log for each entry
+  start.json          The "Start here" threads on the opening panel
+  linkstate.json      What each reference link looked like on each check (written by the link checker)
+src/                  Page templates
+  index.html          The timeline page: layout, styles and code, with markers where the data goes
+  sources.html        The source ledger page
 site/                 The website. This folder is what gets deployed.
-  index.html          The timeline (generated; don't edit by hand)
-  sources.html        Source ledger: every reference and what it supports (generated)
+  index.html          The timeline (built; don't edit by hand)
+  sources.html        Source ledger: every reference and what it supports (built)
+  places.json, kinds.json   For the map (built)
   references.html     Full numbered reference list (reads the list from index.html)
-  map.html            Atlas view (separate page; can be removed without breaking the timeline)
-  places.json         Event locations, with coordinates taken from Wikipedia (generated)
-  kinds.json          Event categories for the map (generated)
+  map.html            Atlas view. Also shown beside the chart as the optional map panel
   countries-*.json    World outlines for the map (Natural Earth, public domain)
-  fonts/              Self-hosted fonts: Cormorant Garamond, Cormorant SC, EB Garamond (SIL OFL 1.1)
-  lib/                d3 7.9.0 and topojson-client 3.1.0 for the map (ISC licence)
-tools/research/       How the content is built
-  backup_pre_apply/   The base files the batches are applied to
-  bNN_*.py            Research batches: events, references, links and threads
-  fxNN_*.py           Accuracy fixes to existing events and links
-  apply.py            Rebuilds site/ from the base files plus all batches and fixes
-  lib.py              Shows events and the links between them
-  NOTES.md            Working notes on formats and conventions
-tools/checks/         Automated checks (Node and Playwright)
-docs/PROGRESS.md      Full project log, round by round
+  fonts/, lib/        Self-hosted fonts and the two map libraries
+tools/
+  build.py            Checks the data and builds site/
+  add.py              Merges a batch of new research into data/
+  show.py             Prints events and the links between them
+  linkcheck.py        Checks every reference link and reports only what changed
+  checks/             Browser checks (Node and Playwright)
+docs/
+  PROGRESS.md         Project log, round by round
+  link-report.md      The latest link report (written by the link checker)
+  research-notes.md   Working notes on formats and conventions
+.github/workflows/links.yml   Runs the link checker on the first of each month
 vercel.json           Vercel config: serves site/ as a static site, no build step
 ```
 
 ## Changing the content
 
-Never edit `site/index.html`, `sources.html`, `places.json` or `kinds.json` by hand. Add or edit a batch in `tools/research/`, then rebuild:
+Edit the files in `data/`, or write a batch file and merge it, then rebuild:
 
 ```
-cd tools/research
-python3 apply.py --dry   # check only
-python3 apply.py         # rebuild site/
+python3 tools/add.py my_batch.py --dry   # check a batch without writing
+python3 tools/add.py my_batch.py         # merge it into data/
+python3 tools/build.py --check           # check the data only
+python3 tools/build.py                   # check, then write site/
 ```
 
-`apply.py` checks that titles are unique, every reference exists, and every pair of consecutive steps in a thread is linked. Rebuilding from the base files gives the same output every time.
+`build.py` refuses to write anything if a title is duplicated, a reference is missing, a thread has two steps with no link between them, or a place belongs to no event. The batch format is described at the top of `tools/add.py`. To change the layout or behaviour of the timeline, edit `src/index.html` and rebuild. `site/map.html` and `site/references.html` are edited directly.
 
-## Checks
+## Checking links
 
-The checks need Node, Python 3 and Playwright (`pip install playwright && playwright install chromium`). Some of them load the site from a local server on port 8765:
+`tools/linkcheck.py` visits every reference link and compares it with what it saw last time, which it keeps in `data/linkstate.json`. It writes `docs/link-report.md`, which lists only the links that need a person: pages that are gone, that now land somewhere else, or whose title has changed. A link is reported as gone only after it fails on two runs in a row. Many sites refuse automated visits (Britannica is the largest); those are counted separately and say nothing about the page.
+
+GitHub runs it on the first of each month and saves the results to the repo. If any link needs a look, it opens an issue with the report. To run it at another time, go to Actions, choose "Check reference links" and press "Run workflow".
+
+When a page is gone and has an archived copy, set the reference's `url` to `https://web.archive.org/web/<year>/<old address>` and keep the old address in `url_was`.
+
+## Browser checks
+
+These need Node, Python 3 and Playwright (`pip install playwright && playwright install chromium`), and a local server on port 8765:
 
 ```
 cd site && python3 -m http.server 8765 &
@@ -53,6 +74,7 @@ cd ../tools/checks
 node check3.js ../../site/index.html      # data integrity: expect "bad 0"
 python3 err.py "$(cd ../../site && pwd)/index.html"   # page errors: expect []
 python3 walk.py | grep threads            # every thread walks: expect "bad []"
+python3 feat.py                           # start-here list, lane order, compare, map panel
 python3 testmap.py                        # map page
 python3 src_chk.py                        # sources page
 python3 down_test.py                      # phone and low-spec behaviour
@@ -65,7 +87,7 @@ Screenshots are written to `tools/checks/out/`, which git ignores.
 
 ## Deploying
 
-The site is plain static files with no build step. Fonts and scripts are served from the site itself, so a visit makes no requests to other servers (only links to sources lead elsewhere). On Vercel, import the repository and keep the defaults; `vercel.json` sets the output directory to `site`. Pushing to the main branch redeploys the site.
+The site is plain static files. Fonts and scripts are served from the site itself, so a visit makes no requests to other servers (only links to sources lead elsewhere). On Vercel, import the repository and keep the defaults; `vercel.json` sets the output directory to `site`. Pushing to the main branch redeploys the site. Remember to run `tools/build.py` before committing a change to `data/` or `src/`, because Vercel serves `site/` as it is.
 
 ## Sources and reuse
 
