@@ -54,6 +54,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://abs.gov.au/Ausstats/abs@.nsf/Previousproducts/1301.0Feature%20Article21911": {
 "base": {
 "final": "https://www.abs.gov.au:443/Ausstats/abs@.nsf/Previousproducts/1301.0Feature%20Article21911",
@@ -683,6 +695,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://avalon.law.yale.edu/18th_century/rightsof.asp": {
 "base": {
@@ -1662,6 +1686,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://crcc.usc.edu/?p=88373": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://dornsife.usc.edu/crcc/?p=88373",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/22.16.6-22.16.21": {
 "last": {
 "code": 502,
@@ -2015,6 +2051,78 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
+"https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
+"https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
+"https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
+"https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
+"https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
 },
 "https://digitalarchive.wilsoncenter.org/essays/fall-berlin-wall": {
 "last": {
@@ -12000,6 +12108,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://ehrafarchaeology.yale.edu/traditions/s051/documents/001": {
 "base": {
 "final": "https://ehrafarchaeology.yale.edu/traditions/s051/documents/001",
@@ -13680,6 +13800,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
 "https://erudit.org/en/revue/jcha/2019/v30/n2/1074390ar.html": {
 "base": {
 "final": "https://www.erudit.org/en/revue/jcha/2019/v30/n2/1074390ar.html",
@@ -13781,6 +13913,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://esri.com/arcgis-blog/?p=121181": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.esri.com/arcgis-blog/?p=121181",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://etana.library.vanderbilt.edu/node/570": {
 "last": {
@@ -14322,6 +14466,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://history.state.gov/countries/philippines/1000": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://history.state.gov/countries/philippines/1000",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://history.state.gov/historicaldocuments/frus1875v01/d155": {
 "base": {
 "final": "https://history.state.gov/historicaldocuments/frus1875v01/d155",
@@ -14831,6 +14987,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://jmvh.org/article/pacific-island-societies-destabilised-by-infectious-diseases/": {
 "base": {
@@ -17128,6 +17296,18 @@
 "why": "the server answers 403 to automated visits"
 }
 },
+"https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://ramses.ulg.ac.be/text/legacy/1102?page=3": {
 "base": {
 "final": "https://ramses.ulg.ac.be/text/legacy/1102?page=3",
@@ -17620,6 +17800,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://search.worldcat.org/oclc/946359303": {
 "last": {
 "code": 403,
@@ -17697,6 +17889,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://sj.jst.go.jp/stories/2026/s0507-01p.html": {
 "base": {
@@ -18172,30 +18376,6 @@
 },
 "ok": "2026-12-22"
 },
-"https://web.archive.org/web/2026/https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/20250831112338/https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
 "https://web.archive.org/web/2026/https://blogs.cornell.edu/adamtsmith/2012/09/12/return-of-the-ukok-princess": {
 "base": {
 "final": "https://web.archive.org/web/20250609211833/https://blogs.cornell.edu/adamtsmith/2012/09/12/return-of-the-ukok-princess/",
@@ -18232,138 +18412,6 @@
 },
 "ok": "2026-12-22"
 },
-"https://web.archive.org/web/2026/https://crcc.usc.edu/?p=88373": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://crcc.usc.edu/?p=88373",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://esri.com/arcgis-blog/?p=121181": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://esri.com/arcgis-blog/?p=121181",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://history.state.gov/countries/philippines/1000": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://history.state.gov/countries/philippines/1000",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
 "https://web.archive.org/web/2026/https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery": {
 "base": {
 "final": "https://web.archive.org/web/20260501091556/https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery",
@@ -18373,12 +18421,12 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
 },
@@ -18391,26 +18439,14 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://isac.uchicago.edu/node/3183",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
-},
-"https://web.archive.org/web/2026/https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: _ssl.c:994: The handshake operation timed out"
-}
 },
 "https://web.archive.org/web/2026/https://kebudayaan.kemdikbud.go.id/bkborobudur/candi-borobudur/": {
 "base": {
@@ -18447,42 +18483,6 @@
 "why": ""
 },
 "ok": "2026-12-22"
-},
-"https://web.archive.org/web/2026/https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/20261115053916/https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
 },
 "https://web.archive.org/web/2026/https://sites.tufts.edu/atrocityendings/?p=286": {
 "base": {
@@ -18547,38 +18547,14 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://www.auswaertiges-amt.de/en/aussenpolitik/recruitment-agreement-2493370",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
-},
-"https://web.archive.org/web/2026/https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
-},
-"https://web.archive.org/web/2026/https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
 },
 "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/6959": {
 "base": {
@@ -18589,26 +18565,14 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/6959",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
-},
-"https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7682": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7682",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
-}
 },
 "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7685": {
 "base": {
@@ -18619,12 +18583,12 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7685",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
 },
@@ -18637,12 +18601,12 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7888",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "blocked",
+"why": "the web archive did not answer this time; it has answered before"
 },
 "ok": "2026-12-22"
 },
@@ -18663,42 +18627,6 @@
 "why": ""
 },
 "ok": "2026-12-22"
-},
-"https://web.archive.org/web/2026/https://www.classics.ox.ac.uk/node/2758756": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/2026/https://www.classics.ox.ac.uk/node/2758756",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/20261115115226/https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
-},
-"https://web.archive.org/web/2026/https://www.worldbank.org/en/country/china/test": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://web.archive.org/web/20261216211108/https://www.worldbank.org/en/country/china/test",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
 },
 "https://web.mae.ufl.edu/uhk/POTOSI.pdf": {
 "base": {
@@ -19947,6 +19875,30 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 1,
+"final": "https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
+"https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://www.blackpast.org/global-african-history/1936-emperor-haile-selassie-ethiopia-appeal-league-nations/": {
 "base": {
@@ -24250,6 +24202,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://www.cabinet.ox.ac.uk/node/7682": {
+"last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.cabinet.ox.ac.uk/node/7682",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: [Errno -2] Name or service not known"
+}
+},
 "https://www.cai.cam.ac.uk/node/7015": {
 "base": {
 "final": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/under-knife/new-idea-circulation",
@@ -24886,6 +24850,18 @@
 },
 "ok": "2026-12-22"
 },
+"https://www.classics.ox.ac.uk/node/2758756": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.classics.ox.ac.uk/node/2758756",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
+},
 "https://www.clinician.com/articles/64130-the-first-8216-antibiotic-steward-8217-warned-this-day-would-come": {
 "last": {
 "code": 403,
@@ -25473,18 +25449,6 @@
 "why": ""
 },
 "ok": "2026-12-22"
-},
-"https://www.ebsco.com/research-starters/history/julius-caesar": {
-"last": {
-"code": 404,
-"date": "2026-12-22",
-"fails": 2,
-"final": "https://www.ebsco.com/research-starters/history/julius-caesar/",
-"since": "2026-12-22",
-"title": "",
-"verdict": "missing",
-"why": "the server answers 404"
-}
 },
 "https://www.ebsco.com/research-starters/history/league-nations-applies-economic-sanctions-against-italy": {
 "base": {
@@ -27232,6 +27196,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://www.journals.pan.pl//Content/137813/2025-MNDR-PDF-11.pdf": {
 "base": {
@@ -30528,6 +30504,18 @@
 "why": ""
 },
 "ok": "2026-12-22"
+},
+"https://www.worldbank.org/en/country/china/test": {
+"last": {
+"code": 404,
+"date": "2026-12-22",
+"fails": 2,
+"final": "https://www.worldbank.org/en/country/china/test",
+"since": "2026-12-22",
+"title": "",
+"verdict": "missing",
+"why": "the server answers 404"
+}
 },
 "https://www.worldhistory.org/Andreas_Vesalius/": {
 "last": {

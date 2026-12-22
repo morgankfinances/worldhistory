@@ -3,6 +3,7 @@
 
     python3 tools/linkcheck.py            check all links, update the state and the report
     python3 tools/linkcheck.py --limit 50 check a sample (for testing)
+    python3 tools/linkcheck.py --report-only   rewrite the report from the saved state, visiting nothing
 
 Reads   data/refs.json
 Writes  data/linkstate.json     what each link looked like on each run (the memory between runs)
@@ -169,6 +170,18 @@ def main():
         if r.get('url'):
             by_url.setdefault(r['url'], []).append(k)
     urls = sorted(by_url)[:limit] if limit else sorted(by_url)
+    if '--report-only' in args:
+        # rewrite the report from what is already recorded, without visiting anything
+        urls = [u for u in urls if 'last' in links.get(u, {})]
+        count = {}
+        for u in urls:
+            count[links[u]['last']['verdict']] = count.get(links[u]['last']['verdict'], 0) + 1
+        for u in list(links):
+            if u not in by_url:
+                del links[u]
+        json.dump(state, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+        report(refs, by_url, links, urls, count, state['runs'][-1]['date'] if state['runs'] else today)
+        return
     print('checking', len(urls), 'links')
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
         results = dict(zip(urls, ex.map(fetch, urls)))
@@ -206,9 +219,16 @@ def main():
     state['runs'] = (state['runs'] + [dict(date=today, checked=len(urls), **count)])[-24:]
     json.dump(state, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 
-    # ---- the report: only what needs a person
+    need = report(refs, by_url, links, urls, count, today)
+    print('done:', count, '| need a look:', need)
+    if os.environ.get('GITHUB_OUTPUT'):
+        open(os.environ['GITHUB_OUTPUT'], 'a').write('need=%d\n' % need)
+
+
+def report(refs, by_url, links, urls, count, today):
+    """Write docs/link-report.md: only what needs a person. Returns how many links that is."""
     def rows(test):
-        return [(u, links[u]['last']) for u in sorted(links) if test(links[u]['last'])]
+        return [(u, links[u]['last']) for u in sorted(links) if u in by_url and 'last' in links[u] and test(links[u]['last'])]
     gone = rows(lambda l: l['verdict'] in ('missing', 'dead') and l['fails'] >= 2)
     watch = rows(lambda l: l['verdict'] in ('missing', 'dead') and l['fails'] < 2)
     moved = rows(lambda l: l['verdict'] == 'moved')
@@ -240,10 +260,7 @@ def main():
         hosts[h] = hosts.get(h, 0) + 1
     out.extend('- %s: %d' % (h, n) for h, n in sorted(hosts.items(), key=lambda x: -x[1]))
     open(REPORT, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    need = len(gone) + len(moved) + len(changed)
-    print('done:', count, '| need a look:', need)
-    if os.environ.get('GITHUB_OUTPUT'):
-        open(os.environ['GITHUB_OUTPUT'], 'a').write('need=%d\n' % need)
+    return len(gone) + len(moved) + len(changed)
 
 
 if __name__ == '__main__':
