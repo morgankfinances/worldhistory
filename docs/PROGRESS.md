@@ -347,3 +347,12 @@ The repo (morgankfinances/worldhistory) is now the main copy; fonts and map libr
 - The 2,198-item reference list no longer sits under the chart. It is on site/references.html, which reads REFS from index.html so the numbers always match. Panel links [N] open references.html#ref-N in a new tab.
 - The 1500px width cap is gone; the chart uses the full window, and the side panel widens to 420px on screens of 1800px or more.
 - Alternative timeline displays are being mocked up for Morgan to choose from; the chart itself is unchanged for now.
+
+## LIFELINES AND ZOOM (2026-12-22)
+Morgan chose option B (lifelines) with E (zoom) from five mockups (canvas: https://claude.ai/artifact/XVcyvuxNdX7mq7KaEudJzR).
+- Across layout redrawn: events with a duration are slim rounded bars from start to end (solid = grade A, paler = B, dashed = C; colour = kind of event, as in the legend). Single moments are the existing small marks. Rows are 23px instead of 32px.
+- Titles sit inside a bar when they fit (and stay in view while the bar scrolls), beside it when there is room, and otherwise are hidden until hover, focus, selection or zoom. Label priority = threads x3 + connections + stories; thread steps always keep their titles.
+- Zoom: ZM multiplies the log scale (SB). Buttons, + / - / 0 keys, Ctrl or Cmd + wheel, trackpad pinch, double-click. Zoom is anchored on the pointer's year and saved in localStorage (wt.zoom). Below 0.6x the chart switches to a compact view (14px rows). "All" fits the 12,000 years in the window.
+- Event descriptions, sources, threads, connections, auto tour and the Down (phone) layout are unchanged.
+- Fixed: a shared link to an event did not scroll the chart to it on first load (the font-ready redraw cancelled the smooth scroll).
+- Not done: touch pinch-zoom in the Across layout on phones; bars are coloured by kind, not by region as in the mockup.

@@ -57,6 +57,8 @@ python3 testmap.py                        # map page
 python3 src_chk.py                        # sources page
 python3 down_test.py                      # phone and low-spec behaviour
 python3 fontchk.py                        # fonts load, no requests to other servers
+python3 zoomchk.py                        # zoom keeps its anchor year, sticky bar labels, threads
+python3 wide.py                           # full-width layout and the references page
 ```
 
 Screenshots are written to `tools/checks/out/`, which git ignores.

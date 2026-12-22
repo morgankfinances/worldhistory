@@ -172,6 +172,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
 <div class="wrap controls">
   <div class="group"><button class="chip go" id="autoBtn" type="button" aria-pressed="false">▶ Auto tour</button><button class="chip go" id="threadBtn" type="button">Threads <b id="threadN"></b></button><!-- MAP-LINK: remove this anchor and the "seeMap" pill to drop the map view --><a class="chip" id="mapLink" href="map.html">Map view</a></div>
   <div class="group lay" role="group" aria-label="Layout"><span>Layout</span><button class="chip" type="button" data-layout="across" aria-pressed="true" title="Time runs left to right; every region is a lane">Across</button><button class="chip" type="button" data-layout="down" aria-pressed="false" title="Time runs down the page; a few regions side by side. Suits phones">Down</button></div>
+  <div class="group zm" role="group" aria-label="Zoom"><span>Zoom</span><button class="chip" type="button" id="zOut" data-zoom="out" aria-label="Zoom out" title="Zoom out ( - )">−</button><span id="zLab" class="zlab" aria-live="polite">1×</span><button class="chip" type="button" id="zIn" data-zoom="in" aria-label="Zoom in" title="Zoom in ( + )">+</button><button class="chip" type="button" data-zoom="all" title="Fit all 12,000 years in the window">All</button><button class="chip" type="button" data-zoom="one" title="Back to the normal scale ( 0 )">Reset</button></div>
   <div class="group" id="typeChips"><span>Show</span></div>
   <div class="group find"><span>Find</span><input id="q" type="search" placeholder="Event, thread, place or word" autocomplete="off" aria-label="Find an event or a thread"><div id="qres" hidden></div></div>
 </div>
@@ -273,7 +274,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
         <span class="key"><svg class="ln" viewBox="0 0 26 8"><path d="M1 4h24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2 7" opacity=".55"/></svg>parallel only</span></span>
       <span class="lg"><span class="key"><svg class="ln sh" viewBox="0 0 26 8"><path d="M13 0v8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 2"/></svg>worldwide shock</span><span class="key"><span style="color:var(--c-ideas);font-size:11px">✦</span>has a story, legend or quote attached</span></span>
     </div>
-    <div class="hint">Scroll sideways to move through time, or drag the strip above the chart. Each lane grows and shrinks to fit the events in view, so every region stays on screen where the record is thin. The scale widens toward the present. Click the year scale for a cross-section of every lane at that date. With a thread open, the left and right arrow keys step through it. Stepping through a thread or following a connection travels along the line between the two events. The auto tour moves through threads, chains of connections and single events on its own and scrolls each entry at reading pace; the space bar pauses it.</div>
+    <div class="hint">Scroll sideways to move through time, or drag the strip above the chart. Zoom with the buttons, with + and −, by pinching, or by holding Ctrl (⌘ on a Mac) while you scroll; double-click an empty spot to zoom in there. Bars show how long something lasted and small marks show single moments. Titles appear as there is room for them, the best-connected events first; hover over any bar or mark to see its name. Each lane grows and shrinks to fit the events in view, so every region stays on screen where the record is thin. The scale widens toward the present. Click the year scale for a cross-section of every lane at that date. With a thread open, the left and right arrow keys step through it. Stepping through a thread or following a connection travels along the line between the two events. The auto tour moves through threads, chains of connections and single events on its own and scrolls each entry at reading pace; the space bar pauses it.</div>
   <div class="vview" id="vview" hidden></div>
 </div>
 
@@ -407,6 +408,7 @@ ol.refs .n{font:500 12px/1.6 var(--f-mono);color:var(--muted)}
       <div><h3>Date conventions</h3><p>BCE and CE, with no year zero. Radiocarbon dates are calibrated calendar years. Early Mesopotamian reigns follow the middle chronology. Maya dates use the standard correlation of the Long Count with the European calendar.</p></div>
       <div><h3>No single yardstick</h3><p>Nineteenth-century charts hung every culture on one scriptural chronology. Here each lane is dated from its own evidence, and the lanes meet only where independent dating says they do.</p></div>
       <div><h3>Period bands</h3><p>The strip at the top of each lane gives the <strong>conventional period names</strong> used by specialists for that region, taken from the survey works cited when you select one. They are labels of convenience. Boundaries vary between authors, and one name rarely fits a whole lane.</p></div>
+      <div><h3>Bars, marks and zoom</h3><p>Anything that lasted is a <strong>bar</strong> running from its start to its end: solid when the dates are fixed, paler when they are known to within decades, dashed when they are known only to a century or more. A single moment is a small <strong>mark</strong>. A title is shown inside its bar or beside its mark when there is room. Where events crowd together, the ones with the most threads and connections get their titles first and the rest wait as bare bars and marks; hover over one, or zoom in, to read it. Zooming out past a point switches to a compact view that shows mainly how busy each age was.</p></div>
       <div><h3>Threads</h3><p>A thread is a chain of events that tells one story across lanes and centuries: a region from its first villages to the present, a crop or a metal, an idea, a disease. Choosing one fades the rest of the chart, numbers its steps and lets you walk it one step at a time, with a note at each step saying how the last one led to it. Every thread has at least six steps, and each step keeps the grade of its own connection, so a thread is only as strong as its weakest link. Some steps are marked as parallels or as sequence only: the events belong to the same story, and nothing is claimed to have caused anything. Many events belong to no thread and a few have no connections at all. That is deliberate, since a link is drawn only where a source supports one.</p></div>
       <div><h3>Stories and legends</h3><p>Some events carry a tinted box of flavour, marked ✦ on the chart: a <strong>legend</strong> told about the event, a <strong>story</strong> from the sources, something <strong>often said</strong> that is doubtful or wrong, a <strong>possible influence</strong> on later art or ideas, or its <strong>later memory</strong>. Each note says how far it can be trusted. None of it is used as evidence for a date or a connection, and a reference is given only where the cited work discusses the story.</p><p><strong>Quotes</strong> sit in the same box. Each names the speaker, the work or occasion, the date and, for older translations, the translator. Where the words were written down by someone else, composed by a historian, translated or shortened by me, or only attributed, the line or the note under it says so. Quotes from sources still in copyright are kept to a few words.</p></div>
       <div><h3>Auto tour</h3><p>The auto tour chooses at random among three things: a whole thread, a short chain that follows connections forward from one event, and a single event on its own. Single events are drawn mostly from those that belong to no thread, including the few with no connections. It travels to each along the connecting line where there is one, gliding where there is not, and scrolls the entry at a steady reading pace, lingering where there is more to read. Scrolling the entry yourself pauses it. The order is random and means nothing, and choosing anything yourself pauses it.</p></div>
@@ -572,6 +574,36 @@ a.chip{text-decoration:none;color:var(--ink)}
 @keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .panel:not(.leaving) .pbody,.panel:not(.leaving)>.fig{animation:arrive .55s cubic-bezier(.2,.7,.3,1)}
 
+
+/* ---------- lifelines ---------- */
+.ev{height:19px;white-space:nowrap}
+.ev .lbl{position:relative;height:19px;font:500 14px/19px var(--f-body);padding-right:5px}
+.ev.sp .bar{position:absolute;left:6px;top:2px;height:15px;margin:0;box-sizing:border-box;border:1px solid currentColor;border-radius:8px}
+.ev.sp.c-A .bar{background:currentColor}
+.ev.sp.c-B .bar{background:color-mix(in srgb,currentColor 42%,var(--surface))}
+.ev.sp.c-C .bar{background:color-mix(in srgb,currentColor 12%,var(--surface));border-style:dashed}
+.ev.sp:hover .bar{box-shadow:0 0 0 2px color-mix(in srgb,currentColor 35%,transparent)}
+.ev.sp[aria-pressed="true"] .bar,.ev.sp.linked .bar{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--sel)}
+.ev.m-in .lbl{position:sticky;left:calc(var(--rlw,120px) + 6px);display:flex;width:max-content;margin-left:16px;padding:0 6px 0 0;max-width:calc(100% - 22px);overflow:hidden;background:none!important;outline:0!important}
+.ev.m-in.c-A .lbl span,.ev.m-in.c-A .lo{color:var(--surface);text-shadow:none}
+.ev.m-in.c-B .lbl span,.ev.m-in.c-C .lbl span{text-shadow:none}
+.ev.m-in .stp{margin-top:2px}
+.ev.m-no .tt,.ev.m-no .lo,.ev.m-no.sp .lbl{display:none}
+.ev.m-no:hover,.ev.m-no:focus-visible,.ev.m-no[aria-pressed="true"],.ev.m-no.linked,.ev:hover{z-index:7}
+.ev.m-no:hover .tt,.ev.m-no:focus-visible .tt,.ev.m-no[aria-pressed="true"] .tt,.ev.m-no.linked .tt{display:inline;background:var(--surface);box-shadow:0 0 0 1px var(--rule);padding:0 5px;text-shadow:none}
+.ev.m-no[aria-pressed="true"] .tt{background:var(--sel);color:var(--surface)}
+.ev.m-no.sp:hover .lbl,.ev.m-no.sp:focus-visible .lbl,.ev.m-no.sp[aria-pressed="true"] .lbl,.ev.m-no.sp.linked .lbl{display:flex;position:absolute;left:10px;top:0;margin:0!important;background:none}
+.ev.m-no:not(.sp) .lbl{background:none!important;outline:0!important}
+.ev.m-no:not(.sp)[aria-pressed="true"] svg,.ev.m-no:not(.sp).linked svg{color:inherit;filter:drop-shadow(0 0 0 var(--sel)) drop-shadow(0 0 2px var(--sel))}
+.zm .chip{min-width:34px;justify-content:center}.zm .chip:disabled{opacity:.4;cursor:default}
+.zlab{display:inline-block;min-width:34px;text-align:center;font:500 14px var(--f-body);color:var(--muted);font-variant-numeric:lining-nums}
+html.down .zm{display:none}
+.chart.compact .ev{height:12px}
+.chart.compact .ev .lbl{height:12px;font-size:12px;line-height:12px}
+.chart.compact .ev.sp .bar{top:1px;height:10px;border-radius:5px}
+.chart.compact .ev .mk{width:9px;height:9px}
+.chart.compact .ev .lo{display:none}
+.chart.compact .ev .stp{height:12px;line-height:12px;min-width:12px;margin-top:0}
 </style>
 <script>
 const LANES=[
@@ -6877,11 +6909,11 @@ const SRC={
 
 /* ---------- scale ---------- */
 /* One smooth scale: distance from 10,000 BCE grows with the logarithm of time before 2105, so the chart widens steadily toward the present with no sudden changes of speed. */
-const T0=2105,SB=1240,Y0=-10000,Y1=2030;
+const T0=2105,SB1=1240,Y0=-10000,Y1=2030;let ZM=1,SB=SB1;
 function X(y){return SB*Math.log((T0-Y0)/(T0-Math.min(Math.max(y,Y0),Y1)))}
 function Y(px){return T0-(T0-Y0)*Math.exp(-px/SB)}
-const W=Math.round(X(Y1));
-function TICKS(){const out=[],NICE=[1000,500,250,100,50,25,10,5];let y=Y0;while(y<2026){out.push(y);let st=NICE[0];for(const s of NICE){if(X(y+s)-X(y)>=92)st=s;else break}y=Math.floor(y/st)*st+st}return out}
+let W=Math.round(X(Y1));
+function TICKS(){const out=[],NICE=[5000,2000,1000,500,250,100,50,25,10,5,2,1];let y=Y0;while(y<2026){out.push(y);let st=NICE[0];for(const s of NICE){if(X(y+s)-X(y)>=92)st=s;else break}y=Math.floor(y/st)*st+st}return out}
 function tickLab(y){if(y<0)return nf.format(-y)+"<small>bce</small>";if(y===0)return "1<small>ce</small>";return y+(y<1000?"<small>ce</small>":"")}
 const nf=new Intl.NumberFormat("en-US");
 function yr(y){y=Math.round(y);if(y<0)return (-y>=10000?nf.format(-y):-y)+" BCE";if(y===0)return "1 CE";return y+(y<1000?" CE":"")}
@@ -6945,8 +6977,11 @@ function scrollToYear(y,smooth){scroller.scrollTo({left:Math.max(0,X(y)-20),beha
 /* ---------- chart ---------- */
 const chart=document.getElementById("chart");
 const cv=document.createElement("canvas").getContext("2d");
-function textW(s){cv.font='500 14px "EB Garamond",Georgia,serif';return cv.measureText(s).width}
-const ROW=32,RIB=22;
+const twc=new Map();let twFont=false;
+function textW(s){let w=twc.get(s);if(w===undefined){cv.font='500 14px "EB Garamond",Georgia,serif';w=cv.measureText(s).width;twc.set(s,w)}return w}
+let ROW=23,compact=false;const RIB=22;
+/* How much an event matters when labels compete for room: threads it belongs to, then connections, then stories. */
+let PRI=null;function pri(){if(PRI)return PRI;PRI=events.map(e=>((inThreads[e.id]||[]).length)*3+(e.lore.length?1:0));LK.forEach(l=>{PRI[l.a]+=1;PRI[l.b]+=1});return PRI}
 const collapsed=new Set();
 let band=null,selPeriod=null;
 const byTitle={};events.forEach(e=>byTitle[e.title]=e.id);
@@ -7114,6 +7149,7 @@ function span(s,e){return yr(s)+" to "+(e>=2025?"the present":yr(e))}
 function periodOf(e){const P=PERIODS[e.lane]||[];return P.findIndex(p=>e.s>=p[0]&&e.s<p[1])}
 const laneH={};let laneRows=[];
 function draw(){
+  compact=ZM<.6;ROW=compact?14:23;
   let h=`<div class="row axis"><div class="rl">Year<small>widening toward today</small></div><div class="track" id="axisTrack" style="width:${W}px">`;
   const TK=TICKS();let x0=0;
   for(const y of TK)h+=`<div class="tick" style="left:${X(y)}px">${tickLab(y)}</div>`;
@@ -7124,16 +7160,30 @@ function draw(){
     const all=events.filter(e=>e.lane===key),list=all.filter(e=>active[e.type]).sort((p,q)=>p.s-q.s),isC=collapsed.has(key);
     const rib=(PERIODS[key]||[]).map((p,i)=>`<button class="per" data-per="${key}:${i}" aria-pressed="${selPeriod===key+":"+i}" title="${esc(p[2])}: ${span(p[0],p[1])}" style="left:${X(p[0])}px;width:${X(p[1])-X(p[0])}px"><span>${esc(p[2])}</span></button>`).join("");
     const rows=[],items=[];let out="";
-    if(!isC)for(const e of list){
-      const st=stepOf[e.id],x1=X(e.s)-6,bw=e.span?Math.max(6,X(e.e)-X(e.s)):0,w=Math.max(textW(e.title)+22+(st?20:0)+(e.lore.length?11:0),bw+8);
-      let r=0;while(rows[r]!==undefined&&rows[r]>x1-10)r++;rows[r]=x1+w;items.push([x1,x1+w,r]);
-      out+=`<button class="ev t-${e.type} c-${e.c}${st?" inth":""}" data-id="${e.id}" aria-pressed="${selPeriod===null&&e.id===selected}" title="${esc(e.date)}${e.lore.length?" · has a story, legend or quote":""}" style="left:${x1}px;top:${RIB+6+r*ROW}px;width:${w}px"><span class="lbl">${st?`<b class="stp">${st}</b>`:""}${shape(e.type,e.c)}<span>${esc(e.title)}</span>${e.lore.length?`<i class="lo" aria-hidden="true">✦</i>`:""}</span>${e.span?`<span class="bar" style="width:${bw}px"></span>`:`<span class="stem"></span>`}</button>`;
+    /* Lifelines: anything with a duration is a slim bar as long as it lasted, a single moment is a small mark. Titles go inside the bar when they fit, beside it when there is room, and otherwise wait for a hover or a closer zoom. The events that matter most claim their room first. */
+    if(!isC){
+      const LABROWS=compact?4:7,MAXROWS=compact?16:15,PAD=compact?2:7;
+      const P=pri(),w8=e=>(stepOf[e.id]?1e6:0)+P[e.id],ord=list.slice().sort((p,q)=>w8(q)-w8(p)||p.s-q.s),place={};
+      const free=(r,a,b,g)=>{const R=rows[r];if(!R)return true;for(const it of R)if(a<it[1]+g&&b>it[0]-g)return false;return true};
+      for(const e of ord){
+        const st=stepOf[e.id],x1=X(e.s)-6,bw=e.span?Math.max(8,X(e.e)-X(e.s)):0,tw=textW(e.title)+(st?20:0)+(e.lore.length?12:0);
+        const inside=e.span&&bw>=tw+26,wl=inside?bw+8:e.span?bw+14+tw+6:tw+24,wm=e.span?bw+8:compact?11:16;
+        let r=0,mode;while(r<LABROWS&&!free(r,x1,x1+wl,7))r++;
+        if(r<LABROWS)mode=inside?"in":"rt";
+        else if(st){mode=inside?"in":"rt";while(!free(r,x1,x1+wl,7))r++}
+        else{mode="no";r=0;while(r<MAXROWS-1&&!free(r,x1,x1+wm,PAD))r++}
+        const w=mode==="no"?wm:wl;(rows[r]||(rows[r]=[])).push([x1,x1+w]);place[e.id]=[mode,r,w,bw];
+      }
+      for(const e of list){
+        const st=stepOf[e.id],[mode,r,w,bw]=place[e.id],x1=X(e.s)-6;items.push([x1,x1+w,r]);
+        out+=`<button class="ev t-${e.type} c-${e.c} m-${mode}${e.span?" sp":""}${st?" inth":""}" data-id="${e.id}" aria-pressed="${selPeriod===null&&e.id===selected}" title="${esc(e.title)} · ${esc(e.date)}${e.lore.length?" · has a story, legend or quote":""}" style="left:${x1}px;top:${RIB+7+r*ROW}px;width:${w}px">${e.span?`<span class="bar" style="width:${bw}px"></span>`:""}<span class="lbl"${e.span&&mode!=="in"?` style="margin-left:${bw+12}px"`:""}>${st?`<b class="stp">${st}</b>`:""}${e.span?"":shape(e.type,e.c)}<span class="tt">${esc(e.title)}</span>${e.lore.length?`<i class="lo" aria-hidden="true">✦</i>`:""}</span></button>`;
+      }
     }
     laneRows.push({key,items,isC});
     const hh=isC?RIB:(laneH[key]||RIB+12+ROW);
     h+=`<div class="row${hh>RIB+12+ROW?" tall":""}" data-lane="${key}" style="--h:${col}"><div class="rl"${isC?"":` style="height:${hh}px"`} title="${esc(sub||name)}"><button class="tog" data-tog="${key}" aria-expanded="${!isC}" aria-label="${isC?"Expand":"Collapse"} ${name}">${isC?"+":"–"}</button>${name}<small>${all.length} events</small>${sub&&!isC?`<small class="sub">${sub}</small>`:""}</div><div class="track" style="width:${W}px;height:${hh}px"><div class="rib">${rib}</div>${out}</div></div>`;
   }
-  chart.classList.add("instant");chart.innerHTML=h;chart.classList.toggle("threading",!!thread);
+  chart.classList.add("instant");chart.innerHTML=h;chart.style.setProperty("--rlw",labelW()+"px");chart.classList.toggle("threading",!!thread);chart.classList.toggle("compact",compact);
   laneRows.forEach(lr=>{lr.el=chart.querySelector(`.row[data-lane="${lr.key}"] .track`)});
   const ov=document.createElement("div");ov.className="overlay";ov.id="overlay";ov.style.left=labelW()+"px";ov.style.width=W+"px";
   let o="";for(const y of TK)o+=`<div class="gl" style="left:${X(y)}px"></div>`;
@@ -7161,6 +7211,20 @@ function fitLanes(mode){
 function follow(anchor,at){cancelAnimationFrame(fol);const t0=performance.now();
   const step=()=>{if(anchor){const d=anchor.getBoundingClientRect().top-at;if(Math.abs(d)>.5){if(scroller.scrollHeight>scroller.clientHeight+1)scroller.scrollTop+=d;else window.scrollBy(0,d)}}
     if(performance.now()-t0>30)drawLinks();if(performance.now()-t0<560)fol=requestAnimationFrame(step)};step()}
+/* ---------- zoom ---------- */
+/* Zoom stretches the time scale around the pointer. Titles appear as room opens up, most important first. */
+function fitZoom(){return Math.max(.12,(scroller.clientWidth-labelW()-170)/(SB1*Math.log((T0-Y0)/(T0-Y1))))}
+function zoomUI(){const zi=document.getElementById("zIn"),zo=document.getElementById("zOut"),zl=document.getElementById("zLab");if(!zi)return;zi.disabled=ZM>=7.99;zo.disabled=ZM<=Math.min(.25,fitZoom())+.001;zl.textContent=ZM>=10?Math.round(ZM)+"×":(Math.round(ZM*10)/10)+"×"}
+function setZoom(z,cx){z=Math.min(8,Math.max(Math.min(.25,fitZoom()),z));if(Math.abs(z-ZM)<.002)return;
+  const lw=labelW(),r=scroller.getBoundingClientRect(),vis=scroller.clientWidth-lw,off=cx==null?vis/2:Math.min(vis,Math.max(0,cx-r.left-lw)),yA=Y(scroller.scrollLeft+off);
+  if(trip)trip.arrive();ZM=z;SB=SB1*z;W=Math.round(X(Y1));for(const k in laneH)delete laneH[k];
+  draw();scroller.scrollLeft=Math.max(0,X(yA)-off);fitLanes("full");drawLinks();placeWin();zoomUI();try{localStorage.setItem("wt.zoom",z.toFixed(3))}catch(_){}}
+let zAcc=0,zRaf=0,zX=0;
+scroller.addEventListener("wheel",ev=>{if(!(ev.ctrlKey||ev.metaKey)||document.documentElement.classList.contains("down"))return;ev.preventDefault();zAcc+=ev.deltaY*(ev.deltaMode===1?16:1);zX=ev.clientX;
+  if(!zRaf)zRaf=requestAnimationFrame(()=>{zRaf=0;const f=Math.exp(-Math.max(-240,Math.min(240,zAcc))*.004);zAcc=0;setZoom(ZM*f,zX)})},{passive:false});
+scroller.addEventListener("keydown",ev=>{if(ev.ctrlKey||ev.metaKey||ev.altKey||ev.target.closest("input"))return;if(ev.key==="+"||ev.key==="="){ev.preventDefault();setZoom(ZM*1.5)}else if(ev.key==="-"||ev.key==="_"){ev.preventDefault();setZoom(ZM/1.5)}else if(ev.key==="0"){ev.preventDefault();setZoom(1)}});
+scroller.addEventListener("dblclick",ev=>{if(ev.target.closest(".ev,.per,.rl,.tick,button"))return;setZoom(ZM*1.8,ev.clientX)});
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-zoom]");if(!b)return;const k=b.dataset.zoom;setZoom(k==="in"?ZM*1.5:k==="out"?ZM/1.5:k==="all"?fitZoom():1);if(k==="all")scroller.scrollLeft=0});
 function placeBand(){const b=document.getElementById("selband");if(!b)return;if(!band){b.style.display="none";return}b.style.display="";b.style.left=X(band[0])+"px";b.style.width=Math.max(1,X(band[1])-X(band[0]))+"px"}
 /* ---------- overview strip ---------- */
 const ovw=document.getElementById("ovw");const laneIdx={};LANES.forEach((l,i)=>laneIdx[l[0]]=i);
@@ -7344,7 +7408,7 @@ let hashNow="",shareH="",noTrip=false;
 function setHash(h){hashNow=h;shareH=h;const ml=document.getElementById("mapLink");if(ml)ml.href="map.html"+(h&&!h.startsWith("thread-")?"#"+h:"");if(location.hash.slice(1)===h)return;try{history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}catch(_){}}
 function yearSlug(y){return "at-"+(y<0?-y+"-bce":y)}
 function route(h,instant){h=decodeURIComponent(h||"").toLowerCase();if(!h||h.startsWith("ref-"))return false;
-  if(bySlug[h]!==undefined){const id=bySlug[h];if(thread){thread=null;draw()}instant?select(id,true):goTo(id);return true}
+  if(bySlug[h]!==undefined){const id=bySlug[h];if(thread){thread=null;draw()}if(instant){select(id,true);scroller.scrollTo({left:Math.max(0,X(events[id].s)-(scroller.clientWidth-labelW())*.35),behavior:"auto"});fitLanes("full");drawLinks();placeWin()}else goTo(id);return true}
   let m=h.match(/^thread-(.+?)(?:-step-(\d+))?$/);if(m){const i=THREADS.findIndex(t=>t.slug===m[1]);if(i>=0&&threadOK[i]){noTrip=!!instant;try{enterThread(i,Math.max(0,Math.min(THREADS[i][1].length-1,(+m[2]||1)-1)))}finally{noTrip=false}return true}}
   m=h.match(/^at-(\d+)(-bce)?$/);if(m){const y=m[2]?-m[1]:+m[1];if(y>=-10000&&y<=2025){selectYear(y||1);scrollToYear(y-40,!instant);return true}}
   return false}
@@ -7647,7 +7711,7 @@ let vrz=0;addEventListener("resize",()=>{clearTimeout(vrz);vrz=setTimeout(()=>{i
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>vPlaceRail());
 
 /* ---------- start ---------- */
-function start(){const h=location.hash.slice(1);booting=true;setLayout(vmode,true);draw();showHome();scrollToYear(-3700,false);fitLanes("full");drawLinks();placeWin();booting=false;if(h&&!route(h,true))setHash("")}
+function start(){const h=location.hash.slice(1);booting=true;let zs=1;try{zs=parseFloat(localStorage.getItem("wt.zoom"))}catch(_){}if(zs>=.12&&zs<=8){ZM=zs;SB=SB1*zs;W=Math.round(X(Y1))}setLayout(vmode,true);draw();zoomUI();showHome();scrollToYear(-3700,false);fitLanes("full");drawLinks();placeWin();booting=false;if(h&&!route(h,true))setHash("")}
 start();
 if(document.fonts&&document.fonts.ready&&!fontsAtStart)document.fonts.ready.then(()=>{if(vmode==="down"){acrossDirty=true;return}const l=scroller.scrollLeft;draw();scroller.scrollLeft=l});
 </script>
