@@ -1,0 +1,4283 @@
+{
+"_about": "Event locations for the map view. [lat, lon, 'site' or 'area', radius in km for an area, label, source of the coordinates]. Events not listed are shown beside their region's name. _reviewed lists lanes whose every event has been considered; _pending lists events whose entry names a site for which no coordinates have been verified yet.",
+"_reviewed": [
+"nile",
+"global",
+"wasia",
+"eur",
+"africa",
+"steppe",
+"sasia",
+"easia",
+"seasia",
+"oceania",
+"namer",
+"meso",
+"andes"
+],
+"great-pyramid-of-khufu": [
+29.97917,
+31.13417,
+"site",
+0,
+"the Great Pyramid at Giza",
+"https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+],
+"kingdom-of-kerma": [
+19.6008,
+30.4097,
+"site",
+0,
+"Kerma, the kingdom's capital",
+"https://en.wikipedia.org/wiki/Kerma"
+],
+"akhenaten-s-aten-reform": [
+27.64528,
+30.89639,
+"site",
+0,
+"Amarna (Akhetaten), the new capital",
+"https://en.wikipedia.org/wiki/Amarna"
+],
+"alexandria-and-the-ptolemies": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"arab-conquest-of-egypt": [
+30.00611,
+31.22972,
+"site",
+0,
+"the fortress of Babylon, in Old Cairo",
+"https://en.wikipedia.org/wiki/Babylon_Fortress"
+],
+"mamluks-stop-the-mongols": [
+32.5506,
+35.3569,
+"site",
+0,
+"Ain Jalut, in the Jezreel Valley, where the battle was fought",
+"https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+],
+"nabta-playa-herders": [
+22.507967,
+30.7256,
+"site",
+0,
+"Nabta Playa",
+"https://en.wikipedia.org/wiki/Nabta_Playa"
+],
+"farming-in-the-fayum": [
+29.308374,
+30.844105,
+"area",
+30,
+"the Fayum basin (circle centred on the modern city)",
+"https://en.wikipedia.org/wiki/Faiyum"
+],
+"earliest-hieroglyphs": [
+26.185,
+31.91889,
+"site",
+0,
+"Abydos",
+"https://en.wikipedia.org/wiki/Abydos,_Egypt"
+],
+"hyksos-rule": [
+30.787417,
+31.821361,
+"site",
+0,
+"Avaris (Tell el-Dab'a), their capital",
+"https://en.wikipedia.org/wiki/Avaris"
+],
+"meroe": [
+16.93333,
+33.72639,
+"site",
+0,
+"Meroë",
+"https://en.wikipedia.org/wiki/Mero%C3%AB"
+],
+"nubian-arab-treaty": [
+18.22306,
+30.74389,
+"site",
+0,
+"Old Dongola, the Makurian capital",
+"https://en.wikipedia.org/wiki/Old_Dongola"
+],
+"fatimids-found-cairo": [
+30.04444,
+31.23583,
+"site",
+0,
+"Cairo",
+"https://en.wikipedia.org/wiki/Cairo"
+],
+"ottomans-conquer-egypt": [
+30.04444,
+31.23583,
+"area",
+20,
+"outside Cairo, at Ridaniya (no exact site published)",
+"https://en.wikipedia.org/wiki/Battle_of_Ridaniya"
+],
+"suez-canal-opens": [
+30.583,
+32.267,
+"area",
+85,
+"the Suez Canal, Port Said to Suez (circle centred on Ismailia)",
+"https://en.wikipedia.org/wiki/Suez_Canal"
+],
+"badarian-villages": [
+26.9925,
+31.415,
+"area",
+20,
+"the El Badari district",
+"https://en.wikipedia.org/wiki/El_Badari,_Egypt"
+],
+"step-pyramid-of-djoser": [
+29.8711,
+31.2167,
+"site",
+0,
+"Saqqara",
+"https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+],
+"oldest-inscribed-papyri": [
+28.89167,
+32.65833,
+"site",
+0,
+"Wadi al-Jarf, the Red Sea harbour",
+"https://en.wikipedia.org/wiki/Wadi_al-Jarf"
+],
+"assyrians-sack-thebes": [
+25.72056,
+32.61028,
+"site",
+0,
+"Thebes (Luxor)",
+"https://en.wikipedia.org/wiki/Thebes,_Egypt"
+],
+"persian-conquest-of-egypt": [
+31.04167,
+32.545,
+"site",
+0,
+"Pelusium, where the battle was fought",
+"https://en.wikipedia.org/wiki/Pelusium"
+],
+"euclid-s-elements": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"first-monasteries": [
+26.1125,
+32.403056,
+"area",
+30,
+"the Pachomian monasteries near Faw Qibli; the exact site of Tabennisi is uncertain",
+"https://en.wikipedia.org/wiki/Pbow"
+],
+"hieroglyphs-deciphered": [
+48.8566,
+2.3522,
+"site",
+0,
+"Paris, where Champollion announced it",
+"https://en.wikipedia.org/wiki/Paris"
+],
+"ibn-al-haytham-s-optics": [
+30.04444,
+31.23583,
+"site",
+0,
+"Cairo",
+"https://en.wikipedia.org/wiki/Cairo"
+],
+"aswan-high-dam": [
+23.97056,
+32.87778,
+"site",
+0,
+"the High Dam at Aswan",
+"https://en.wikipedia.org/wiki/Aswan_Dam"
+],
+"deir-el-medina-strike": [
+25.7283,
+32.6014,
+"site",
+0,
+"Deir el-Medina, at Thebes",
+"https://en.wikipedia.org/wiki/Deir_el-Medina"
+],
+"british-occupy-egypt": [
+30.54556,
+31.77806,
+"site",
+0,
+"Tell el-Kebir, where the decisive battle was fought",
+"https://en.wikipedia.org/wiki/Tell_El_Kebir"
+],
+"cairo-geniza-merchants": [
+30.00581,
+31.23097,
+"site",
+0,
+"the Ben Ezra Synagogue, Old Cairo",
+"https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue"
+],
+"pyramid-texts": [
+29.86833,
+31.21472,
+"site",
+0,
+"the pyramid of Unas, Saqqara",
+"https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+],
+"amarna-letters": [
+27.64528,
+30.89639,
+"site",
+0,
+"Amarna (Akhetaten), the new capital",
+"https://en.wikipedia.org/wiki/Amarna"
+],
+"eratosthenes-measures-the-earth": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"ptolemy-s-almagest": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"rome-annexes-egypt": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria, where Cleopatra died",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"samalas-eruption": [
+-8.41,
+116.40833,
+"site",
+0,
+"Samalas, on Lombok; its effects were felt worldwide",
+"https://en.wikipedia.org/wiki/Samalas"
+],
+"tambora-eruption": [
+-8.25,
+118.0,
+"site",
+0,
+"Mount Tambora, on Sumbawa; its effects were felt worldwide",
+"https://en.wikipedia.org/wiki/Mount_Tambora"
+],
+"okmok-eruption": [
+53.43,
+-168.13,
+"site",
+0,
+"Okmok, in the Aleutian Islands; its effects were felt across the hemisphere",
+"https://en.wikipedia.org/wiki/Okmok"
+],
+"laki-fissure-eruption": [
+64.06472,
+-18.22611,
+"site",
+0,
+"Laki, in Iceland; its effects were felt across the hemisphere",
+"https://en.wikipedia.org/wiki/Laki"
+],
+"pinatubo-eruption": [
+15.14167,
+120.35,
+"site",
+0,
+"Mount Pinatubo, on Luzon; its effects were felt worldwide",
+"https://en.wikipedia.org/wiki/Mount_Pinatubo"
+],
+"first-cholera-pandemic": [
+23.167,
+89.209,
+"site",
+0,
+"Jessore, in Bengal, where the outbreak began",
+"https://en.wikipedia.org/wiki/Jessore"
+],
+"third-plague-pandemic": [
+22.29745,
+114.17675,
+"site",
+0,
+"Hong Kong, from where it spread by steamship",
+"https://en.wikipedia.org/wiki/Module:Location_map/data/Hong_Kong_urban_core"
+],
+"keeling-s-carbon-dioxide-record-begins": [
+19.5362,
+-155.5763,
+"site",
+0,
+"Mauna Loa Observatory, Hawaii",
+"https://gml.noaa.gov/dv/site/MLO.html"
+],
+"bretton-woods-system": [
+44.25722,
+-71.43944,
+"site",
+0,
+"the Mount Washington Hotel at Bretton Woods, where the conference met",
+"https://en.wikipedia.org/wiki/Mount_Washington_Hotel"
+],
+"international-opium-convention": [
+52.08,
+4.31,
+"site",
+0,
+"The Hague, where the convention was signed (the 1909 meeting was at Shanghai)",
+"https://en.wikipedia.org/wiki/The_Hague"
+],
+"montreal-protocol": [
+45.50889,
+-73.55417,
+"site",
+0,
+"Montreal, where the protocol was signed",
+"https://en.wikipedia.org/wiki/Montreal"
+],
+"gobekli-tepe-enclosures": [
+37.22361,
+38.92167,
+"site",
+0,
+"Göbekli Tepe",
+"https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+],
+"uruk-first-city-first-writing": [
+31.32417,
+45.63722,
+"site",
+0,
+"Uruk",
+"https://en.wikipedia.org/wiki/Uruk"
+],
+"laws-of-hammurabi": [
+32.5425,
+44.42111,
+"site",
+0,
+"Babylon, Hammurabi's capital",
+"https://en.wikipedia.org/wiki/Babylon"
+],
+"fall-of-jerusalem-babylonian-exile": [
+31.77889,
+35.22556,
+"site",
+0,
+"Jerusalem",
+"https://en.wikipedia.org/wiki/Jerusalem"
+],
+"crucifixion-of-jesus": [
+31.77889,
+35.22556,
+"site",
+0,
+"Jerusalem",
+"https://en.wikipedia.org/wiki/Jerusalem"
+],
+"hijra-muhammad-moves-to-medina": [
+24.47,
+39.61,
+"site",
+0,
+"Medina",
+"https://en.wikipedia.org/wiki/Medina"
+],
+"baghdad-founded": [
+33.31528,
+44.36611,
+"site",
+0,
+"Baghdad",
+"https://en.wikipedia.org/wiki/Baghdad"
+],
+"mongols-sack-baghdad": [
+33.31528,
+44.36611,
+"site",
+0,
+"Baghdad",
+"https://en.wikipedia.org/wiki/Baghdad"
+],
+"ottomans-take-constantinople": [
+41.0084694,
+28.9799306,
+"site",
+0,
+"Constantinople (Istanbul), the historic peninsula",
+"https://en.wikipedia.org/wiki/Historic_Areas_of_Istanbul"
+],
+"catalhoyuk": [
+37.66667,
+32.82806,
+"site",
+0,
+"Çatalhöyük",
+"https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+],
+"cold-snap-at-catalhoyuk": [
+37.66667,
+32.82806,
+"site",
+0,
+"Çatalhöyük",
+"https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+],
+"third-dynasty-of-ur": [
+30.9616529,
+46.1051259,
+"site",
+0,
+"Ur, its capital",
+"https://en.wikipedia.org/wiki/Ur"
+],
+"first-coins-lydia": [
+38.48833,
+28.04028,
+"area",
+80,
+"Lydia (circle centred on Sardis, its capital)",
+"https://en.wikipedia.org/wiki/Sardis"
+],
+"jerusalem-temple-destroyed": [
+31.778,
+35.2354,
+"site",
+0,
+"the Temple Mount, Jerusalem",
+"https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+],
+"dome-of-the-rock": [
+31.778,
+35.2354,
+"site",
+0,
+"the Dome of the Rock, Jerusalem",
+"https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+],
+"first-crusade-takes-jerusalem": [
+31.77889,
+35.22556,
+"site",
+0,
+"Jerusalem",
+"https://en.wikipedia.org/wiki/Jerusalem"
+],
+"saladin-retakes-jerusalem": [
+31.77889,
+35.22556,
+"site",
+0,
+"Jerusalem",
+"https://en.wikipedia.org/wiki/Jerusalem"
+],
+"safavid-iran": [
+38.067,
+46.3,
+"site",
+0,
+"Tabriz, where Ismail was crowned",
+"https://en.wikipedia.org/wiki/Tabriz"
+],
+"oil-struck-in-iran": [
+31.96,
+49.28806,
+"site",
+0,
+"Masjed Soleyman",
+"https://en.wikipedia.org/wiki/Masjed_Soleyman"
+],
+"ubaid-villages-and-temples": [
+30.81583,
+45.99611,
+"site",
+0,
+"Eridu, the example the entry names",
+"https://en.wikipedia.org/wiki/Eridu"
+],
+"tell-brak-grows-into-a-city": [
+36.6676167,
+41.0586444,
+"site",
+0,
+"Tell Brak",
+"https://en.wikipedia.org/wiki/Tell_Brak"
+],
+"royal-tombs-of-ur": [
+30.9616529,
+46.1051259,
+"site",
+0,
+"Ur",
+"https://en.wikipedia.org/wiki/Ur"
+],
+"ebla-archives": [
+35.798,
+36.798,
+"site",
+0,
+"Ebla",
+"https://en.wikipedia.org/wiki/Ebla"
+],
+"assyrian-merchants-at-kanesh": [
+38.85,
+35.633,
+"site",
+0,
+"Kanesh (Kültepe)",
+"https://en.wikipedia.org/wiki/K%C3%BCltepe"
+],
+"behistun-inscription": [
+34.39056,
+47.43583,
+"site",
+0,
+"the cliff at Behistun",
+"https://en.wikipedia.org/wiki/Behistun_Inscription"
+],
+"translation-movement": [
+33.31528,
+44.36611,
+"site",
+0,
+"Baghdad",
+"https://en.wikipedia.org/wiki/Baghdad"
+],
+"al-khwarizmi-s-algebra": [
+33.31528,
+44.36611,
+"site",
+0,
+"Baghdad",
+"https://en.wikipedia.org/wiki/Baghdad"
+],
+"seljuks-win-at-manzikert": [
+39.14778,
+42.54417,
+"site",
+0,
+"Manzikert (Malazgirt), near which the battle was fought",
+"https://en.wikipedia.org/wiki/Malazgirt"
+],
+"habur-plains-abandoned": [
+36.95722,
+41.50528,
+"area",
+60,
+"the Habur plains (circle centred on Tell Leilan)",
+"https://en.wikipedia.org/wiki/Tell_Leilan"
+],
+"hittite-drought": [
+40.01972,
+34.61528,
+"area",
+150,
+"central Anatolia (circle centred on Hattusa, the Hittite capital)",
+"https://en.wikipedia.org/wiki/Hattusa"
+],
+"uluburun-shipwreck": [
+36.12861,
+29.68583,
+"site",
+0,
+"the wreck site off Uluburun",
+"https://en.wikipedia.org/wiki/Uluburun_shipwreck"
+],
+"fall-of-nineveh": [
+36.35944,
+43.15278,
+"site",
+0,
+"Nineveh",
+"https://en.wikipedia.org/wiki/Nineveh"
+],
+"petra-and-the-nabataeans": [
+30.32861,
+35.44194,
+"site",
+0,
+"Petra, their capital",
+"https://en.wikipedia.org/wiki/Petra"
+],
+"battle-of-karbala": [
+32.617,
+44.033,
+"site",
+0,
+"Karbala",
+"https://en.wikipedia.org/wiki/Karbala"
+],
+"umayyad-caliphate": [
+33.51306,
+36.30944,
+"site",
+0,
+"Damascus, its capital",
+"https://en.wikipedia.org/wiki/Damascus"
+],
+"babylonian-astronomical-diaries": [
+32.5425,
+44.42111,
+"site",
+0,
+"Babylon",
+"https://en.wikipedia.org/wiki/Babylon"
+],
+"maragha-observatory": [
+37.38944,
+46.23778,
+"site",
+0,
+"Maragheh (the observatory stood on the west side of the town)",
+"https://en.wikipedia.org/wiki/Maragheh"
+],
+"beer-as-rations-in-mesopotamia": [
+31.32417,
+45.63722,
+"site",
+0,
+"Uruk, where the tablets were found",
+"https://en.wikipedia.org/wiki/Uruk"
+],
+"coffeehouses-in-istanbul": [
+41.0084694,
+28.9799306,
+"site",
+0,
+"Istanbul",
+"https://en.wikipedia.org/wiki/Historic_Areas_of_Istanbul"
+],
+"copper-smelting-at-belovode": [
+44.31583,
+21.43472,
+"area",
+5,
+"Belovode, near the village of Veliko Laole (circle centred on the village)",
+"https://en.wikipedia.org/wiki/Veliko_Laole"
+],
+"stonehenge-sarsen-circle": [
+51.17889,
+-1.82611,
+"site",
+0,
+"Stonehenge",
+"https://en.wikipedia.org/wiki/Stonehenge"
+],
+"thera-santorini-eruption": [
+36.39556,
+25.45917,
+"site",
+0,
+"the island of Thera (Santorini)",
+"https://en.wikipedia.org/wiki/Santorini_caldera"
+],
+"athenian-democracy": [
+37.98417,
+23.72806,
+"site",
+0,
+"Athens",
+"https://en.wikipedia.org/wiki/Athens"
+],
+"death-of-socrates": [
+37.98417,
+23.72806,
+"site",
+0,
+"Athens",
+"https://en.wikipedia.org/wiki/Athens"
+],
+"aristotle-s-lyceum": [
+37.98417,
+23.72806,
+"site",
+0,
+"Athens",
+"https://en.wikipedia.org/wiki/Athens"
+],
+"augustus-founds-the-roman-principate": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"roman-republic": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"goths-sack-rome": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"treaty-of-rome": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"charlemagne-crowned-emperor": [
+41.90222,
+12.45333,
+"site",
+0,
+"St Peter's, Rome",
+"https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+],
+"gutenberg-s-printed-bible": [
+49.99944,
+8.27361,
+"site",
+0,
+"Mainz",
+"https://en.wikipedia.org/wiki/Mainz"
+],
+"reformation-begins": [
+51.8671,
+12.6484,
+"site",
+0,
+"Wittenberg",
+"https://en.wikipedia.org/wiki/Wittenberg"
+],
+"french-revolution": [
+48.8567,
+2.3522,
+"site",
+0,
+"Paris",
+"https://en.wikipedia.org/wiki/Paris"
+],
+"first-megalithic-tombs": [
+48.0,
+-3.0,
+"area",
+120,
+"Brittany",
+"https://en.wikipedia.org/wiki/Brittany"
+],
+"varna-gold": [
+43.21306,
+27.86444,
+"site",
+0,
+"the Varna cemetery",
+"https://en.wikipedia.org/wiki/Varna_Necropolis"
+],
+"minoan-palaces": [
+35.21,
+24.91,
+"area",
+110,
+"Crete",
+"https://en.wikipedia.org/wiki/Crete"
+],
+"rome-destroys-carthage": [
+36.8528,
+10.3233,
+"site",
+0,
+"Carthage (Corinth was razed the same year)",
+"https://en.wikipedia.org/wiki/Carthage"
+],
+"phoenicians-found-carthage": [
+36.8528,
+10.3233,
+"site",
+0,
+"Carthage",
+"https://en.wikipedia.org/wiki/Carthage"
+],
+"constantine-legalises-christianity": [
+45.46694,
+9.19,
+"site",
+0,
+"Milan, where the emperors agreed",
+"https://en.wikipedia.org/wiki/Milan"
+],
+"viking-raid-on-lindisfarne": [
+55.6689,
+-1.801,
+"site",
+0,
+"Lindisfarne priory",
+"https://britishlistedbuildings.co.uk/101042304-lindisfarne-priory-holy-island"
+],
+"kyivan-rus-adopts-christianity": [
+50.45,
+30.52333,
+"site",
+0,
+"Kyiv",
+"https://en.wikipedia.org/wiki/Kyiv"
+],
+"mongols-sack-kyiv": [
+50.45,
+30.52333,
+"site",
+0,
+"Kyiv",
+"https://en.wikipedia.org/wiki/Kyiv"
+],
+"magna-carta": [
+51.44444,
+-0.56528,
+"site",
+0,
+"Runnymede",
+"https://en.wikipedia.org/wiki/Runnymede"
+],
+"columbus-crosses-the-atlantic": [
+24.035,
+-74.4975,
+"area",
+150,
+"the Bahamas, where he made landfall (circle centred on San Salvador, the probable island)",
+"https://en.wikipedia.org/wiki/San_Salvador_Island"
+],
+"peace-of-westphalia": [
+51.9625,
+7.62556,
+"site",
+0,
+"Münster (the other treaty was signed at Osnabrück)",
+"https://en.wikipedia.org/wiki/M%C3%BCnster"
+],
+"russian-revolution": [
+59.9375,
+30.30861,
+"site",
+0,
+"Petrograd (Saint Petersburg)",
+"https://en.wikipedia.org/wiki/Saint_Petersburg"
+],
+"otzi-the-iceman": [
+46.779,
+10.84,
+"site",
+0,
+"the Tisenjoch pass, where the body was found",
+"https://acinn-data.uibk.ac.at/pages/tisenjoch.html"
+],
+"antikythera-mechanism": [
+35.8897,
+23.3078,
+"site",
+0,
+"the wreck off Antikythera",
+"https://en.wikipedia.org/wiki/Antikythera_wreck"
+],
+"vesuvius-buries-pompeii": [
+40.75,
+14.48611,
+"site",
+0,
+"Pompeii",
+"https://en.wikipedia.org/wiki/Pompeii"
+],
+"first-universities": [
+44.49389,
+11.34278,
+"site",
+0,
+"Bologna (Paris was the other early university)",
+"https://en.wikipedia.org/wiki/Bologna"
+],
+"irish-famine": [
+53.0,
+-8.0,
+"area",
+200,
+"Ireland",
+"https://en.wikipedia.org/wiki/Island_of_Ireland"
+],
+"irish-famine-of-1740-41": [
+53.0,
+-8.0,
+"area",
+200,
+"Ireland",
+"https://en.wikipedia.org/wiki/Island_of_Ireland"
+],
+"world-wide-web": [
+46.233,
+6.0556,
+"site",
+0,
+"CERN, near Geneva",
+"https://en.wikipedia.org/wiki/CERN"
+],
+"black-sea-flood-hypothesis": [
+44.0,
+35.0,
+"area",
+450,
+"the Black Sea",
+"https://en.wikipedia.org/wiki/Black_Sea"
+],
+"english-food-crisis-of-1258": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London, where the mass burials were found",
+"https://en.wikipedia.org/wiki/London"
+],
+"eldgja-eruption": [
+63.96667,
+-18.60917,
+"site",
+0,
+"Eldgjá",
+"https://en.wikipedia.org/wiki/Eldgj%C3%A1"
+],
+"lisbon-earthquake": [
+38.72528,
+-9.15,
+"site",
+0,
+"Lisbon",
+"https://en.wikipedia.org/wiki/Lisbon"
+],
+"haber-bosch-ammonia-synthesis": [
+49.48111,
+8.43528,
+"site",
+0,
+"Ludwigshafen, near which the factory stood",
+"https://en.wikipedia.org/wiki/Ludwigshafen"
+],
+"chernobyl-accident": [
+51.38917,
+30.09944,
+"site",
+0,
+"the Chernobyl power station",
+"https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant"
+],
+"council-of-nicaea": [
+40.42917,
+29.72111,
+"site",
+0,
+"Nicaea (İznik)",
+"https://en.wikipedia.org/wiki/%C4%B0znik"
+],
+"augustine-s-city-of-god": [
+36.8825,
+7.75,
+"site",
+0,
+"Hippo, where Augustine was bishop",
+"https://en.wikipedia.org/wiki/Hippo_Regius"
+],
+"rule-of-benedict": [
+41.49,
+13.81389,
+"site",
+0,
+"Monte Cassino",
+"https://en.wikipedia.org/wiki/Monte_Cassino"
+],
+"dna-double-helix": [
+52.205,
+0.1225,
+"site",
+0,
+"Cambridge",
+"https://en.wikipedia.org/wiki/Cambridge"
+],
+"english-east-india-company": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"bank-of-england-founded": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"gin-craze": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"coffeehouses-in-london": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"smoking-linked-to-lung-cancer": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"constantinople-founded": [
+41.0084694,
+28.9799306,
+"site",
+0,
+"Constantinople (Istanbul), the historic peninsula",
+"https://en.wikipedia.org/wiki/Historic_Areas_of_Istanbul"
+],
+"fourth-crusade-sacks-constantinople": [
+41.0084694,
+28.9799306,
+"site",
+0,
+"Constantinople (Istanbul), the historic peninsula",
+"https://en.wikipedia.org/wiki/Historic_Areas_of_Istanbul"
+],
+"arab-sieges-of-constantinople": [
+41.0084694,
+28.9799306,
+"site",
+0,
+"Constantinople (Istanbul), the historic peninsula",
+"https://en.wikipedia.org/wiki/Historic_Areas_of_Istanbul"
+],
+"german-unification": [
+48.8047,
+2.1203,
+"site",
+0,
+"the Hall of Mirrors at Versailles, where the empire was proclaimed",
+"https://en.wikipedia.org/wiki/Palace_of_Versailles"
+],
+"fall-of-the-berlin-wall": [
+52.52,
+13.405,
+"site",
+0,
+"Berlin",
+"https://en.wikipedia.org/wiki/Berlin"
+],
+"norse-settle-iceland": [
+65.5,
+-19.0,
+"area",
+230,
+"Iceland (circle drawn from the island's extent)",
+"https://en.wikipedia.org/wiki/Iceland"
+],
+"gold-florin-of-florence": [
+43.77139,
+11.25417,
+"site",
+0,
+"Florence",
+"https://en.wikipedia.org/wiki/Florence"
+],
+"hanseatic-league": [
+53.86972,
+10.68639,
+"site",
+0,
+"Lübeck, the league's leading town",
+"https://en.wikipedia.org/wiki/L%C3%BCbeck"
+],
+"amsterdam-exchange-bank": [
+52.37278,
+4.89361,
+"site",
+0,
+"Amsterdam",
+"https://en.wikipedia.org/wiki/Amsterdam"
+],
+"distilled-spirits": [
+40.6806,
+14.7594,
+"site",
+0,
+"Salerno",
+"https://en.wikipedia.org/wiki/Salerno"
+],
+"nok-culture": [
+9.5,
+8.0,
+"area",
+150,
+"central Nigeria, where the Nok sites lie",
+"https://en.wikipedia.org/wiki/Nok_culture"
+],
+"jenne-jeno-founded": [
+13.90556,
+-4.555,
+"area",
+5,
+"Jenne-jeno, 3 km from Djenné (circle centred on the town)",
+"https://en.wikipedia.org/wiki/Djenn%C3%A9"
+],
+"kingdom-of-aksum": [
+14.12083,
+38.72778,
+"site",
+0,
+"Aksum, its capital",
+"https://en.wikipedia.org/wiki/Axum"
+],
+"king-ezana-adopts-christianity": [
+14.12083,
+38.72778,
+"site",
+0,
+"Aksum",
+"https://en.wikipedia.org/wiki/Axum"
+],
+"mapungubwe": [
+-22.25,
+29.2,
+"area",
+15,
+"Mapungubwe, above the Limpopo (circle centred on the national park)",
+"https://en.wikipedia.org/wiki/Mapungubwe_National_Park"
+],
+"great-zimbabwe": [
+-20.267,
+30.933,
+"site",
+0,
+"Great Zimbabwe",
+"https://en.wikipedia.org/wiki/Great_Zimbabwe"
+],
+"songhay-empire": [
+16.267,
+-0.05,
+"site",
+0,
+"Gao, its capital",
+"https://en.wikipedia.org/wiki/Gao"
+],
+"berlin-conference": [
+52.52,
+13.405,
+"site",
+0,
+"Berlin, where the powers met",
+"https://en.wikipedia.org/wiki/Berlin"
+],
+"herders-move-into-east-africa": [
+3.583,
+36.117,
+"area",
+120,
+"Lake Turkana",
+"https://en.wikipedia.org/wiki/Lake_Turkana"
+],
+"austronesians-settle-madagascar": [
+-19.0,
+47.0,
+"area",
+450,
+"Madagascar (circle drawn from the island's extent)",
+"https://en.wikipedia.org/wiki/Madagascar"
+],
+"madagascar-s-giant-animals-disappear": [
+-19.0,
+47.0,
+"area",
+450,
+"Madagascar (circle drawn from the island's extent)",
+"https://en.wikipedia.org/wiki/Madagascar"
+],
+"igbo-ukwu-bronzes": [
+6.017,
+7.017,
+"site",
+0,
+"Igbo-Ukwu",
+"https://en.wikipedia.org/wiki/Igbo-Ukwu"
+],
+"rock-churches-of-lalibela": [
+12.03167,
+39.04111,
+"site",
+0,
+"Lalibela",
+"https://en.wikipedia.org/wiki/Lalibela"
+],
+"ife": [
+7.48333,
+4.55917,
+"site",
+0,
+"Ife",
+"https://en.wikipedia.org/wiki/Ile-Ife"
+],
+"benin-under-ewuare": [
+6.33333,
+5.62222,
+"site",
+0,
+"Benin City",
+"https://en.wikipedia.org/wiki/Benin_City"
+],
+"dutch-settle-at-the-cape": [
+-33.85,
+18.45,
+"site",
+0,
+"Table Bay",
+"https://en.wikipedia.org/wiki/Table_Bay"
+],
+"asante-kingdom": [
+6.7,
+-1.625,
+"site",
+0,
+"Kumasi, its capital",
+"https://en.wikipedia.org/wiki/Kumasi"
+],
+"battle-of-adwa": [
+14.167,
+38.9,
+"site",
+0,
+"Adwa",
+"https://en.wikipedia.org/wiki/Adwa"
+],
+"pottery-in-the-sahel": [
+14.35,
+-3.61111,
+"area",
+25,
+"Ounjougou, near Bandiagara (circle centred on the town)",
+"https://en.wikipedia.org/wiki/Bandiagara"
+],
+"dairying-in-the-green-sahara": [
+24.883,
+10.333,
+"site",
+0,
+"the Takarkori rock shelter",
+"https://en.wikipedia.org/wiki/Takarkori_rock_shelter"
+],
+"dhar-tichitt": [
+18.44167,
+-9.49167,
+"area",
+60,
+"the Tichitt cliffs (circle centred on Tichit)",
+"https://en.wikipedia.org/wiki/Tichit"
+],
+"kanem-s-king-adopts-islam": [
+13.099,
+14.533,
+"area",
+120,
+"Kanem, by Lake Chad",
+"https://en.wikipedia.org/wiki/Lake_Chad"
+],
+"portuguese-sack-kilwa": [
+-8.96,
+39.5128,
+"site",
+0,
+"Kilwa Kisiwani (Mombasa was also plundered)",
+"https://en.wikipedia.org/wiki/Kilwa_Kisiwani"
+],
+"oyo-empire": [
+8.97472,
+4.3075,
+"site",
+0,
+"Oyo-Ile, its capital",
+"https://en.wikipedia.org/wiki/Oyo-Ile"
+],
+"omanis-take-mombasa": [
+-4.06278,
+39.67972,
+"site",
+0,
+"Fort Jesus, Mombasa",
+"https://en.wikipedia.org/wiki/Fort_Jesus"
+],
+"hiv-1-begins-to-spread": [
+-4.32194,
+15.31194,
+"site",
+0,
+"Kinshasa, the region its ancestor is traced to",
+"https://en.wikipedia.org/wiki/Kinshasa"
+],
+"genocide-in-rwanda": [
+-2.0,
+30.0,
+"area",
+90,
+"Rwanda",
+"https://en.wikipedia.org/wiki/Rwanda"
+],
+"dahomey": [
+7.18556,
+1.98806,
+"site",
+0,
+"Abomey, its capital",
+"https://en.wikipedia.org/wiki/Abomey"
+],
+"ibn-khaldun-s-muqaddimah": [
+35.067,
+1.05,
+"site",
+0,
+"near Frenda, where he wrote it",
+"https://en.wikipedia.org/wiki/Frenda"
+],
+"ibn-battuta-s-travels": [
+35.77667,
+-5.80389,
+"site",
+0,
+"Tangier, his home town (his travels covered much of the Old World)",
+"https://en.wikipedia.org/wiki/Tangier"
+],
+"diamonds-and-gold-in-south-africa": [
+-28.73833,
+24.76389,
+"site",
+0,
+"Kimberley (the gold was on the Witwatersrand)",
+"https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape"
+],
+"horse-herding-at-botai": [
+53.303,
+67.645,
+"site",
+0,
+"Botai",
+"https://en.wikipedia.org/wiki/Botai_culture"
+],
+"spoked-wheel-chariots": [
+52.486222,
+60.188278,
+"site",
+0,
+"Sintashta",
+"https://en.wikipedia.org/wiki/Sintashta"
+],
+"early-scythian-royal-mounds": [
+52.071606,
+93.631836,
+"site",
+0,
+"Arzhan, in Tuva",
+"https://www.wikipedia.org/wiki/Arzhan"
+],
+"timur-s-conquests": [
+39.65056,
+66.96528,
+"site",
+0,
+"Samarkand, his capital",
+"https://en.wikipedia.org/wiki/Samarkand"
+],
+"russia-takes-tashkent": [
+41.31111,
+69.27972,
+"site",
+0,
+"Tashkent",
+"https://en.wikipedia.org/wiki/Tashkent"
+],
+"samanid-emirate": [
+39.76667,
+64.42306,
+"site",
+0,
+"Bukhara, its capital",
+"https://en.wikipedia.org/wiki/Bukhara"
+],
+"ulugh-beg-s-observatory": [
+39.65056,
+66.96528,
+"site",
+0,
+"Samarkand",
+"https://en.wikipedia.org/wiki/Samarkand"
+],
+"aral-sea-dries": [
+45.0,
+60.0,
+"area",
+170,
+"the Aral Sea",
+"https://en.wikipedia.org/wiki/Aral_Sea"
+],
+"sled-dogs-at-zhokhov": [
+76.141111,
+152.733056,
+"site",
+0,
+"Zhokhov Island",
+"https://en.wikipedia.org/wiki/Zhokhov_Island"
+],
+"lake-baikal-cemeteries": [
+53.5,
+108.0,
+"area",
+250,
+"Lake Baikal",
+"https://en.wikipedia.org/wiki/Lake_Baikal"
+],
+"reindeer-harnessed-in-yamal": [
+66.533,
+66.6,
+"area",
+30,
+"Ust'-Polui, on the lower Ob (circle centred on Salekhard)",
+"https://en.wikipedia.org/wiki/Salekhard"
+],
+"sputnik-and-gagarin": [
+45.965,
+63.305,
+"site",
+0,
+"Baikonur, the launch site",
+"https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+],
+"soviet-bomb-at-semipalatinsk": [
+50.117,
+78.717,
+"site",
+0,
+"the Semipalatinsk test site",
+"https://en.wikipedia.org/wiki/Semipalatinsk_Test_Site"
+],
+"kyakhta-trade": [
+50.35,
+106.45,
+"site",
+0,
+"Kyakhta",
+"https://en.wikipedia.org/wiki/Kyakhta"
+],
+"plague-at-lake-issyk-kul": [
+42.417,
+77.25,
+"area",
+90,
+"Lake Issyk-Kul, near which the cemeteries lie",
+"https://en.wikipedia.org/wiki/Issyk-Kul"
+],
+"orkhon-valley-drought": [
+47.55667,
+102.83139,
+"area",
+80,
+"the Orkhon valley",
+"https://en.wikipedia.org/wiki/Orkhon_Valley"
+],
+"farming-village-at-mehrgarh": [
+29.383,
+67.617,
+"site",
+0,
+"Mehrgarh",
+"https://en.wikipedia.org/wiki/Mehrgarh"
+],
+"cotton-at-mehrgarh": [
+29.383,
+67.617,
+"site",
+0,
+"Mehrgarh",
+"https://en.wikipedia.org/wiki/Mehrgarh"
+],
+"delhi-sultanate": [
+28.61,
+77.23,
+"site",
+0,
+"Delhi",
+"https://en.wikipedia.org/wiki/Delhi"
+],
+"timur-sacks-delhi": [
+28.61,
+77.23,
+"site",
+0,
+"Delhi",
+"https://en.wikipedia.org/wiki/Delhi"
+],
+"mughal-empire-founded": [
+29.40167,
+76.97278,
+"site",
+0,
+"Panipat, where Babur won",
+"https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+],
+"battle-of-plassey": [
+23.8,
+88.25,
+"site",
+0,
+"Plassey",
+"https://en.wikipedia.org/wiki/Battle_of_Plassey"
+],
+"brahmi-script-at-anuradhapura": [
+8.335,
+80.41083,
+"site",
+0,
+"Anuradhapura",
+"https://en.wikipedia.org/wiki/Anuradhapura"
+],
+"buddhism-reaches-sri-lanka": [
+8.335,
+80.41083,
+"site",
+0,
+"Anuradhapura",
+"https://en.wikipedia.org/wiki/Anuradhapura"
+],
+"great-temple-at-thanjavur": [
+10.78278,
+79.13167,
+"site",
+0,
+"the Brihadisvara temple, Thanjavur",
+"https://en.wikipedia.org/wiki/Brihadisvara_Temple"
+],
+"vijayanagara": [
+15.33444,
+76.46222,
+"site",
+0,
+"Vijayanagara (Hampi), its capital",
+"https://en.wikipedia.org/wiki/Hampi"
+],
+"vasco-da-gama-reaches-calicut": [
+11.24889,
+75.78389,
+"site",
+0,
+"Calicut (Kozhikode)",
+"https://en.wikipedia.org/wiki/Kozhikode"
+],
+"taj-mahal": [
+27.175,
+78.0419,
+"site",
+0,
+"the Taj Mahal, Agra",
+"https://en.wikipedia.org/wiki/Taj_Mahal"
+],
+"great-uprising": [
+28.98,
+77.71,
+"site",
+0,
+"Meerut, where the mutiny began",
+"https://en.wikipedia.org/wiki/Meerut"
+],
+"alexander-at-the-indus": [
+32.82778,
+73.63889,
+"site",
+0,
+"the Hydaspes (Jhelum), where he fought Porus; the exact spot is uncertain",
+"https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes"
+],
+"mahmud-of-ghazni-raids-somnath": [
+20.888028,
+70.401389,
+"site",
+0,
+"the temple at Somnath",
+"https://en.wikipedia.org/wiki/Somnath_temple"
+],
+"nalanda": [
+25.13662,
+85.4426079,
+"site",
+0,
+"Nalanda",
+"https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+],
+"portuguese-take-goa": [
+15.503,
+73.912,
+"site",
+0,
+"Goa (Old Goa)",
+"https://en.wikipedia.org/wiki/Velha_Goa"
+],
+"company-opium-monopoly-in-bengal": [
+25.59389,
+85.1375,
+"area",
+80,
+"Bihar, around Patna",
+"https://en.wikipedia.org/wiki/Patna"
+],
+"coffee-rust-destroys-ceylon-s-coffee": [
+7.5,
+80.5,
+"area",
+170,
+"Ceylon (Sri Lanka; circle drawn from the island's extent)",
+"https://en.wikipedia.org/wiki/Sri_Lanka"
+],
+"rajarata-reservoirs": [
+8.335,
+80.41083,
+"area",
+80,
+"the dry zone around Anuradhapura and Polonnaruwa",
+"https://en.wikipedia.org/wiki/Anuradhapura"
+],
+"millet-cultivated-in-north-china": [
+36.7,
+114.2,
+"area",
+30,
+"Cishan, in Wu'an, Hebei (circle centred on the point given for the culture)",
+"https://en.wikipedia.org/wiki/Cishan_culture"
+],
+"liangzhu": [
+30.3955,
+119.9908,
+"site",
+0,
+"Liangzhu city site, near Hangzhou",
+"https://whc.unesco.org/en/list/1592/maps"
+],
+"erlitou": [
+34.693,
+112.689,
+"site",
+0,
+"Erlitou",
+"https://en.wikipedia.org/wiki/Erlitou_culture"
+],
+"oracle-bone-writing": [
+36.1225,
+114.3186,
+"site",
+0,
+"Anyang (Yinxu)",
+"https://en.wikipedia.org/wiki/Yinxu"
+],
+"confucius": [
+35.5819,
+116.9862,
+"site",
+0,
+"Qufu, capital of the state of Lu",
+"https://en.wikipedia.org/wiki/Qufu"
+],
+"qing-take-beijing": [
+39.90667,
+116.3975,
+"site",
+0,
+"Beijing",
+"https://en.wikipedia.org/wiki/Beijing"
+],
+"first-opium-war": [
+23.13,
+113.26,
+"site",
+0,
+"Canton (Guangzhou), where the opium was destroyed",
+"https://en.wikipedia.org/wiki/Guangzhou"
+],
+"jiahu": [
+33.613,
+113.667,
+"site",
+0,
+"Jiahu",
+"https://en.wikipedia.org/wiki/Jiahu"
+],
+"shimao": [
+38.5657,
+110.3252,
+"site",
+0,
+"Shimao",
+"https://en.wikipedia.org/wiki/Shimao"
+],
+"wet-rice-farming-reaches-japan": [
+33.59,
+130.40167,
+"area",
+60,
+"northern Kyushu (circle centred on Fukuoka)",
+"https://en.wikipedia.org/wiki/Fukuoka"
+],
+"mongol-invasions-of-japan-fail": [
+33.59,
+130.40167,
+"area",
+60,
+"northern Kyushu (circle centred on Fukuoka)",
+"https://en.wikipedia.org/wiki/Fukuoka"
+],
+"nara-capital": [
+34.69111,
+135.79472,
+"site",
+0,
+"Heijō-kyō (Nara)",
+"https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D"
+],
+"jikji-printed-in-metal-type": [
+36.633,
+127.483,
+"site",
+0,
+"Cheongju, where Heungdeok temple stood",
+"https://en.wikipedia.org/wiki/Cheongju"
+],
+"tokugawa-shogunate": [
+35.68972,
+139.69222,
+"site",
+0,
+"Edo (Tokyo)",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"sannai-maruyama": [
+40.81028,
+140.6975,
+"site",
+0,
+"Sannai-Maruyama",
+"https://en.wikipedia.org/wiki/Sannai-Maruyama_site"
+],
+"taosi": [
+35.8906028,
+111.4971722,
+"site",
+0,
+"Taosi",
+"https://en.wikipedia.org/wiki/Taosi"
+],
+"sanxingdui-bronzes": [
+30.993,
+104.2,
+"site",
+0,
+"Sanxingdui",
+"https://en.wikipedia.org/wiki/Sanxingdui"
+],
+"the-tale-of-genji": [
+35.01161,
+135.76811,
+"site",
+0,
+"Heian-kyō (Kyoto)",
+"https://en.wikipedia.org/wiki/Kyoto"
+],
+"heian-capital-founded": [
+35.01161,
+135.76811,
+"site",
+0,
+"Heian-kyō (Kyoto)",
+"https://en.wikipedia.org/wiki/Kyoto"
+],
+"government-paper-money": [
+30.66,
+104.06333,
+"area",
+150,
+"Sichuan (circle centred on Chengdu)",
+"https://en.wikipedia.org/wiki/Chengdu"
+],
+"kamakura-shogunate": [
+35.31972,
+139.5525,
+"site",
+0,
+"Kamakura",
+"https://en.wikipedia.org/wiki/Kamakura"
+],
+"fall-of-the-qing": [
+30.595,
+114.2975,
+"site",
+0,
+"Wuchang (Wuhan), where the mutiny began",
+"https://en.wikipedia.org/wiki/Wuhan"
+],
+"atomic-bombing-of-hiroshima-and-nagasaki": [
+34.39139,
+132.45194,
+"site",
+0,
+"Hiroshima (Nagasaki was bombed three days later)",
+"https://en.wikipedia.org/wiki/Hiroshima"
+],
+"kikai-akahoya-eruption": [
+30.79,
+130.31,
+"site",
+0,
+"the Kikai caldera (point is its peak, Iōjima)",
+"https://en.wikipedia.org/wiki/Kikai_Caldera"
+],
+"paektu-millennium-eruption": [
+41.99333,
+128.0775,
+"site",
+0,
+"Paektu Mountain",
+"https://en.wikipedia.org/wiki/Paektu_Mountain"
+],
+"shaanxi-earthquake": [
+34.5,
+109.3,
+"site",
+0,
+"the Wei valley (epicentre)",
+"https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake"
+],
+"great-kanto-earthquake": [
+35.68972,
+139.69222,
+"area",
+40,
+"Tokyo and Yokohama (the epicentre lay about 60 km south-west of Tokyo)",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"tangshan-earthquake": [
+39.63,
+118.1,
+"site",
+0,
+"Tangshan (epicentre)",
+"https://en.wikipedia.org/wiki/1976_Tangshan_earthquake"
+],
+"jogan-tsunami": [
+38.5,
+143.8,
+"site",
+0,
+"off north-east Japan (epicentre)",
+"https://en.wikipedia.org/wiki/869_J%C5%8Dgan_earthquake"
+],
+"tohoku-earthquake-and-tsunami": [
+38.322,
+142.369,
+"site",
+0,
+"off north-east Japan (epicentre)",
+"https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami"
+],
+"firearms-reach-japan": [
+30.57389,
+130.98111,
+"site",
+0,
+"Tanegashima",
+"https://en.wikipedia.org/wiki/Tanegashima"
+],
+"earliest-tea": [
+34.4437972,
+108.9407111,
+"site",
+0,
+"the tomb of the Han emperor Jing, near Xi'an",
+"https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+],
+"bronze-casting": [
+17.4069,
+103.2414,
+"site",
+0,
+"Ban Chiang",
+"https://en.wikipedia.org/wiki/Ban_Chiang"
+],
+"srivijaya": [
+-2.98611,
+104.75556,
+"site",
+0,
+"Palembang, its base",
+"https://en.wikipedia.org/wiki/Palembang"
+],
+"borobudur": [
+-7.608,
+110.204,
+"site",
+0,
+"Borobudur",
+"https://en.wikipedia.org/wiki/Borobudur"
+],
+"khmer-empire": [
+13.4125,
+103.86667,
+"site",
+0,
+"Angkor, its capital",
+"https://en.wikipedia.org/wiki/Angkor"
+],
+"angkor-s-droughts": [
+13.4125,
+103.86667,
+"site",
+0,
+"Angkor",
+"https://en.wikipedia.org/wiki/Angkor"
+],
+"angkor-wat": [
+13.4125,
+103.86667,
+"site",
+0,
+"Angkor Wat",
+"https://en.wikipedia.org/wiki/Angkor_Wat"
+],
+"vietnamese-independence": [
+20.8442,
+106.6317,
+"site",
+0,
+"the Bạch Đằng river",
+"https://en.wikipedia.org/wiki/B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_River"
+],
+"dai-viet-defeats-the-mongol-fleet": [
+20.8442,
+106.6317,
+"site",
+0,
+"the Bạch Đằng river",
+"https://en.wikipedia.org/wiki/B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_River"
+],
+"pagan-kingdom": [
+21.1725,
+94.86,
+"site",
+0,
+"Pagan (Bagan), its capital",
+"https://en.wikipedia.org/wiki/Bagan"
+],
+"ayutthaya": [
+14.34778,
+100.56056,
+"site",
+0,
+"Ayutthaya",
+"https://en.wikipedia.org/wiki/Ayutthaya_(city)"
+],
+"ayutthaya-destroyed-bangkok-founded": [
+14.34778,
+100.56056,
+"site",
+0,
+"Ayutthaya",
+"https://en.wikipedia.org/wiki/Ayutthaya_(city)"
+],
+"portuguese-take-melaka": [
+2.19444,
+102.24861,
+"site",
+0,
+"Melaka",
+"https://en.wikipedia.org/wiki/Malacca_City"
+],
+"melaka-founded": [
+2.19444,
+102.24861,
+"site",
+0,
+"Melaka",
+"https://en.wikipedia.org/wiki/Malacca_City"
+],
+"spanish-manila": [
+14.59147,
+120.97356,
+"site",
+0,
+"Intramuros, Manila",
+"https://en.wikipedia.org/wiki/Intramuros"
+],
+"dutch-batavia": [
+-6.18,
+106.83,
+"site",
+0,
+"Jakarta (Batavia)",
+"https://en.wikipedia.org/wiki/Jakarta"
+],
+"indonesian-independence-declared": [
+-6.18,
+106.83,
+"site",
+0,
+"Jakarta",
+"https://en.wikipedia.org/wiki/Jakarta"
+],
+"krakatoa-eruption": [
+-6.102,
+105.423,
+"site",
+0,
+"Krakatoa",
+"https://en.wikipedia.org/wiki/Krakatoa"
+],
+"khao-sam-kaeo": [
+10.5272,
+99.182,
+"site",
+0,
+"Khao Sam Kaeo",
+"https://en.wikipedia.org/wiki/Khao_Sam_Kaeo"
+],
+"pyu-cities": [
+18.8069,
+95.2925,
+"site",
+0,
+"Sri Ksetra, one of the cities named",
+"https://en.wikipedia.org/wiki/Sri_Ksetra_Kingdom"
+],
+"bayinnaung-s-empire": [
+17.33667,
+96.47972,
+"site",
+0,
+"Pegu (Bago), his capital",
+"https://en.wikipedia.org/wiki/Bago,_Myanmar"
+],
+"british-found-singapore": [
+1.283,
+103.833,
+"site",
+0,
+"Singapore",
+"https://en.wikipedia.org/wiki/Singapore"
+],
+"end-of-the-vietnam-war": [
+10.77556,
+106.70194,
+"site",
+0,
+"Saigon (Ho Chi Minh City)",
+"https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+],
+"fall-of-vijaya": [
+13.92869,
+109.07507,
+"site",
+0,
+"Vijaya, the Cham capital",
+"https://en.wikipedia.org/wiki/Vijaya_(Champa)"
+],
+"ifugao-rice-terraces-expand": [
+16.93389,
+121.13667,
+"site",
+0,
+"the Ifugao terraces",
+"https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras"
+],
+"sumatra-tsunami-of-1394": [
+5.55,
+95.3175,
+"area",
+60,
+"the northern tip of Sumatra (circle centred on Banda Aceh)",
+"https://en.wikipedia.org/wiki/Banda_Aceh"
+],
+"indian-ocean-tsunami": [
+3.316,
+95.854,
+"site",
+0,
+"off Sumatra (epicentre)",
+"https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+],
+"plain-of-jars": [
+19.4311,
+103.1525,
+"site",
+0,
+"the Plain of Jars (Site 1)",
+"https://en.wikipedia.org/wiki/Plain_of_Jars"
+],
+"sukhothai": [
+17.02111,
+99.70361,
+"site",
+0,
+"Sukhothai",
+"https://en.wikipedia.org/wiki/Sukhothai_Historical_Park"
+],
+"bandung-conference": [
+-6.92194,
+107.60694,
+"site",
+0,
+"Bandung",
+"https://en.wikipedia.org/wiki/Bandung"
+],
+"banda-and-the-nutmeg-monopoly": [
+-4.583,
+129.917,
+"site",
+0,
+"the Banda Islands",
+"https://en.wikipedia.org/wiki/Banda_Islands"
+],
+"prambanan": [
+-7.75222,
+110.49167,
+"site",
+0,
+"Prambanan",
+"https://en.wikipedia.org/wiki/Prambanan"
+],
+"farming-at-kuk-swamp": [
+-5.7825,
+144.33,
+"site",
+0,
+"Kuk Swamp",
+"https://en.wikipedia.org/wiki/Kuk_Swamp"
+],
+"budj-bim-eel-traps": [
+-38.2,
+141.767,
+"area",
+15,
+"the Budj Bim landscape (circle centred on the Tyrendarra area)",
+"https://en.wikipedia.org/wiki/Budj_Bim_Cultural_Landscape"
+],
+"nan-madol": [
+6.84194,
+158.33222,
+"site",
+0,
+"Nan Madol, Pohnpei",
+"https://en.wikipedia.org/wiki/Nan_Madol"
+],
+"rapa-nui-settled": [
+-27.12,
+-109.35,
+"site",
+0,
+"Rapa Nui (Easter Island)",
+"https://en.wikipedia.org/wiki/Easter_Island"
+],
+"rapa-nui-monument-building": [
+-27.12,
+-109.35,
+"site",
+0,
+"Rapa Nui (Easter Island)",
+"https://en.wikipedia.org/wiki/Easter_Island"
+],
+"hawaiian-kingdoms": [
+20.9,
+-156.6,
+"area",
+250,
+"the Hawaiian Islands",
+"https://en.wikipedia.org/wiki/Hawaiian_Islands"
+],
+"hawaii-settled": [
+20.9,
+-156.6,
+"area",
+250,
+"the Hawaiian Islands",
+"https://en.wikipedia.org/wiki/Hawaiian_Islands"
+],
+"kamehameha-unites-hawaii": [
+20.9,
+-156.6,
+"area",
+250,
+"the Hawaiian Islands",
+"https://en.wikipedia.org/wiki/Hawaiian_Islands"
+],
+"hawaiian-kingdom-overthrown": [
+21.30667,
+-157.85889,
+"site",
+0,
+"ʻIolani Palace, Honolulu",
+"https://en.wikipedia.org/wiki/%CA%BBIolani_Palace"
+],
+"british-colony-at-sydney": [
+-33.86778,
+151.21,
+"site",
+0,
+"Sydney Cove",
+"https://en.wikipedia.org/wiki/Sydney"
+],
+"smallpox-at-sydney": [
+-33.86778,
+151.21,
+"site",
+0,
+"Sydney",
+"https://en.wikipedia.org/wiki/Sydney"
+],
+"treaty-of-waitangi": [
+-35.26611,
+174.08,
+"site",
+0,
+"Waitangi, Bay of Islands",
+"https://en.wikipedia.org/wiki/Waitangi,_Northland"
+],
+"mariana-islands-settled": [
+16.7,
+145.78,
+"area",
+300,
+"the Mariana Islands",
+"https://en.wikipedia.org/wiki/Mariana_Islands"
+],
+"nuclear-tests-in-the-marshall-islands": [
+11.6,
+165.4,
+"site",
+0,
+"Bikini Atoll (Enewetak was also used)",
+"https://en.wikipedia.org/wiki/Bikini_Atoll"
+],
+"invasion-of-the-chatham-islands": [
+-44.0,
+-176.5,
+"site",
+0,
+"the Chatham Islands",
+"https://en.wikipedia.org/wiki/Chatham_Islands"
+],
+"black-war-in-tasmania": [
+-42.0,
+147.0,
+"area",
+150,
+"Tasmania",
+"https://en.wikipedia.org/wiki/Tasmania"
+],
+"hunga-eruption": [
+-20.545,
+-175.3925,
+"site",
+0,
+"Hunga Tonga–Hunga Haʻapai",
+"https://en.wikipedia.org/wiki/Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai"
+],
+"influenza-in-samoa": [
+-13.5,
+-172.0,
+"area",
+120,
+"Samoa (circle drawn from the islands' extent)",
+"https://en.wikipedia.org/wiki/Samoa_Islands"
+],
+"phosphate-mining-on-nauru-and-banaba": [
+-0.5475,
+166.9175,
+"site",
+0,
+"Nauru (point is Yaren; Banaba lies 300 km east)",
+"https://en.wikipedia.org/wiki/Nauru"
+],
+"norse-in-newfoundland": [
+51.59639,
+-55.53333,
+"site",
+0,
+"L'Anse aux Meadows",
+"https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+],
+"mount-mazama-eruption": [
+42.93,
+-122.12,
+"site",
+0,
+"Mount Mazama (Crater Lake)",
+"https://en.wikipedia.org/wiki/Mount_Mazama"
+],
+"watson-brake-mounds": [
+32.3684194,
+-92.1313889,
+"site",
+0,
+"Watson Brake",
+"https://en.wikipedia.org/wiki/Watson_Brake"
+],
+"poverty-point": [
+32.63667,
+-91.41139,
+"site",
+0,
+"Poverty Point",
+"https://en.wikipedia.org/wiki/Poverty_Point"
+],
+"chaco-canyon": [
+36.06,
+-107.96,
+"site",
+0,
+"Chaco Canyon",
+"https://en.wikipedia.org/wiki/Chaco_Culture_National_Historical_Park"
+],
+"cahokia": [
+38.65389,
+-90.06444,
+"site",
+0,
+"Cahokia",
+"https://en.wikipedia.org/wiki/Cahokia"
+],
+"floods-return-to-cahokia": [
+38.65389,
+-90.06444,
+"site",
+0,
+"Cahokia",
+"https://en.wikipedia.org/wiki/Cahokia"
+],
+"jamestown": [
+37.20917,
+-76.7775,
+"site",
+0,
+"Jamestown",
+"https://en.wikipedia.org/wiki/Jamestown,_Virginia"
+],
+"jamestown-drought": [
+37.20917,
+-76.7775,
+"site",
+0,
+"Jamestown",
+"https://en.wikipedia.org/wiki/Jamestown,_Virginia"
+],
+"copper-mining-on-lake-superior": [
+48.0,
+-88.917,
+"site",
+0,
+"Isle Royale",
+"https://en.wikipedia.org/wiki/Isle_Royale"
+],
+"head-smashed-in-buffalo-jump": [
+49.74944,
+-113.625,
+"site",
+0,
+"Head-Smashed-In",
+"https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump"
+],
+"hohokam-canals": [
+33.44833,
+-112.07389,
+"area",
+60,
+"the Salt and Gila valleys (circle centred on Phoenix)",
+"https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+],
+"mesa-verde-emptied": [
+37.1838,
+-108.4887,
+"site",
+0,
+"Mesa Verde",
+"https://en.wikipedia.org/wiki/Mesa_Verde_National_Park"
+],
+"quebec-founded": [
+46.81389,
+-71.20806,
+"site",
+0,
+"Quebec",
+"https://en.wikipedia.org/wiki/Quebec_City"
+],
+"wounded-knee": [
+43.1425,
+-102.365,
+"site",
+0,
+"Wounded Knee",
+"https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
+],
+"first-nuclear-explosion": [
+33.677267,
+-106.475417,
+"site",
+0,
+"the Trinity site",
+"https://en.wikipedia.org/wiki/Trinity_(nuclear_test)"
+],
+"bering-strait-whaling-cultures": [
+65.75,
+-168.97694,
+"area",
+150,
+"both shores of the Bering Strait",
+"https://en.wikipedia.org/wiki/Bering_Strait"
+],
+"white-river-ash-eruption": [
+61.41917,
+-141.71528,
+"site",
+0,
+"Mount Churchill",
+"https://en.wikipedia.org/wiki/Mount_Churchill"
+],
+"plymouth-colony": [
+41.95833,
+-70.66778,
+"site",
+0,
+"Plymouth",
+"https://en.wikipedia.org/wiki/Plymouth,_Massachusetts"
+],
+"great-depression": [
+40.7069,
+-74.0111,
+"site",
+0,
+"the New York Stock Exchange, where the crash began",
+"https://en.wikipedia.org/wiki/New_York_Stock_Exchange"
+],
+"radiocarbon-dating": [
+41.88194,
+-87.62778,
+"site",
+0,
+"Chicago",
+"https://en.wikipedia.org/wiki/Chicago"
+],
+"powered-flight": [
+36.0143,
+-75.6679,
+"site",
+0,
+"Kill Devil Hills, Kitty Hawk",
+"https://en.wikipedia.org/wiki/Wright_Brothers_National_Memorial"
+],
+"boston-tea-party": [
+42.36028,
+-71.05778,
+"site",
+0,
+"Boston",
+"https://en.wikipedia.org/wiki/Boston"
+],
+"squash-domesticated": [
+16.97528,
+-96.30889,
+"site",
+0,
+"Guilá Naquitz cave (point given for its vicinity)",
+"https://en.wikipedia.org/wiki/Guil%C3%A1_Naquitz_Cave"
+],
+"aguada-fenix-platform": [
+17.8,
+-91.15,
+"site",
+0,
+"Aguada Fénix",
+"https://en.wikipedia.org/wiki/Aguada_F%C3%A9nix"
+],
+"teotihuacan": [
+19.6925,
+-98.84389,
+"site",
+0,
+"Teotihuacan",
+"https://en.wikipedia.org/wiki/Teotihuacan"
+],
+"teotihuacan-arrives-at-tikal": [
+17.22194,
+-89.62361,
+"site",
+0,
+"Tikal",
+"https://en.wikipedia.org/wiki/Tikal"
+],
+"tikal-defeats-calakmul": [
+17.22194,
+-89.62361,
+"site",
+0,
+"Tikal",
+"https://en.wikipedia.org/wiki/Tikal"
+],
+"tenochtitlan-founded": [
+19.4333,
+-99.13278,
+"site",
+0,
+"Tenochtitlan (the Templo Mayor, Mexico City)",
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+],
+"fall-of-tenochtitlan": [
+19.4333,
+-99.13278,
+"site",
+0,
+"Tenochtitlan (the Templo Mayor, Mexico City)",
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+],
+"aztec-triple-alliance": [
+19.4333,
+-99.13278,
+"site",
+0,
+"Tenochtitlan (with Texcoco and Tlacopan)",
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+],
+"great-temple-rededicated": [
+19.4333,
+-99.13278,
+"site",
+0,
+"the Great Temple, Tenochtitlan",
+"https://en.wikipedia.org/wiki/Templo_Mayor"
+],
+"monte-alban-founded": [
+17.04389,
+-96.76778,
+"site",
+0,
+"Monte Albán",
+"https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+],
+"ilopango-eruption": [
+13.67,
+-89.05,
+"site",
+0,
+"Ilopango (point given for the lake area)",
+"https://en.wikipedia.org/wiki/Lake_Ilopango"
+],
+"chichen-itza": [
+20.68306,
+-88.56861,
+"site",
+0,
+"Chichén Itzá",
+"https://en.wikipedia.org/wiki/Chichen_Itza"
+],
+"tula": [
+20.0641556,
+-99.3408028,
+"site",
+0,
+"Tula",
+"https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+],
+"mayapan": [
+20.62944,
+-89.46056,
+"site",
+0,
+"Mayapán",
+"https://en.wikipedia.org/wiki/Mayapan"
+],
+"last-maya-kingdom-falls": [
+16.92972,
+-89.89167,
+"site",
+0,
+"Nojpetén, now Flores, on Lake Petén Itzá",
+"https://en.wikipedia.org/wiki/Flores,_Pet%C3%A9n"
+],
+"el-mirador": [
+17.755,
+-89.92056,
+"site",
+0,
+"El Mirador",
+"https://en.wikipedia.org/wiki/El_Mirador"
+],
+"copan-dynasty-founded": [
+14.8375,
+-89.1425,
+"site",
+0,
+"Copán",
+"https://en.wikipedia.org/wiki/Cop%C3%A1n"
+],
+"pakal-of-palenque": [
+17.48417,
+-92.04639,
+"site",
+0,
+"Palenque",
+"https://en.wikipedia.org/wiki/Palenque"
+],
+"sugar-revolution": [
+13.09778,
+-59.61833,
+"area",
+20,
+"Barbados (circle centred on Bridgetown)",
+"https://en.wikipedia.org/wiki/Barbados"
+],
+"haitian-revolution": [
+19.76,
+-72.2,
+"area",
+60,
+"northern Saint-Domingue (circle centred on Cap-Haïtien)",
+"https://en.wikipedia.org/wiki/Cap-Ha%C3%AFtien"
+],
+"cuban-revolution": [
+23.13667,
+-82.35889,
+"site",
+0,
+"Havana",
+"https://en.wikipedia.org/wiki/Havana"
+],
+"popocatepetl-eruption": [
+19.02222,
+-98.62778,
+"site",
+0,
+"Popocatépetl",
+"https://en.wikipedia.org/wiki/Popocat%C3%A9petl"
+],
+"xitle-lava-covers-cuicuilco": [
+19.30167,
+-99.18167,
+"site",
+0,
+"Cuicuilco",
+"https://en.wikipedia.org/wiki/Cuicuilco"
+],
+"joya-de-ceren-buried": [
+13.8275,
+-89.35611,
+"site",
+0,
+"Joya de Cerén",
+"https://en.wikipedia.org/wiki/Joya_de_Cer%C3%A9n"
+],
+"panama-canal-opens": [
+9.138,
+-79.72,
+"area",
+45,
+"the Panama Canal, between its two entrances",
+"https://en.wikipedia.org/wiki/Panama_Canal"
+],
+"tarascan-state": [
+19.615,
+-101.65,
+"site",
+0,
+"Lake Pátzcuaro",
+"https://en.wikipedia.org/wiki/Lake_P%C3%A1tzcuaro"
+],
+"el-chichon-eruption": [
+17.36,
+-93.22778,
+"site",
+0,
+"El Chichón",
+"https://en.wikipedia.org/wiki/El_Chich%C3%B3n"
+],
+"caral": [
+-10.893611,
+-77.520278,
+"site",
+0,
+"Caral, in the Supe valley",
+"https://en.wikipedia.org/wiki/Caral"
+],
+"chavin-de-huantar": [
+-9.592775,
+-77.178453,
+"site",
+0,
+"Chavín de Huántar",
+"https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+],
+"tiwanaku": [
+-16.55472,
+-68.67333,
+"site",
+0,
+"Tiwanaku",
+"https://en.wikipedia.org/wiki/Tiwanaku"
+],
+"drought-on-the-altiplano": [
+-15.825,
+-69.325,
+"area",
+90,
+"Lake Titicaca",
+"https://en.wikipedia.org/wiki/Lake_Titicaca"
+],
+"inca-empire": [
+-13.5169,
+-71.9786,
+"site",
+0,
+"Cuzco, its capital",
+"https://en.wikipedia.org/wiki/Cusco"
+],
+"pizarro-seizes-atahualpa": [
+-7.1569,
+-78.5175,
+"site",
+0,
+"Cajamarca",
+"https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+],
+"huaynaputina-eruption": [
+-16.61556,
+-70.84972,
+"site",
+0,
+"Huaynaputina",
+"https://en.wikipedia.org/wiki/Huaynaputina"
+],
+"upano-valley-garden-cities": [
+-2.131751,
+-78.105376,
+"area",
+25,
+"the Upano valley",
+"https://en.wikipedia.org/wiki/Upano_Valley_sites"
+],
+"nasca-lines": [
+-14.6975,
+-75.135,
+"site",
+0,
+"the Nasca and Palpa lines",
+"https://en.wikipedia.org/wiki/Nazca_Lines"
+],
+"chimu-and-chan-chan": [
+-8.10583,
+-79.07444,
+"site",
+0,
+"Chan Chan, the Chimú capital",
+"https://en.wikipedia.org/wiki/Chan_Chan"
+],
+"silver-of-potosi": [
+-19.61889,
+-65.74972,
+"site",
+0,
+"Cerro Rico, Potosí",
+"https://en.wikipedia.org/wiki/Cerro_Rico"
+],
+"pottery-on-the-lower-amazon": [
+-2.43,
+-54.72,
+"site",
+0,
+"near Santarém",
+"https://en.wikipedia.org/wiki/Santar%C3%A9m,_Par%C3%A1"
+],
+"indigo-dyed-cotton": [
+-7.924,
+-79.307,
+"site",
+0,
+"Huaca Prieta",
+"https://en.wikipedia.org/wiki/Huaca_Prieta"
+],
+"paracas-textiles": [
+-13.85889,
+-76.32889,
+"site",
+0,
+"the Paracas peninsula",
+"https://en.wikipedia.org/wiki/Paracas_Peninsula"
+],
+"marajoara-mound-builders": [
+-0.983,
+-49.583,
+"area",
+120,
+"Marajó island",
+"https://en.wikipedia.org/wiki/Maraj%C3%B3"
+],
+"last-inca-stronghold-falls": [
+-12.904,
+-73.203,
+"site",
+0,
+"Vilcabamba (Espíritu Pampa)",
+"https://en.wikipedia.org/wiki/Vilcabamba,_Peru"
+],
+"palmares": [
+-9.17,
+-36.08806,
+"site",
+0,
+"Serra da Barriga, one of its strongholds",
+"https://en.wikipedia.org/wiki/Serra_da_Barriga"
+],
+"muisca-chiefdoms": [
+4.71111,
+-74.07222,
+"area",
+80,
+"the highlands around Bogotá",
+"https://en.wikipedia.org/wiki/Bogot%C3%A1"
+],
+"valdivia-earthquake": [
+-38.24,
+-73.05,
+"site",
+0,
+"southern Chile (epicentre)",
+"https://en.wikipedia.org/wiki/1960_Valdivia_earthquake"
+],
+"machu-picchu": [
+-13.16333,
+-72.54556,
+"site",
+0,
+"Machu Picchu",
+"https://en.wikipedia.org/wiki/Machu_Picchu"
+],
+"brazilian-gold-rush": [
+-20.38528,
+-43.50361,
+"area",
+100,
+"Minas Gerais (circle centred on Ouro Preto)",
+"https://en.wikipedia.org/wiki/Ouro_Preto"
+],
+"wari-brewery-at-cerro-baul": [
+-17.112115,
+-70.85881,
+"site",
+0,
+"Cerro Baúl",
+"https://en.wikipedia.org/wiki/Cerro_Ba%C3%BAl"
+],
+"great-drought-of-north-east-brazil": [
+-5.08,
+-39.65,
+"area",
+200,
+"Ceará",
+"https://en.wikipedia.org/wiki/Cear%C3%A1"
+],
+"acre-geoglyphs": [
+-9.0,
+-70.0,
+"area",
+200,
+"Acre (circle centred on the state's reference point)",
+"https://en.wikipedia.org/wiki/Acre_(state)"
+],
+"_pending": {},
+"olmec-centre-at-san-lorenzo": [
+17.75361,
+-94.76,
+"site",
+0,
+"San Lorenzo, above the Coatzacoalcos river",
+"https://www.marefa.org/San_Lorenzo_Tenochtitl%C3%A1n"
+],
+"la-venta": [
+18.103299,
+-94.04019,
+"site",
+0,
+"La Venta, Tabasco",
+"https://www.marefa.org/%D9%84%D8%A7_%DA%A4%D9%86%D8%AA%D8%A7"
+],
+"earliest-writing-in-the-americas": [
+18.103299,
+-94.04019,
+"area",
+10,
+"the area around La Venta, where the seal was found (the Cascajal block came from elsewhere in Veracruz and is not marked)",
+"https://www.marefa.org/%D9%84%D8%A7_%DA%A4%D9%86%D8%AA%D8%A7"
+],
+"maya-writing-at-san-bartolo": [
+17.5,
+-89.4,
+"area",
+8,
+"San Bartolo, Petén",
+"https://digitalcommons.trinity.edu/socanthro_faculty/18"
+],
+"earliest-long-count-date": [
+16.70298,
+-93.00369,
+"site",
+0,
+"Chiapa de Corzo, Chiapas",
+"https://travel.sygic.com/tr/poi/chiapa-de-corzo-poi:41254"
+],
+"first-ballcourt": [
+14.86,
+-92.4475,
+"area",
+10,
+"Paso de la Amada, near Mazatán, Chiapas",
+"https://wikipedia.com/wiki/Mazatan,_Chiapas"
+],
+"ceibal-ceremonial-plaza": [
+16.51361,
+-90.06139,
+"site",
+0,
+"Ceibal, Guatemala",
+"https://dx.doi.org/10.1371/journal.pone.0191619"
+],
+"stone-spheres-of-the-diquis": [
+8.911,
+-83.479,
+"area",
+15,
+"the Diquís delta (Finca 6 site)",
+"https://whc.unesco.org/document/217924"
+],
+"lord-eight-deer": [
+17.25,
+-97.283,
+"site",
+0,
+"Tilantongo, Oaxaca",
+"https://wikiless.lunar.icu/wiki/Tilantongo?lang=en"
+],
+"gold-working-chiefdoms-of-the-isthmus": [
+8.4,
+-80.52,
+"area",
+6,
+"El Caño and Sitio Conte, in the Río Grande valley of Coclé",
+"https://en.wikipedia.org/wiki/El_Ca%C3%B1o"
+],
+"battle-of-ayacucho": [
+-13.04278,
+-74.13083,
+"site",
+0,
+"the Pampa de Quinua",
+"https://whc.unesco.org/en/tentativelists/6413"
+],
+"potato-in-the-titicaca-basin": [
+-16.21111,
+-69.76389,
+"site",
+0,
+"Jiskairumoko, near Lake Titicaca",
+"https://en.wikipedia.com/wiki/Jiskairumoko"
+],
+"cacao-used-in-the-upper-amazon": [
+-4.6399,
+-79.1322,
+"site",
+0,
+"Santa Ana-La Florida, Ecuador",
+"https://wikwiand-revamp.pages.dev/en/Santa_Ana_(La_Florida)"
+],
+"squash-grown-in-northern-peru": [
+-6.9591,
+-79.243,
+"area",
+15,
+"the Ñanchoc valley",
+"https://en.wikipedia.com/wiki/Nanchoc_District"
+],
+"casarabe-settlements": [
+-14.85333,
+-64.48,
+"area",
+40,
+"around Casarabe, Llanos de Mojos",
+"https://www.Wikipedia.org/wiki/Casarabe"
+],
+"rice-domestication-under-way": [
+30.05,
+121.15,
+"area",
+20,
+"Tianluoshan, near Yuyao",
+"https://en.wikipedia.com/wiki/Yuyao"
+],
+"hongshan-ritual-centre": [
+41.2708,
+119.4525,
+"site",
+0,
+"Niuheliang, Liaoning",
+"https://whc.unesco.org/fr/listesindicatives/5804/"
+],
+"mongol-empire-founded": [
+48.73,
+109.7,
+"area",
+90,
+"the upper Onon river, Khentii (the exact assembly site is not known)",
+"https://en.wikipedia.org/wiki/Onon_(river)"
+],
+"tarim-basin-burials": [
+40.3364,
+88.6725,
+"area",
+30,
+"Xiaohe cemetery near Lop Nur, source of the dated bodies",
+"https://en.wikipedia.org/wiki/Xiaohe_Cemetery"
+],
+"battle-of-talas": [
+42.708,
+71.8,
+"area",
+55,
+"the Talas valley between Taraz and Talas (the battlefield is unconfirmed)",
+"https://en.wikipedia.org/wiki/Battle_of_Talas"
+],
+"pazyryk-frozen-tombs": [
+50.746389,
+88.0725,
+"site",
+0,
+"the Pazyryk valley, Altai",
+"https://en.wikipedia.com/wiki/Pazyryk_rug"
+],
+"salt-march": [
+20.886472,
+72.800944,
+"site",
+0,
+"Dandi, where the march reached the sea",
+"https://en.wikipedia.org/wiki/Dandi,_Navsari"
+],
+"madhava-s-infinite-series": [
+10.33,
+76.23,
+"area",
+8,
+"Sangamagrama, identified with the area of Irinjalakuda",
+"https://en.wikipedia.org/wiki/Irinjalakuda"
+],
+"pearl-millet-domesticated": [
+16.846,
+0.233,
+"area",
+10,
+"Karkarichinkat, in the lower Tilemsi valley",
+"https://opencontext.org/subjects/a9fb19b6-77c3-4005-a80b-317d0bf334fb"
+],
+"dufuna-canoe": [
+11.883,
+11.9,
+"area",
+20,
+"near Dufuna, Fune, by the Komadugu Gana river",
+"https://en.wikipedia.org/wiki/Fune"
+],
+"bananas-in-cameroon": [
+4.15,
+11.26667,
+"area",
+10,
+"Nkang, near Monatélé",
+"https://opencontext.org/subjects/e2a18ee4-c945-43cf-84e4-fef4eb6a2894"
+],
+"portuguese-reach-kongo": [
+-6.076099,
+12.332271,
+"site",
+0,
+"Shark Point, the Congo mouth, where Cão's pillar stood",
+"https://iiab.live/kiwix/content/wikipedia_en_all_maxi_2023-05/A/Padr%C3%A3o"
+],
+"storegga-tsunami": [
+64.867,
+1.3,
+"area",
+120,
+"the Storegga slide, off Norway",
+"https://en.wikipedia.org/wiki/Storegga_Slide"
+],
+"avars-on-the-danube": [
+46.75,
+20.15,
+"area",
+160,
+"the Great Hungarian Plain",
+"https://travel.sygic.com/en/poi/great-hungarian-plain-poi:25439692"
+],
+"mongols-withdraw-from-hungary": [
+46.75,
+20.15,
+"area",
+160,
+"the Great Hungarian Plain",
+"https://travel.sygic.com/en/poi/great-hungarian-plain-poi:25439692"
+],
+"penicillin": [
+51.752,
+-1.258,
+"site",
+0,
+"Oxford",
+"https://en.wikipedia.org/wiki/Oxford"
+],
+"tongan-maritime-state": [
+-21.17917,
+-175.11667,
+"site",
+0,
+"Mu'a, with the royal tombs at Lapaha",
+"https://en.wikipedia.org/wiki/Mu%CA%BBa_(Tongatapu)"
+],
+"long-island-eruption": [
+-5.358,
+147.12,
+"area",
+15,
+"Long Island, Madang Province",
+"https://en.wikipedia.org/wiki/List_of_volcanoes_in_Papua_New_Guinea"
+],
+"highlands-first-contact": [
+-5.86,
+144.24,
+"area",
+60,
+"the Wahgi valley, around Mount Hagen",
+"https://en.wikipedia.org/wiki/Mount_Hagen"
+],
+"paquime": [
+30.367,
+-107.948,
+"site",
+0,
+"Paquimé, Casas Grandes",
+"https://whc.unesco.org/document/216947"
+],
+"transistor": [
+40.681733,
+-74.401559,
+"site",
+0,
+"Bell Laboratories, Murray Hill",
+"https://ethw.org/Milestone-Proposal:Bell_Telephone_Laboratories,_Inc.,_1925-1983"
+],
+"first-muslim-ruler-in-sumatra": [
+5.1244,
+97.2197,
+"area",
+6,
+"Samudera district, North Aceh, where Malik al-Salih's tomb stands",
+"https://geonames.nga.mil/geon-ags/rest/services/RESEARCH/GIS_OUTPUT/MapServer/0/9618167/htmlPopup?f=html"
+],
+"laguna-copperplate-inscription": [
+14.297,
+121.459,
+"area",
+5,
+"Lumban, near the mouth of the Lumbang river",
+"https://en.wikipedia.org/wiki/Lumban"
+],
+"phoenician-alphabet": [
+34.12361,
+35.65194,
+"site",
+0,
+"Byblos",
+"https://en.wikipedia.org/wiki/Byblos"
+],
+"first-punic-war": [
+37.5,
+14.0,
+"area",
+150,
+"Sicily and its seas",
+"https://en.wikipedia.org/wiki/Sicily"
+],
+"ottomans-win-at-mohacs": [
+45.99593,
+18.67985,
+"area",
+8,
+"the battlefield south of Mohács",
+"https://en.wikipedia.org/wiki/Moh%C3%A1cs"
+],
+"treaty-of-karlowitz": [
+45.20278,
+19.93361,
+"site",
+0,
+"Karlowitz (Sremski Karlovci), where the congress met",
+"https://en.wikipedia.org/wiki/Sremski_Karlovci"
+],
+"tanzimat-reforms": [
+41.0127,
+28.9805,
+"site",
+0,
+"the Gülhane (Rose Chamber) garden, Istanbul",
+"https://en.wikipedia.org/wiki/G%C3%BClhane_Park"
+],
+"caliphate-of-cordoba": [
+37.89,
+-4.78,
+"site",
+0,
+"Córdoba, the caliphs' capital",
+"https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain"
+],
+"toledo-falls-to-castile": [
+39.85667,
+-4.02444,
+"site",
+0,
+"Toledo",
+"https://en.wikipedia.org/wiki/Toledo,_Spain"
+],
+"battle-of-las-navas-de-tolosa": [
+38.28443,
+-3.58286,
+"site",
+0,
+"the battlefield near Santa Elena, Jaén",
+"https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa"
+],
+"fall-of-granada": [
+37.1775,
+-3.59,
+"site",
+0,
+"the Alhambra, Granada",
+"https://en.wikipedia.org/wiki/Alhambra"
+],
+"expulsion-of-the-moriscos": [
+39.47,
+-0.37639,
+"area",
+90,
+"the kingdom of Valencia, which lost the most people",
+"https://en.wikipedia.org/wiki/Valencia"
+],
+"egede-s-mission-to-greenland": [
+64.17667,
+-51.73611,
+"site",
+0,
+"Godthåb, now Nuuk",
+"https://en.wikipedia.org/wiki/Nuuk"
+],
+"greenland-home-rule": [
+64.17667,
+-51.73611,
+"site",
+0,
+"Nuuk, seat of the home-rule government",
+"https://en.wikipedia.org/wiki/Nuuk"
+],
+"nunavut-created": [
+63.74944,
+-68.52167,
+"site",
+0,
+"Iqaluit, the capital",
+"https://en.wikipedia.org/wiki/Iqaluit"
+],
+"hippocratic-writings": [
+36.85,
+27.233,
+"area",
+15,
+"Cos, Hippocrates' island",
+"https://en.wikipedia.org/wiki/Kos"
+],
+"galen-in-rome": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"vesalius-s-fabrica": [
+45.40667,
+11.8775,
+"site",
+0,
+"Padua, where Vesalius taught and dissected",
+"https://en.wikipedia.org/wiki/University_of_Padua"
+],
+"harvey-s-circulation-of-the-blood": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London, where Harvey practised",
+"https://en.wikipedia.org/wiki/London"
+],
+"antiseptic-surgery": [
+55.8644611,
+-4.2341778,
+"site",
+0,
+"Glasgow Royal Infirmary",
+"https://en.wikipedia.org/wiki/Glasgow_Royal_Infirmary"
+],
+"laws-of-ur-namma": [
+30.9616529,
+46.1051259,
+"site",
+0,
+"Ur, capital of the Third Dynasty",
+"https://en.wikipedia.org/wiki/Ur"
+],
+"twelve-tables": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome, where the tables stood in the Forum",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"tang-code": [
+34.26111,
+108.94222,
+"site",
+0,
+"Chang'an (Xi'an), the Tang capital",
+"https://en.wikipedia.org/wiki/Xi%27an"
+],
+"napoleonic-code": [
+48.8566,
+2.3522,
+"site",
+0,
+"Paris",
+"https://en.wikipedia.org/wiki/Paris"
+],
+"ptolemy-s-geography": [
+31.1975,
+29.8925,
+"site",
+0,
+"Alexandria",
+"https://en.wikipedia.org/wiki/Alexandria"
+],
+"kangnido-world-map": [
+37.56,
+126.99,
+"site",
+0,
+"Hanseong (Seoul), the Joseon capital",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"waldseemuller-map-names-america": [
+48.28,
+6.95,
+"site",
+0,
+"Saint-Dié, where the map was printed",
+"https://en.wikipedia.org/wiki/Saint-Di%C3%A9-des-Vosges"
+],
+"mercator-s-projection": [
+51.43472,
+6.7625,
+"site",
+0,
+"Duisburg",
+"https://en.wikipedia.org/wiki/Duisburg"
+],
+"harrison-s-marine-chronometer": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London, where Harrison worked",
+"https://en.wikipedia.org/wiki/London"
+],
+"julian-calendar": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"su-song-s-clock-tower": [
+34.795,
+114.345,
+"site",
+0,
+"Kaifeng, the Song capital",
+"https://en.wikipedia.org/wiki/Kaifeng"
+],
+"gregorian-calendar": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"huygens-s-pendulum-clock": [
+52.08,
+4.31,
+"site",
+0,
+"The Hague",
+"https://en.wikipedia.org/wiki/The_Hague"
+],
+"greenwich-chosen-as-prime-meridian": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"sennacherib-s-aqueduct": [
+36.66972,
+43.39361,
+"site",
+0,
+"the aqueduct at Jerwan, north of Nineveh",
+"https://en.wikipedia.org/wiki/Jerwan"
+],
+"aqua-appia": [
+41.89333,
+12.48278,
+"site",
+0,
+"Rome",
+"https://en.wikipedia.org/wiki/Rome"
+],
+"dujiangyan": [
+31.00167,
+103.60528,
+"site",
+0,
+"the headworks at Dujiangyan",
+"https://en.wikipedia.org/wiki/Dujiangyan"
+],
+"freetown-founded": [
+8.48444,
+-13.23444,
+"site",
+0,
+"Freetown",
+"https://en.wikipedia.org/wiki/Freetown"
+],
+"great-migration": [
+41.88194,
+-87.62778,
+"site",
+0,
+"Chicago, one of the main destinations",
+"https://en.wikipedia.org/wiki/Chicago"
+],
+"urewe-ironworkers": [
+-1.0,
+33.0,
+"area",
+300,
+"the lands around Lake Victoria (circle)",
+"https://en.wikipedia.org/wiki/Lake_Victoria"
+],
+"first-farmers-south-of-the-limpopo": [
+-25.81361,
+27.87139,
+"site",
+0,
+"Broederstroom, one of the best-known early farming villages",
+"https://en.wikipedia.org/wiki/Broederstroom"
+],
+"chinese-indenture-in-cuba-and-peru": [
+23.13667,
+-82.35889,
+"site",
+0,
+"Havana, the main port of arrival in Cuba",
+"https://en.wikipedia.org/wiki/Havana"
+],
+"sakya-lamas-rule-tibet-for-the-mongols": [
+28.905,
+88.01806,
+"site",
+0,
+"Sakya Monastery",
+"https://en.wikipedia.org/wiki/Sakya_Monastery"
+],
+"fifth-dalai-lama-s-government": [
+29.65778,
+91.11694,
+"site",
+0,
+"the Potala Palace, Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"qing-troops-in-lhasa": [
+29.65778,
+91.11694,
+"site",
+0,
+"Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"tibet-under-the-people-s-republic": [
+29.65778,
+91.11694,
+"site",
+0,
+"Lhasa",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+"argentine-independence": [
+-26.8330556,
+-65.21667,
+"site",
+0,
+"San Miguel de Tucumán, where independence was declared",
+"https://en.wikipedia.org/wiki/San_Miguel_de_Tucum%C3%A1n"
+],
+"conquest-of-the-desert": [
+-39.267,
+-65.683,
+"site",
+0,
+"Choele Choel on the Río Negro, occupied by Roca's army in 1879",
+"https://en.wikipedia.org/wiki/Choele_Choel"
+],
+"mass-migration-to-argentina": [
+-34.60389,
+-58.38139,
+"site",
+0,
+"Buenos Aires, the port of arrival",
+"https://en.wikipedia.org/wiki/Buenos_Aires"
+],
+"chilean-coup": [
+-33.4375,
+-70.65,
+"site",
+0,
+"Santiago, where La Moneda was bombed",
+"https://en.wikipedia.org/wiki/Santiago"
+],
+"jews-expelled-from-spain": [
+37.1775,
+-3.59,
+"site",
+0,
+"the Alhambra, Granada, where the decree was signed",
+"https://en.wikipedia.org/wiki/Alhambra"
+],
+"kairouan-founded": [
+35.67722,
+10.10083,
+"site",
+0,
+"Kairouan",
+"https://en.wikipedia.org/wiki/Kairouan"
+],
+"france-conquers-algeria": [
+36.7325,
+3.08722,
+"site",
+0,
+"Algiers",
+"https://en.wikipedia.org/wiki/Algiers"
+],
+"algerian-independence": [
+36.7325,
+3.08722,
+"site",
+0,
+"Algiers",
+"https://en.wikipedia.org/wiki/Algiers"
+],
+"first-saudi-state": [
+24.73333,
+46.57556,
+"site",
+0,
+"Diriyah",
+"https://en.wikipedia.org/wiki/Diriyah"
+],
+"oil-found-in-saudi-arabia": [
+26.3210972,
+50.1277611,
+"site",
+0,
+"Dammam No. 7, near Dhahran",
+"https://en.wikipedia.org/wiki/Dammam_No._7"
+],
+"liverpool-and-manchester-railway": [
+53.47694,
+-2.25556,
+"site",
+0,
+"Liverpool Road station, Manchester (now the Science and Industry Museum)",
+"https://en.wikipedia.org/wiki/Science_and_Industry_Museum"
+],
+"railways-in-india": [
+19.07611,
+72.8775,
+"site",
+0,
+"Bombay (Mumbai), where the first train left Bori Bunder",
+"https://en.wikipedia.org/wiki/Mumbai"
+],
+"armenia-adopts-christianity": [
+40.17278,
+44.2925,
+"site",
+0,
+"Vagharshapat (Etchmiadzin), seat of the Armenian Church",
+"https://en.wikipedia.org/wiki/Vagharshapat"
+],
+"armenian-alphabet": [
+40.26333,
+44.31472,
+"site",
+0,
+"Oshakan, where Mesrop Mashtots is buried",
+"https://en.wikipedia.org/wiki/Oshakan"
+],
+"armenians-deported-to-new-julfa": [
+32.6363306,
+51.6557083,
+"site",
+0,
+"New Julfa, Isfahan",
+"https://en.wikipedia.org/wiki/New_Julfa"
+],
+"philippine-independence": [
+14.5958,
+120.9772,
+"site",
+0,
+"Manila",
+"https://en.wikipedia.org/wiki/Manila"
+],
+"people-power-revolution": [
+14.5958,
+120.9772,
+"site",
+0,
+"Metro Manila, along EDSA",
+"https://en.wikipedia.org/wiki/Manila"
+],
+"kazakh-khanate": [
+42.9,
+71.367,
+"area",
+150,
+"between the Chu and Talas rivers (circle centred on Taraz)",
+"https://en.wikipedia.org/wiki/Taraz"
+],
+"balboa-reaches-the-pacific": [
+8.417,
+-78.15,
+"area",
+80,
+"the Darién (circle centred on the province)",
+"https://en.wikipedia.org/wiki/Dari%C3%A9n_Province"
+],
+"central-american-independence": [
+14.6417,
+-90.5133,
+"site",
+0,
+"Guatemala City",
+"https://en.wikipedia.org/wiki/Guatemala_City"
+],
+"guatemalan-coup": [
+14.6417,
+-90.5133,
+"site",
+0,
+"Guatemala City",
+"https://en.wikipedia.org/wiki/Guatemala_City"
+],
+"panama-takes-over-the-canal": [
+8.9711,
+-79.5347,
+"site",
+0,
+"Panama City, at the canal's Pacific end",
+"https://en.wikipedia.org/wiki/Panama_City"
+],
+"japan-annexes-korea": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul (Keijō), seat of the governor-general",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"march-first-movement": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"japan-seizes-manchuria": [
+41.8025,
+123.42806,
+"site",
+0,
+"Mukden (Shenyang)",
+"https://en.wikipedia.org/wiki/Shenyang"
+],
+"japan-s-postwar-constitution": [
+35.68972,
+139.69222,
+"site",
+0,
+"Tokyo",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"japan-s-high-growth-era": [
+35.68972,
+139.69222,
+"area",
+40,
+"Japan's industrial belt, centred on Tokyo",
+"https://en.wikipedia.org/wiki/Tokyo"
+],
+"south-korea-s-june-struggle": [
+37.56,
+126.99,
+"site",
+0,
+"Seoul",
+"https://en.wikipedia.org/wiki/Seoul"
+],
+"san-rock-paintings": [
+-29.76528,
+29.12306,
+"area",
+80,
+"the Drakensberg, one of the richest rock-art regions",
+"https://en.wikipedia.org/wiki/Maloti-Drakensberg_Park"
+],
+"khami-capital-of-the-torwa": [
+-20.1432917,
+28.4234361,
+"site",
+0,
+"Khami ruins, near Bulawayo",
+"https://en.wikipedia.org/wiki/Khami"
+],
+"treaty-of-nerchinsk": [
+51.99444,
+116.55556,
+"site",
+0,
+"Nerchinsk",
+"https://en.wikipedia.org/wiki/Nerchinsk"
+],
+"tunguska-explosion": [
+60.90306,
+101.90972,
+"area",
+25,
+"the Tunguska blast area",
+"https://en.wikipedia.org/wiki/Tunguska_event"
+],
+"kolyma-camps": [
+59.567,
+150.8,
+"site",
+0,
+"Magadan, base of the Kolyma camps",
+"https://en.wikipedia.org/wiki/Magadan"
+],
+"siamese-revolution-of-1932": [
+13.7525,
+100.49417,
+"site",
+0,
+"Bangkok",
+"https://en.wikipedia.org/wiki/Bangkok"
+],
+"dien-bien-phu-and-the-geneva-accords": [
+21.383,
+103.017,
+"site",
+0,
+"Dien Bien Phu",
+"https://en.wikipedia.org/wiki/%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7"
+],
+"asean-founded": [
+13.7525,
+100.49417,
+"site",
+0,
+"Bangkok",
+"https://en.wikipedia.org/wiki/Bangkok"
+],
+"oi-moi-reforms": [
+21.0,
+105.85,
+"site",
+0,
+"Hanoi",
+"https://en.wikipedia.org/wiki/Hanoi"
+],
+"persian-constitutional-revolution": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"reza-shah": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"iran-s-oil-nationalised-the-1953-coup": [
+35.6889,
+51.3897,
+"site",
+0,
+"Tehran",
+"https://en.wikipedia.org/wiki/Tehran"
+],
+"iran-iraq-war": [
+30.43944,
+48.18167,
+"area",
+150,
+"the Iran–Iraq border front, centred on Khorramshahr",
+"https://en.wikipedia.org/wiki/Khorramshahr"
+],
+"ethiopian-adal-war": [
+12.0,
+37.25,
+"area",
+60,
+"near Lake Tana, where the war ended at Wayna Daga",
+"https://en.wikipedia.org/wiki/Lake_Tana"
+],
+"italy-invades-ethiopia": [
+9.03583,
+38.7525,
+"site",
+0,
+"Addis Ababa",
+"https://en.wikipedia.org/wiki/Addis_Ababa"
+],
+"eritrean-independence": [
+15.33583,
+38.94111,
+"site",
+0,
+"Asmara",
+"https://en.wikipedia.org/wiki/Asmara"
+],
+"britain-conquers-the-sokoto-caliphate": [
+13.083,
+5.25,
+"site",
+0,
+"Sokoto",
+"https://en.wikipedia.org/wiki/Sokoto"
+],
+"ghana-s-independence": [
+5.55,
+-0.2,
+"site",
+0,
+"Accra",
+"https://en.wikipedia.org/wiki/Accra"
+],
+"nigerian-civil-war": [
+6.5,
+7.5,
+"area",
+150,
+"Biafra, south-eastern Nigeria (circle centred on Enugu, its first capital)",
+"https://en.wikipedia.org/wiki/Enugu"
+],
+"ecowas-founded": [
+6.45611,
+3.39361,
+"site",
+0,
+"Lagos",
+"https://en.wikipedia.org/wiki/Lagos"
+],
+"wollstonecraft-s-vindication-of-the-rights-of-woman": [
+51.50722,
+-0.1275,
+"site",
+0,
+"London",
+"https://en.wikipedia.org/wiki/London"
+],
+"seneca-falls-convention": [
+42.90861,
+-76.79806,
+"site",
+0,
+"Seneca Falls, New York",
+"https://en.wikipedia.org/wiki/Seneca_Falls,_New_York"
+],
+"finnish-women-vote-and-stand-for-parliament": [
+60.17083,
+24.9375,
+"site",
+0,
+"Helsinki",
+"https://en.wikipedia.org/wiki/Helsinki"
+],
+"votes-for-women-in-britain": [
+51.50722,
+-0.1275,
+"site",
+0,
+"Westminster, London",
+"https://en.wikipedia.org/wiki/London"
+],
+"19th-amendment": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"saudi-women-vote": [
+24.633,
+46.717,
+"site",
+0,
+"Riyadh",
+"https://en.wikipedia.org/wiki/Riyadh"
+],
+"polio-vaccine-proved": [
+42.28139,
+-83.74833,
+"site",
+0,
+"Ann Arbor, where the results were announced",
+"https://en.wikipedia.org/wiki/Ann_Arbor,_Michigan"
+],
+"combination-therapy-for-hiv": [
+49.26083,
+-123.11389,
+"site",
+0,
+"Vancouver, where the results were presented",
+"https://en.wikipedia.org/wiki/Vancouver"
+],
+"sars-outbreak": [
+23.0214,
+113.1216,
+"site",
+0,
+"Foshan, Guangdong, where the first cases appeared",
+"https://en.wikipedia.org/wiki/Foshan"
+],
+"us-national-origins-quotas": [
+38.90472,
+-77.01639,
+"site",
+0,
+"Washington, D.C.",
+"https://en.wikipedia.org/wiki/Washington,_D.C."
+],
+"windrush-generation": [
+51.46,
+0.345,
+"site",
+0,
+"Tilbury docks, on the Thames",
+"https://en.wikipedia.org/wiki/Port_of_Tilbury"
+],
+"refugee-convention": [
+46.20167,
+6.14694,
+"site",
+0,
+"Geneva",
+"https://en.wikipedia.org/wiki/Geneva"
+],
+"guest-workers-in-west-germany": [
+50.7353,
+7.1022,
+"site",
+0,
+"Bonn, where the agreement with Turkey was signed",
+"https://en.wikipedia.org/wiki/Bonn"
+],
+"hart-celler-act": [
+40.69,
+-74.045,
+"site",
+0,
+"Liberty Island, where the act was signed",
+"https://en.wikipedia.org/wiki/Liberty_Island"
+],
+"quantum-mechanics": [
+51.53389,
+9.93556,
+"site",
+0,
+"Göttingen",
+"https://en.wikipedia.org/wiki/G%C3%B6ttingen"
+],
+"expanding-universe": [
+34.22503,
+-118.05719,
+"site",
+0,
+"Mount Wilson Observatory",
+"https://en.wikipedia.org/wiki/Mount_Wilson_Observatory"
+],
+"higgs-boson-found": [
+46.233,
+6.0556,
+"site",
+0,
+"CERN, near Geneva",
+"https://en.wikipedia.org/wiki/CERN"
+],
+"azusa-street-revival": [
+34.0483797,
+-118.2411076,
+"site",
+0,
+"312 Azusa Street, Los Angeles",
+"https://en.wikipedia.org/wiki/Azusa_Street_Revival"
+],
+"muslim-brotherhood-founded": [
+30.583,
+32.267,
+"site",
+0,
+"Ismailia",
+"https://en.wikipedia.org/wiki/Ismailia"
+],
+"second-vatican-council": [
+41.90222,
+12.45333,
+"site",
+0,
+"St Peter's Basilica, Rome",
+"https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+],
+"sudan-independent-first-civil-war": [
+15.6,
+32.5,
+"site",
+0,
+"Khartoum",
+"https://en.wikipedia.org/wiki/Khartoum"
+],
+"war-in-darfur": [
+13.63056,
+25.35,
+"area",
+350,
+"Darfur (marker at El Fasher)",
+"https://en.wikipedia.org/wiki/El_Fasher"
+],
+"south-sudan-independent": [
+4.8539,
+31.5825,
+"site",
+0,
+"Juba",
+"https://en.wikipedia.org/wiki/Juba"
+],
+"peron-s-argentina": [
+-34.60833,
+-58.37194,
+"site",
+0,
+"Plaza de Mayo, Buenos Aires",
+"https://en.wikipedia.org/wiki/Plaza_de_Mayo"
+],
+"bolivian-national-revolution": [
+-16.49583,
+-68.13333,
+"site",
+0,
+"La Paz",
+"https://en.wikipedia.org/wiki/La_Paz"
+],
+"brazil-s-military-regime": [
+-15.79389,
+-47.88278,
+"site",
+0,
+"Brasília",
+"https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+],
+"argentina-s-last-dictatorship": [
+-34.60833,
+-58.37194,
+"site",
+0,
+"Plaza de Mayo, Buenos Aires",
+"https://en.wikipedia.org/wiki/Plaza_de_Mayo"
+],
+"constitution-of-india": [
+28.6139,
+77.2089,
+"site",
+0,
+"New Delhi",
+"https://en.wikipedia.org/wiki/New_Delhi"
+],
+"bhopal-gas-disaster": [
+23.2799,
+77.4099,
+"site",
+0,
+"the Union Carbide plant, Bhopal",
+"https://en.wikipedia.org/wiki/Bhopal_disaster"
+],
+"india-opens-its-economy": [
+28.6139,
+77.2089,
+"site",
+0,
+"New Delhi",
+"https://en.wikipedia.org/wiki/New_Delhi"
+],
+"cardenas-s-reforms": [
+19.433,
+-99.133,
+"site",
+0,
+"Mexico City",
+"https://en.wikipedia.org/wiki/Mexico_City"
+],
+"tlatelolco-massacre": [
+19.45111,
+-99.13722,
+"site",
+0,
+"Plaza de las Tres Culturas, Tlatelolco",
+"https://en.wikipedia.org/wiki/Plaza_de_las_Tres_Culturas"
+],
+"zapatista-uprising": [
+16.73667,
+-92.63833,
+"site",
+0,
+"San Cristóbal de las Casas",
+"https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
+],
+"pri-loses-the-presidency": [
+19.433,
+-99.133,
+"site",
+0,
+"Mexico City",
+"https://en.wikipedia.org/wiki/Mexico_City"
+],
+"british-nuclear-tests-in-australia-and-the-pacific": [
+-30.15,
+131.583,
+"site",
+0,
+"Maralinga, South Australia",
+"https://en.wikipedia.org/wiki/Maralinga"
+],
+"french-nuclear-tests-in-polynesia": [
+-21.833,
+-138.833,
+"site",
+0,
+"Moruroa atoll",
+"https://en.wikipedia.org/wiki/Moruroa"
+],
+"rainbow-warrior-sunk": [
+-36.84222,
+174.77167,
+"site",
+0,
+"Marsden Wharf, Auckland",
+"https://en.wikipedia.org/wiki/Sinking_of_the_Rainbow_Warrior"
+],
+"comprehensive-test-ban-treaty": [
+40.74944,
+-73.96806,
+"site",
+0,
+"UN Headquarters, New York",
+"https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations"
+]
+}

@@ -1,0 +1,38 @@
+B = {
+'refs': {
+ 'hudehart1994': dict(cit="E. Hu-DeHart, 'Chinese coolie labor in Cuba in the nineteenth century: free labor or neoslavery?', Contributions in Black Studies (1994)", url="https://hdl.handle.net/20.500.14394/7427", kind="article", src="ScholarWorks@UMass",
+   abstract="From 1847 to 1874 as many as 125,000 Chinese contract labourers, almost all men, were sent to Cuba, where they worked alongside slaves during gradual abolition; Peru imported about 95,000 for its sugar plantations in the same years, just as slavery was being abolished there. Contracts ran eight years in Cuba and Peru, against five under the British system for Indians."),
+ 'ng2014': dict(cit="R. Ng, 'The Chinese Commission to Cuba (1874): reexamining international relations in the nineteenth century from a transcultural perspective', Transcultural Studies 2014(2)", url="http://dx.doi.org/10.11588/ts.2014.2.13009", kind="article", src="Transcultural Studies",
+   abstract="The trade expanded after 1847, peaking in the 1860s and 1870s; by 1874 over 260,000 indentured Chinese had embarked for Havana (140,000+) and Lima (120,000+). Diplomatic disputes over mistreatment led the Qing to send a delegation to Cuba, whose report described appalling working conditions."),
+ 'frus1875_cuba': dict(cit="Papers Relating to the Foreign Relations of the United States, 1875, vol. I, document 155 (Office of the Historian, US Department of State)", url="https://history.state.gov/historicaldocuments/frus1875v01/d155", kind="report", src="US Department of State",
+   abstract="Reports that the Chinese government sent a commission to Cuba, which arrived in March 1874 and returned to Beijing in January 1875, its report to be submitted to the foreign representatives; states that of more than 140,000 Chinese who had gone to Cuba since the traffic began in 1847, only 60,000 remained alive."),
+ 'brown_peru': dict(cit="J. Hwang, 'Chinese in Peru in the 19th century', Modern Latin America (Brown University Library, companion website)", url="https://library.brown.edu/create/modernlatinamerica/?p=700", kind="article", src="Brown University Library",
+   abstract="Between 1849 and 1874 more than 100,000 coolies arrived in Peru under the 'Ley China', to meet the need for labour after slaves were emancipated in 1854; they dug guano, built railways and worked on cotton and sugar plantations expanded by the guano boom until the trade ended in 1874."),
+ 'gandhi_autobio': dict(cit="M. K. Gandhi, An Autobiography, or The Story of My Experiments with Truth, trans. M. Desai, Part V, ch. 11, 'Abolition of indentured emigration' (Standard Ebooks)", url="https://standardebooks.org/ebooks/mahatma-gandhi/the-story-of-my-experiments-with-truth/mahadev-desai/text/chapter-5-11", kind="book", src="Standard Ebooks",
+   abstract="The Smuts–Gandhi settlement of 1914 abolished the £3 tax on indentured emigrants to Natal, but emigration from India still had to be dealt with. After Malaviya's resolutions of 1916 and 1917 and an all-India agitation, the government announced before 31 July 1917 that indentured emigration from India was stopped."),
+ 'saho_1913': dict(cit="South African History Online, '1913 satyagraha campaign resumes'", url="https://sahistory.org.za/article/1913-satyagraha-campaign-resumes", kind="article", src="SAHO",
+   abstract="On 13 October 1913 a new campaign began at Newcastle, Natal, against the £3 tax on ex-indentured Indians; with railway workers and miners joining, a strike began on 16 October and within two weeks 4,000–5,000 miners were out. The government then agreed to abolish the £3 tax, recognise Indian marriages and repeal the Black Act."),
+},
+'events': [
+ dict(lane="meso", type="state", s=1847, e=1874, c="A", title="Chinese indenture in Cuba and Peru", date="1847–1874 CE",
+   d="As the African slave trade closes, planters in Spanish Cuba and in Peru turn to China. On eight-year contracts, more than 140,000 Chinese men embark for Havana and over 100,000 for Peru, to cut cane, dig guano and build railways, often alongside enslaved Africans. After reports of abuse, a Qing commission takes testimony from Chinese in Cuba in 1874, and the trade ends that year.",
+   b="Shipping registers, diplomatic correspondence and the commission's report.",
+   refs=["hudehart1994","ng2014","frus1875_cuba","brown_peru"], art="people", kind="slavery",
+   src=[["hudehart1994","s","Up to 125,000 to Cuba 1847–74, about 95,000 to Peru; eight-year contracts; worked alongside slaves."],
+        ["ng2014","s","By 1874 over 140,000 embarked for Havana and 120,000 for Lima; Qing commission to Cuba reported appalling conditions."],
+        ["frus1875_cuba","s","Commission in Cuba March 1874 – January 1875; of 140,000 who went since 1847, 60,000 alive."],
+        ["brown_peru","s","More than 100,000 to Peru 1849–74 after the 1854 emancipation; guano, railways, sugar and cotton; trade ended 1874."]],
+   place=dict(name="Havana", q="Havana", area=0, label="Havana, the main port of arrival in Cuba", coords=[23.13667,-82.35889], src="https://en.wikipedia.org/wiki/Havana"), queries=["Chinese coolie trade Cuba 1847 1874 Peru 100,000 Qing commission 1874"]),
+],
+'links': [
+ ["Emancipation in the British Caribbean","Indian indentured labour","With slavery ended, planters in Mauritius and the Caribbean look to India for workers on five-year contracts.","D",["tinker1974","unesco_aapravasi"]],
+ ["Indian indentured labour","Chinese indenture in Cuba and Peru","Spanish Cuba and Peru run a parallel system with Chinese workers, on eight-year contracts against five for Indians in the British colonies.","X",["hudehart1994","tinker1974"]],
+ ["Chinese indenture in Cuba and Peru","Pacific labour trade to Queensland","When the Chinese trade to Cuba and Peru ends in 1874, Queensland's planters are a decade into recruiting workers from Vanuatu and the Solomon Islands.","X",["ng2014","fischer2002"]],
+ ["Pacific labour trade to Queensland","Gandhi in South Africa","As the new Australian federation deports most of its Pacific Islander workers, Gandhi leads Natal's Indians, many of them former indentured labourers, against discriminatory laws.","X",["fischer2002","sahistory_satyagraha"]],
+ ["Gandhi in South Africa","Indian indentured labour","The 1913 strike of former indentured workers wins repeal of Natal's £3 tax; back in India, Gandhi joins the campaign that stops indentured emigration in 1917.","D",["saho_1913","gandhi_autobio"]],
+ ["Guano age","Chinese indenture in Cuba and Peru","After Peru frees its slaves in 1854, guano money expands its plantations, and Chinese indentured workers dig the guano and cut the cane.","D",["brown_peru","cushman2013"]],
+],
+'threads': [
+ ["Indenture after slavery", ["Emancipation in the British Caribbean","Indian indentured labour","Chinese indenture in Cuba and Peru","Pacific labour trade to Queensland","Gandhi in South Africa"], "c"],
+],
+}
