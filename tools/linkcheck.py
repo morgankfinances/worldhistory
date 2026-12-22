@@ -19,6 +19,8 @@ How a link is judged
 A link is only reported as missing or dead after it fails on two runs in a row, so a
 site having a bad day does not raise a false alarm. The first run records the baseline.
 To accept a move or a new title as correct, run with --accept KEY (or --accept-all).
+A reference whose page is gone can point at its archived copy instead: in data/refs.json set
+"url" to https://web.archive.org/web/<year>/<old address> and keep the old address in "url_was".
 Only the Python standard library is used.
 """
 import concurrent.futures as cf
@@ -30,6 +32,7 @@ REPORT = os.path.join(ROOT, 'docs', 'link-report.md')
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 worldhistory-linkcheck'
 TIMEOUT = 15
 BLOCKED = {401, 402, 403, 405, 406, 418, 429, 451, 503, 520, 521, 522, 523, 525, 526, 999}
+CHALLENGE = re.compile(r'checking your browser|client challenge|just a moment|attention required|access denied|recaptcha|are you a robot|security check|verify you are human|request rejected', re.I)
 GONE_WORDS = re.compile(r'\b(page not found|not found|404|no longer available|page unavailable|error 404)\b', re.I)
 host_locks, host_guard = {}, threading.Lock()
 host_tally = {}   # host -> [answered, refused or silent]; a site that turns away its first visits is not asked again this run
@@ -121,13 +124,15 @@ def judge(url, got, base):
         return 'blocked', 'the server answers %d to automated visits' % code
     if code >= 400:
         return 'missing', 'the server answers %d' % code
+    if got['title'] and CHALLENGE.search(got['title']):
+        return 'blocked', 'the site answered with a robot check instead of the page'
     a, f = urllib.parse.urlsplit(url), urllib.parse.urlsplit(got['final'])
     if a.path.strip('/') and not f.path.strip('/') and not f.query:
         return 'missing', 'it now lands on the front page of ' + f.netloc
     if got['title'] and GONE_WORDS.search(got['title']):
         return 'missing', 'the page title reads "%s"' % got['title']
     if base:
-        if norm(got['final']) != norm(base.get('final') or url):
+        if norm(got['final']) != norm(base.get('final') or url) and got['final'] != url:
             return 'moved', 'it now ends at ' + got['final']
         bt, nt = base.get('title', ''), got['title']
         if bt and nt:
@@ -188,6 +193,8 @@ def main():
     for u in list(links):
         if u not in by_url:
             del links[u]
+        elif CHALLENGE.search(links[u].get('base', {}).get('title', '')):
+            del links[u]['base']   # a robot check was recorded as the page; take a fresh baseline next time
 
     count = {}
     for u in urls:
