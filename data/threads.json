@@ -150,5 +150,6 @@
 {"name": "South America: Perón to the generals", "category": "a", "steps": ["Mass migration to Argentina", "Perón's Argentina", "Bolivian National Revolution", "Brazil's military regime", "Chilean coup", "Argentina's last dictatorship"]},
 {"name": "India since independence", "category": "a", "steps": ["Independence and Partition", "Constitution of India", "Green Revolution", "Bhopal gas disaster", "India opens its economy"]},
 {"name": "Mexico after the revolution", "category": "a", "steps": ["Mexican Revolution", "Cárdenas's reforms", "Tlatelolco massacre", "Zapatista uprising", "PRI loses the presidency"]},
-{"name": "The nuclear Pacific", "category": "d", "steps": ["Nuclear tests in the Marshall Islands", "British nuclear tests in Australia and the Pacific", "Partial Test Ban Treaty", "French nuclear tests in Polynesia", "Rainbow Warrior sunk", "Comprehensive Test Ban Treaty"]}
+{"name": "The nuclear Pacific", "category": "d", "steps": ["Nuclear tests in the Marshall Islands", "British nuclear tests in Australia and the Pacific", "Partial Test Ban Treaty", "French nuclear tests in Polynesia", "Rainbow Warrior sunk", "Comprehensive Test Ban Treaty"]},
+{"name": "Sri Lanka", "category": "a", "steps": ["Buddhism reaches Sri Lanka", "Britain takes Kandy", "Ceylon independent", "Sinhala Only Act", "Sri Lankan civil war"]}
 ]

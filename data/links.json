@@ -1671,5 +1671,9 @@
 {"from": "Aristotle", "to": "Alexander the Great", "note": "Aristotle serves Philip of Macedon as tutor to his son Alexander.", "grade": "D", "refs": ["iep_aristotle", "ebsco_alexander"]},
 {"from": "Alexander the Great", "to": "Alexander's conquests", "note": "Alexander is king of Macedonia from 336 BCE and leads the conquest of Persia in person.", "grade": "D", "refs": ["ebsco_alexander"]},
 {"from": "Akbar", "to": "Akbar's reign", "note": "Akbar succeeds his father in 1556 and rules until his death in 1605.", "grade": "D", "refs": ["ebsco_akbar"]},
-{"from": "Muhammad", "to": "Hijra: Muhammad moves to Medina", "note": "Muhammad founds the Muslim community at Medina.", "grade": "D", "refs": ["encyc_muhammad"]}
+{"from": "Muhammad", "to": "Hijra: Muhammad moves to Medina", "note": "Muhammad founds the Muslim community at Medina.", "grade": "D", "refs": ["encyc_muhammad"]},
+{"from": "Buddhism reaches Sri Lanka", "to": "Britain takes Kandy", "note": "Kandy is a Buddhist kingdom, and the convention that hands it to Britain promises to protect and maintain the Buddhist order.", "grade": "D", "refs": ["slna_kandyan", "evers1964"]},
+{"from": "Britain takes Kandy", "to": "Ceylon independent", "note": "Britain holds the coast from 1796 and Kandy from 1815. Its rule ends in 1948.", "grade": "D", "refs": ["slna_kandyan", "ebsco_tamil_violence"]},
+{"from": "Ceylon independent", "to": "Sinhala Only Act", "note": "Eight years after independence, parliament makes Sinhala the only official language.", "grade": "D", "refs": ["hir_srilanka", "ebsco_tamil_violence"]},
+{"from": "Sinhala Only Act", "to": "Sri Lankan civil war", "note": "Brown and Ganguly date the start of acute Sinhalese–Tamil animosity to the act and the riots that followed it. Tamils saw the promotion of Sinhala as making them second-class citizens.", "grade": "P", "refs": ["langlog_sinhala", "ebsco_tamil_violence"]}
 ]

@@ -37,6 +37,7 @@ GONE_WORDS = re.compile(r'\b(page not found|not found|404|no longer available|pa
 host_locks, host_guard = {}, threading.Lock()
 host_tally = {}   # host -> [answered, refused or silent]; a site that turns away its first visits is not asked again this run
 GIVE_UP = 8
+SLOW = {'web.archive.org'}   # sites that refuse quick repeat visits
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -78,9 +79,9 @@ def visit(url):
     """One visit. Returns dict(code, final, title, err)."""
     host = urllib.parse.urlsplit(url).netloc.lower()
     with host_guard:
-        lock = host_locks.setdefault(host, threading.Semaphore(2))
+        lock = host_locks.setdefault(host, threading.Semaphore(1 if host in SLOW else 2))
     with lock:
-        time.sleep(0.4)
+        time.sleep(3 if host in SLOW else 0.4)
         if host in ('doi.org', 'dx.doi.org'):
             # A DOI is good if the resolver knows it. Publishers block robots, so do not follow it.
             op = urllib.request.build_opener(NoRedirect)
@@ -177,6 +178,9 @@ def main():
             time.sleep(0 if limit else 45)
             results.update(zip(again, ex.map(fetch, again)))
 
+    for rec in links.values():
+        if CHALLENGE.search(rec.get('base', {}).get('title', '')):
+            del rec['base']   # a robot check was recorded as the page; take a fresh baseline
     for u in urls:
         got, rec = results[u], links.setdefault(u, {})
         verdict, why = judge(u, got, rec.get('base'))
@@ -193,8 +197,7 @@ def main():
     for u in list(links):
         if u not in by_url:
             del links[u]
-        elif CHALLENGE.search(links[u].get('base', {}).get('title', '')):
-            del links[u]['base']   # a robot check was recorded as the page; take a fresh baseline next time
+
 
     count = {}
     for u in urls:
