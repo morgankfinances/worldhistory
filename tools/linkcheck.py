@@ -112,6 +112,8 @@ def judge(url, got, base):
     if code == -1:
         return 'blocked', 'not visited: this site turned away or ignored the first %d visits of this run' % GIVE_UP
     if code == 0:
+        if 'CERTIFICATE' in got['err'] or 'SSL' in got['err']:
+            return 'blocked', 'the security certificate could not be verified from here; the page may still open in a browser'
         return 'dead', got['err']
     if code in (404, 410):
         return 'missing', 'the server answers %d' % code

@@ -1,6 +1,7 @@
 name: Check reference links
 
-# Runs on the first of each month, and whenever it is started by hand from the Actions tab.
+# Runs on the first of each month, and whenever it is started by hand from the Actions tab
+# (Actions > Check reference links > Run workflow).
 # It visits every reference link, saves what it found in data/linkstate.json, writes the short
 # list of links that need a look to docs/link-report.md, and opens an issue when there are any.
 on:
