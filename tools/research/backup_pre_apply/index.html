@@ -22,7 +22,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-bo
 a{color:var(--sel)}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--sel);outline-offset:2px}
-.wrap{max-width:1500px;margin:0 auto;padding:0 20px}
+.wrap{margin:0 auto;padding:0 clamp(12px,1.6vw,36px)}
 h1,h2,h3{text-wrap:balance;margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -377,6 +377,7 @@ html.sheet .vrail{opacity:0;pointer-events:none}
 .big{justify-self:start;font:600 15px var(--f-cond);border:0;border-radius:4px;padding:9px 16px;background:var(--sel);color:var(--bg);cursor:pointer}
 .big:hover{filter:brightness(1.1)}
 @media (max-width:980px){.main.autoing>div:first-child{position:sticky;top:0;z-index:8;background:var(--bg);padding:6px 0}.main.autoing .scroller{max-height:38vh;overflow:auto}.main.autoing .row.axis{position:sticky;top:0;z-index:6}.main.autoing .legend,.main.autoing .hint,.main.autoing .fig{display:none}}
+@media (min-width:1800px){.main{grid-template-columns:minmax(0,1fr) 420px;gap:22px}}
 @media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.rl{width:86px;font-size:12px}.rl small{display:none}}
 </style>
   <aside class="panel" id="panel" aria-live="polite"></aside>
@@ -418,8 +419,7 @@ ol.refs .n{font:500 12px/1.6 var(--f-mono);color:var(--muted)}
   </section>
   <section>
     <h2>References</h2>
-    <p class="how"><a href="sources.html">Open the source ledger</a>: each reference with its abstract and how it bears on the entries that cite it.</p>
-    <ol class="refs" id="refs"></ol>
+    <p class="how">Each event panel lists its own references. The <a href="references.html">full numbered reference list</a> and the <a href="sources.html">source ledger</a>, which gives each source's abstract and how it bears on the entries that cite it, are on their own pages.</p>
   </section>
 </div>
 
@@ -6189,8 +6189,8 @@ function settle(){if(fitLanes("full"))drawLinks();placeWin();if(pend===null)retu
 scroller.addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;if(fitLanes("grow"))drawLinks();placeWin()});clearTimeout(pt);pt=setTimeout(settle,420)},{passive:true});
 let rz=0;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{drawOverview();if(fitLanes("full"))drawLinks()},120)});
 function scrollToX(x){const vis=scroller.clientWidth-labelW();if(x<scroller.scrollLeft+30||x>scroller.scrollLeft+vis-240)scroller.scrollTo({left:Math.max(0,x-vis*0.35),behavior:"smooth"})}
-function citeList(keys){return `<ul class="cites">${keys.map(k=>`<li><a class="n" href="#ref-${refNo[k]}">[${refNo[k]}]</a><span>${esc(REFS[k][0])}</span></li>`).join("")}</ul>`}
-function refTags(r){return r.map(k=>` <a class="n" href="#ref-${refNo[k]}">[${refNo[k]}]</a>`).join("")}
+function citeList(keys){return `<ul class="cites">${keys.map(k=>`<li><a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a><span>${esc(REFS[k][0])}</span></li>`).join("")}</ul>`}
+function refTags(r){return r.map(k=>` <a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a>`).join("")}
 function evButton(o,lead){return `<li><button data-id="${o.id}"><span class="ln">${lead}</span><span>${esc(o.title)}<span class="dt">${esc(o.date)}</span></span></button></li>`}
 function mark(){chart.querySelectorAll(".ev").forEach(b=>b.setAttribute("aria-pressed",selPeriod===null&&+b.dataset.id===selected));chart.querySelectorAll(".per").forEach(b=>b.setAttribute("aria-pressed",b.dataset.per===selPeriod));document.getElementById("threadBtn").setAttribute("aria-pressed",view==="home")}
 
@@ -6259,7 +6259,7 @@ function select(id,scroll){
   <div><div class="lab">Elsewhere within ${w} years</div>${near.length?`<ul class="else near">${near.map(o=>evButton(o,laneName[o.lane])).join("")}</ul>`:`<p style="font-size:13.5px;color:var(--muted)">Nothing charted in other lanes for this window.</p>`}</div>
   ${steps}
   <details class="refbox"${refOpen?" open":""}><summary><span class="lab">References and source check</span><span class="rn">${e.refs.length} ${e.refs.length===1?"work":"works"}</span></summary><div class="refin"><div><div class="lab">References</div>${citeList(e.refs)}</div>
-  <div class="srcchk"><div class="lab">Source check</div>${e.src.length?`<ul class="srcs">${e.src.map(([k,v,n])=>`<li class="v${v}"><b>${SV[v]}</b> <a class="n" href="#ref-${refNo[k]}">[${refNo[k]}]</a> <span>${esc(n)}</span></li>`).join("")}</ul><p class="how">From the abstract of the cited paper or, for a book, from other reputable sources; not from the full text. <a href="sources.html">Source ledger</a></p>`:`<p class="how">Not yet done for this entry. The references have been confirmed to exist, but their content has not been re-read against what is written here.</p>`}</div></div></details></div>`;
+  <div class="srcchk"><div class="lab">Source check</div>${e.src.length?`<ul class="srcs">${e.src.map(([k,v,n])=>`<li class="v${v}"><b>${SV[v]}</b> <a class="n" href="references.html#ref-${refNo[k]}" target="_blank" rel="noopener">[${refNo[k]}]</a> <span>${esc(n)}</span></li>`).join("")}</ul><p class="how">From the abstract of the cited paper or, for a book, from other reputable sources; not from the full text. <a href="sources.html">Source ledger</a></p>`:`<p class="how">Not yet done for this entry. The references have been confirmed to exist, but their content has not been re-read against what is written here.</p>`}</div></div></details></div>`;
   panel.scrollTop=0;
   if(auto&&autoMove){auto.dur=auto.left=crawlDur();if(auto.playing)autoArm(auto.dur);if(innerWidth<=980&&vmode!=="down"){const m=document.querySelector(".main");window.scrollTo({top:m.getBoundingClientRect().top+scrollY-2})}startCrawl()}
   setHash(thread&&thread.i>=0&&on>=0?"thread-"+THREADS[thread.i].slug+"-step-"+(on+1):e.slug);
@@ -6470,9 +6470,7 @@ document.getElementById("counts").textContent=`${events.length} events, ${LK.len
 {const ne=events.filter(e=>e.src.length).length,nq=events.reduce((n,e)=>n+e.lore.filter(l=>l[0]==="quote"&&l[5]).length,0),el=document.getElementById("srcn");if(el)el.textContent=`${ne} of ${events.length} entries have a source check, and ${nq} quotes have been looked up`}
 
 /* ---------- references ---------- */
-let refsBuilt=false;function buildRefs(){if(refsBuilt)return;refsBuilt=true;document.getElementById("refs").innerHTML=refKeys.map((k,i)=>{const r=REFS[k];return `<li id="ref-${i+1}"><span class="n">[${i+1}]</span><span>${r[1]?`<a href="${r[1]}">${esc(r[0])}</a>`:esc(r[0])}${r[2]===1?` <span class="chk">checked</span>`:r[2]===2?` <span class="chk loc">located</span>`:""}</span></li>`}).join("");}
-if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();buildRefs()}},{rootMargin:"1600px 0px"});io.observe(document.getElementById("refs"))}else setTimeout(buildRefs,1500);
-document.addEventListener("click",ev=>{const a=ev.target.closest&&ev.target.closest('a[href^="#ref-"]');if(a&&!refsBuilt){buildRefs()}},true);
+/* The numbered list is on references.html, which reads REFS from this page. */
 
 
 /* ---------- down layout ---------- */

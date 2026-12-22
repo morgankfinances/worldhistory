@@ -341,3 +341,9 @@ Batches b38–b40. Morgan: more threads are welcome as long as they stay well ba
 Care taken: Bhopal deaths given as at least 3,800 immediate, 15,000–20,000+ later (Broughton; survivor groups); Tlatelolco toll unresolved (44 confirmed by Doyle; estimates 200–1,500); French atmospheric tests stated as '41 or 46' because Inserm and the Assemblée nationale differ; Klesner's argument linking Chiapas to electoral reform attributed (grade P); EBSCO's argument linking the Rainbow Warrior to France's 1992 suspension attributed (P). Snippet-only claims removed or given their own ref, marked '(Read from the search extract.)'.
 Totals: 1,001 events, 152 threads.
 - Published as 1796851163-68c7.
+
+## AFTER FIRST VERCEL DEPLOY (2026-12-22)
+The repo (morgankfinances/worldhistory) is now the main copy; fonts and map libraries are self-hosted.
+- The 2,198-item reference list no longer sits under the chart. It is on site/references.html, which reads REFS from index.html so the numbers always match. Panel links [N] open references.html#ref-N in a new tab.
+- The 1500px width cap is gone; the chart uses the full window, and the side panel widens to 420px on screens of 1800px or more.
+- Alternative timeline displays are being mocked up for Morgan to choose from; the chart itself is unchanged for now.

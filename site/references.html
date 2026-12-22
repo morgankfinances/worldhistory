@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Numbered reference list for the Synchronized World Timeline: every work cited by the events, connections and threads.">
+<title>References · Synchronized World Timeline</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--bg:#ede2c8;--surface:#f6eedb;--ink:#2b2118;--muted:#6f5e47;--rule:#c9b48e;--sel:#8a2f1d;--ok:#3e6b44;--loc:#8c650e;
+--f-display:"Cormorant Garamond","EB Garamond",Georgia,serif;--f-body:"EB Garamond",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1c1711;--surface:#251e16;--ink:#ede2c9;--muted:#ae9d80;--rule:#4a3c2b;--sel:#e39a76;--ok:#93c89c;--loc:#e2bd66}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--f-body);font-variant-numeric:lining-nums}
+a{color:var(--sel)}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.wrap{padding:0 clamp(16px,2vw,40px) 60px}
+header{padding:22px 0 8px}
+h1{font:600 34px/1.15 var(--f-display);margin:6px 0 4px}
+header p{margin:4px 0;color:var(--muted);max-width:80ch}
+.back{text-decoration:none;font-size:15px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar input{flex:1 1 260px;max-width:520px;padding:7px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--surface);font:inherit;color:inherit}
+#count{color:var(--muted);font-style:italic}
+ol{margin:14px 0 0;padding:0;list-style:none;columns:420px;column-gap:38px;font-size:15px;line-height:1.45}
+li{break-inside:avoid;display:grid;grid-template-columns:48px 1fr;gap:4px;padding:4px 0;scroll-margin-top:70px}
+li[hidden]{display:none}
+li.hit{background:color-mix(in srgb,var(--sel) 16%,transparent);outline:1px solid var(--sel);outline-offset:2px}
+.n{color:var(--muted)}
+.chk{font-size:12px;color:var(--ok);border:1px solid currentColor;border-radius:2px;padding:0 4px;white-space:nowrap}
+.chk.loc{color:var(--loc)}
+#msg{color:var(--muted);font-style:italic;margin:18px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="back" href="index.html">‹ Back to the timeline</a>
+  <h1>References</h1>
+  <p>Every work cited on the timeline, numbered as in the event panels. <span class="chk">checked</span> means the title, year and (for articles) volume and page were matched against the publisher or the OpenAlex index; <span class="chk loc">located</span> means the work was found but not every detail could be matched. For what each source says and how it bears on the entries that cite it, see the <a href="sources.html">source ledger</a>.</p>
+</header>
+<div class="bar"><input id="q" type="search" placeholder="Filter by author, title, year or number" aria-label="Filter references"><span id="count"></span></div>
+<p id="msg">Loading the reference list…</p>
+<ol id="refs"></ol>
+</div>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+(async()=>{
+  const msg=document.getElementById("msg"),ol=document.getElementById("refs"),cnt=document.getElementById("count"),q=document.getElementById("q");
+  try{
+    /* The list lives in the timeline page, so the numbers here always match the numbers there. */
+    const src=await fetch("index.html").then(r=>{if(!r.ok)throw new Error(r.status);return r.text()});
+    const i=src.indexOf("const REFS={"),j=src.indexOf("\n};",i);
+    if(i<0||j<0)throw new Error("list not found");
+    const REFS=new Function("return "+src.slice(i+11,j+2))();
+    const keys=Object.keys(REFS);
+    ol.innerHTML=keys.map((k,n)=>{const r=REFS[k];return `<li id="ref-${n+1}"><span class="n">[${n+1}]</span><span>${r[1]?`<a href="${esc(r[1])}" rel="noopener">${esc(r[0])}</a>`:esc(r[0])}${r[2]===1?' <span class="chk">checked</span>':r[2]===2?' <span class="chk loc">located</span>':""}</span></li>`}).join("");
+    msg.hidden=true;
+    const items=[...ol.children],text=items.map(li=>li.textContent.toLowerCase());
+    const show=()=>{const t=q.value.trim().toLowerCase();let n=0;items.forEach((li,k)=>{const on=!t||text[k].includes(t);li.hidden=!on;if(on)n++});cnt.textContent=t?`${n} of ${items.length} references`:`${items.length} references`};
+    q.addEventListener("input",show);show();
+    const go=()=>{const el=location.hash&&document.getElementById(location.hash.slice(1));ol.querySelectorAll(".hit").forEach(x=>x.classList.remove("hit"));if(el){el.hidden=false;el.classList.add("hit");el.scrollIntoView({block:"center"})}};
+    addEventListener("hashchange",go);go();
+  }catch(e){msg.textContent="The reference list could not be loaded. Open the timeline and choose an event to see its references."}
+})();
+</script>
+</body>
+</html>

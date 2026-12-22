@@ -12,6 +12,7 @@ Current size: 1,001 events and 152 threads.
 site/                 The website. This folder is what gets deployed.
   index.html          The timeline (generated; don't edit by hand)
   sources.html        Source ledger: every reference and what it supports (generated)
+  references.html     Full numbered reference list (reads the list from index.html)
   map.html            Atlas view (separate page; can be removed without breaking the timeline)
   places.json         Event locations, with coordinates taken from Wikipedia (generated)
   kinds.json          Event categories for the map (generated)
