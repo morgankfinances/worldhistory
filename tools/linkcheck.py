@@ -28,10 +28,12 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 STATE = os.path.join(ROOT, 'data', 'linkstate.json')
 REPORT = os.path.join(ROOT, 'docs', 'link-report.md')
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 worldhistory-linkcheck'
-TIMEOUT = 25
+TIMEOUT = 15
 BLOCKED = {401, 402, 403, 405, 406, 418, 429, 451, 503, 520, 521, 522, 523, 525, 526, 999}
 GONE_WORDS = re.compile(r'\b(page not found|not found|404|no longer available|page unavailable|error 404)\b', re.I)
 host_locks, host_guard = {}, threading.Lock()
+host_tally = {}   # host -> [answered, refused or silent]; a site that turns away its first visits is not asked again this run
+GIVE_UP = 8
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -57,6 +59,19 @@ def words(t):
 
 
 def fetch(url):
+    """One visit, unless the site has already turned away every visit so far in this run."""
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    with host_guard:
+        good, bad = host_tally.setdefault(host, [0, 0])
+    if not good and bad >= GIVE_UP:
+        return dict(code=-1, final=url, title='', err='')
+    got = visit(url)
+    with host_guard:
+        host_tally[host][0 if 200 <= got['code'] < 400 or got['code'] in (404, 410) else 1] += 1
+    return got
+
+
+def visit(url):
     """One visit. Returns dict(code, final, title, err)."""
     host = urllib.parse.urlsplit(url).netloc.lower()
     with host_guard:
@@ -94,6 +109,8 @@ def fetch(url):
 def judge(url, got, base):
     """Compare one visit with the recorded baseline."""
     code = got['code']
+    if code == -1:
+        return 'blocked', 'not visited: this site turned away or ignored the first %d visits of this run' % GIVE_UP
     if code == 0:
         return 'dead', got['err']
     if code in (404, 410):

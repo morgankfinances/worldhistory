@@ -17,12 +17,12 @@ permissions:
 
 concurrency:
   group: links
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   links:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
