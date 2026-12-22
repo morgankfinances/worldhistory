@@ -1,28 +1,14 @@
 # Link report
 
-Last run: 2026-12-22. 1885 links checked: 551 blocked, 45 dead, 26 missing, 1263 ok.
+Last run: 2026-12-22. 1885 links checked: 584 blocked, 13 changed, 28 dead, 27 missing, 1 moved, 1232 ok.
 304 references are books or articles cited without a link, and are not checked here.
 
 This file is written by `tools/linkcheck.py`. Only the links below need a look.
 
-## Gone (0)
+## Gone (51)
 
-None.
+These failed on two or more runs in a row. Find the new address or another source.
 
-## Moved (0)
-
-None.
-
-## Changed (0)
-
-None.
-
-## Failed once (71)
-
-First failure; reported as gone if it fails again next run. No action needed yet.
-
-- `fosberg_satawal` http://www.botany.hawaii.edu/faculty/duffy/ARB/128-135/132.pdf  
-  URLError: timed out (since 2026-12-22)
 - `jsoc_growth` https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan  
   the server answers 404 (since 2026-12-22)
 - `ausmus_mabo` https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/  
@@ -31,12 +17,8 @@ First failure; reported as gone if it fails again next run. No action needed yet
   the server answers 410 (since 2026-12-22)
 - `gmu_equiano` https://chnm.gmu.edu/cyh/primary-sources/58  
   the server answers 404 (since 2026-12-22)
-- `wright_opium_benares` https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/094C2D32BEC39A82574A5FA91E64226F/S0020859000001450a.pdf/emancipation_of_the_opium_cultivators_in_benares.pdf  
-  URLError: [Errno -2] Name or service not known (since 2026-12-22)
 - `crcc_pent` https://crcc.usc.edu/?p=88373  
   the server answers 404 (since 2026-12-22)
-- `mamani_inkarri` https://dialnet.unirioja.es/descarga/articulo/8238909.pdf  
-  URLError: [Errno 104] Connection reset by peer (since 2026-12-22)
 - `kindleberger_spiral` https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html  
   URLError: [Errno -2] Name or service not known (since 2026-12-22)
 - `strayer_afonso` https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html  
@@ -65,22 +47,10 @@ First failure; reported as gone if it fails again next run. No action needed yet
   the server answers 404 (since 2026-12-22)
 - `unc_knorozov` https://exhibits.lib.unc.edu/exhibits/show/maya/decipherment/sistema-pisma-drevnikh-maiia  
   URLError: timed out (since 2026-12-22)
-- `smiles_boulton` https://gracesguide.co.uk/Lives_of_Boulton_and_Watt_by_Samuel_Smiles:_Chapter_12  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide (since 2026-12-22)
-- `cpis_statuses` https://hawaii.edu/cpis/wp-content/uploads/political-statuses.pdf  
-  URLError: timed out (since 2026-12-22)
 - `state_phil` https://history.state.gov/countries/philippines/1000  
   the server answers 404 (since 2026-12-22)
 - `cern_higgs` https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery  
   the server answers 404 (since 2026-12-22)
-- `icj_nucleartests` https://icj-cij.org/en/case/58  
-  TimeoutError: The read operation timed out (since 2026-12-22)
-- `icj_ajibola` https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/83/083-19940203-JUD-01-03-EN.pdf  
-  URLError: [Errno -5] No address associated with hostname (since 2026-12-22)
-- `ngai_1965` https://immigrationhistory.org/item/immigration-and-nationality-act-of-1965/  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) (since 2026-12-22)
-- `cern_proposal` https://info.cern.ch/Proposal.html  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) (since 2026-12-22)
 - `isac_oip24` https://isac.uchicago.edu/node/3183  
   the server answers 404 (since 2026-12-22)
 - `abusch_siduri` https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf  
@@ -89,16 +59,8 @@ First failure; reported as gone if it fails again next run. No action needed yet
   URLError: [Errno -2] Name or service not known (since 2026-12-22)
 - `brown_peru` https://library.brown.edu/create/modernlatinamerica/?p=700  
   the server answers 410 (since 2026-12-22)
-- `uh_liliu_protest` https://libweb.hawaii.edu/digicoll/annexation/protest/liliu2.php  
-  URLError: timed out (since 2026-12-22)
 - `trb_container` https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf  
   URLError: [Errno 111] Connection refused (since 2026-12-22)
-- `oracc_asb009` https://oracc.museum.upenn.edu/rinap/rinap5/Q003708  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) (since 2026-12-22)
-- `lacurtius_procopius` https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Wars/2F*.html  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) (since 2026-12-22)
-- `uchicago_lindisfarne` https://penelope.uchicago.edu/~grout/encyclopaedia_romana/Britannia/anglo-saxon/lindisfarne/lindisfarne.html  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) (since 2026-12-22)
 - `doll2000` https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf  
   the server answers 404 (since 2026-12-22)
 - `scripps_earlykeeling` https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve  
@@ -123,12 +85,6 @@ First failure; reported as gone if it fails again next run. No action needed yet
   URLError: timed out (since 2026-12-22)
 - `bbc_eldorado` https://webarchive.library.unt.edu/web/20130116102809/http://www.bbc.co.uk/news/magazine-20964114  
   URLError: timed out (since 2026-12-22)
-- `parl_magnacarta` https://webtest.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/magnacartaclauses  
-  URLError: [Errno -5] No address associated with hostname (since 2026-12-22)
-- `parl_churchill` https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/yourcountry/collections/churchillexhibition/churchill-the-orator/blood-toil-sweat-and-tears  
-  URLError: [Errno -5] No address associated with hostname (since 2026-12-22)
-- `bl_magnacarta` https://www-upgrade.bl.uk/magna-carta/articles/consequences-of-magna-carta  
-  URLError: [Errno -2] Name or service not known (since 2026-12-22)
 - `aramco_history` https://www.aramco.com/en/about-us/our-history  
   TimeoutError: The read operation timed out (since 2026-12-22)
 - `aramco_kairouan` https://www.aramcoworld.com/articles/2019/africas-first-city-of-islam  
@@ -149,39 +105,83 @@ First failure; reported as gone if it fails again next run. No action needed yet
   the server answers 404 (since 2026-12-22)
 - `sterry2011` https://www.classics.ox.ac.uk/node/2758756  
   the server answers 404 (since 2026-12-22)
-- `hermitage_pazyryk` https://www.hermitagemuseum.org/explore/subcollections/element_135?lng=en  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) (since 2026-12-22)
 - `iugs2024` https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf  
   the server answers 404 (since 2026-12-22)
-- `port_ghana` https://www.library.port.ac.uk/w1074  
-  URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) (since 2026-12-22)
 - `naa_png` https://www.naa.gov.au/help-your-research/fact-sheets/independence-papua-new-guinea  
-  TimeoutError: The read operation timed out (since 2026-12-22)
-- `nps_kamehameha` https://www.nps.gov/puhe/learn/historyculture/stories.htm  
-  TimeoutError: The read operation timed out (since 2026-12-22)
-- `nps_brochure` https://www.nps.gov/wori/planyourvisit/upload/Unigrid_Brochure-Reduced-size-508-Remediated-2.pdf  
   TimeoutError: The read operation timed out (since 2026-12-22)
 - `worldbank_china` https://www.worldbank.org/en/country/china/test  
   the server answers 404 (since 2026-12-22)
 
-## Could not be checked (551)
+## Moved (1)
+
+These now end at a different address. Check it is the same page, then update the link or accept the move.
+
+- `wist_bacon129` https://wist.info/?p=69928  
+  it now ends at https://wist.info/?p=69928 (since 2026-12-22)
+
+## Changed (13)
+
+Same address, different page title. Check the page still supports what it is cited for.
+
+- `un_kadesh` https://media.un.org/photo/en/asset/oun7/oun7609528  
+  the title was "Client Challenge" and is now "Turkey Gives Peace Treaty Replica to United Nations for Display at Headquarters | UN Photo" (since 2026-12-22)
+- `broughton2005` https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/  
+  the title was "Checking your browser - reCAPTCHA" and is now "The Bhopal disaster and its aftermath: a review - PMC" (since 2026-12-22)
+- `nih_thirdplague` https://pmc.ncbi.nlm.nih.gov/articles/PMC1200711/  
+  the title was "Checking your browser - reCAPTCHA" and is now "Plague: from natural disease to bioterrorism - PMC" (since 2026-12-22)
+- `pmc_dollhill` https://pmc.ncbi.nlm.nih.gov/articles/PMC2038856/  
+  the title was "Smoking and Carcinoma of the Lung - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `perrier2011` https://pmc.ncbi.nlm.nih.gov/articles/PMC3136277/  
+  the title was "Multidisciplinary perspectives on banana (Musa spp.) domestication - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `pmc_gosling` https://pmc.ncbi.nlm.nih.gov/articles/PMC3663117  
+  the title was "Raymond Gosling: the man who crystallized genes - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `haak2015_pmc` https://pmc.ncbi.nlm.nih.gov/articles/PMC5048219  
+  the title was "Checking your browser - reCAPTCHA" and is now "Massive migration from the steppe was a source for Indo-European languages in Europe - PMC" (since 2026-12-22)
+- `nih_morphine` https://pmc.ncbi.nlm.nih.gov/articles/PMC5125194/  
+  the title was "Checking your browser - reCAPTCHA" and is now "The isolation of morphine by Serturner - PMC" (since 2026-12-22)
+- `tbakhi2007_haytham` https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172  
+  the title was "Ibn Al-Haytham: Father of Modern Optics - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `pmc_jirzankal` https://pmc.ncbi.nlm.nih.gov/articles/PMC6561734  
+  the title was "The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `pmc_tarim` https://pmc.ncbi.nlm.nih.gov/articles/PMC8580821  
+  the title was "The genomic origins of the Bronze Age Tarim Basin mummies - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `kuitems2022` https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119  
+  the title was "Evidence for European presence in the Americas in ad 1021 - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+- `liu2022_cotton` https://pmc.ncbi.nlm.nih.gov/articles/PMC9772618/  
+  the title was "The earliest cotton fibers and Pan-regional contacts in the Near East - PMC" and is now "Checking your browser - reCAPTCHA" (since 2026-12-22)
+
+## Failed once (4)
+
+First failure; reported as gone if it fails again next run. No action needed yet.
+
+- `etana_siduri` https://etana.library.vanderbilt.edu/node/570  
+  TimeoutError: The read operation timed out (since 2026-12-22)
+- `plos_hyksos` https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235414  
+  TimeoutError: The read operation timed out (since 2026-12-22)
+- `wist_analects` https://wist.info/?p=12270  
+  TimeoutError: The read operation timed out (since 2026-12-22)
+- `bl_magnacarta` https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta  
+  the server answers 404 (since 2026-12-22)
+
+## Could not be checked (584)
 
 These sites turn away automated visits, so the check cannot tell whether the page is there. By site:
 
 - www.britannica.com: 339
-- en.wikipedia.org: 27
+- en.wikipedia.org: 51
 - www.metmuseum.org: 21
 - www.worldhistory.org: 21
 - nzhistory.govt.nz: 7
 - www.nma.gov.au: 6
 - www.loc.gov: 5
 - www.britishmuseum.org: 4
+- www.parliament.uk: 4
 - core.ac.uk: 3
 - en.wikisource.org: 3
 - kids.britannica.com: 3
 - www.aps.org: 3
-- dash.harvard.edu: 2
 - ora.ox.ac.uk: 2
+- penelope.uchicago.edu: 2
 - poz.com: 2
 - sacred-texts.com: 2
 - teara.govt.nz: 2
@@ -190,10 +190,10 @@ These sites turn away automated visits, so the check cannot tell whether the pag
 - www.livius.org: 2
 - www.losangeles.spaceforce.mil: 2
 - www.nationalww2museum.org: 2
-- www.parliament.uk: 2
 - www.sanparks.org: 2
 - www.sciencedirect.com: 2
 - www.unhcr.org: 2
+- abs.gov.au: 1
 - aiatsis.gov.au: 1
 - archium.ateneo.edu: 1
 - aso.gov.au: 1
@@ -205,18 +205,20 @@ These sites turn away automated visits, so the check cannot tell whether the pag
 - constitution.congress.gov: 1
 - cts.perseids.org: 1
 - doncronerarchive.blogspot.com: 1
+- en.wikipedia.com: 1
 - es.wikisource.org: 1
-- etana.library.vanderbilt.edu: 1
 - explore.museumca.org: 1
 - fgh.perseids.org: 1
 - findingaids.loc.gov: 1
 - fr.wikisource.org: 1
 - gizmodo.com: 1
+- gracesguide.co.uk: 1
 - hdl.handle.net: 1
 - ice.org.uk: 1
 - idp.bl.uk: 1
+- immigrationhistory.org: 1
+- info.cern.ch: 1
 - ir.lawnet.fordham.edu: 1
-- journals.plos.org: 1
 - journals.sagepub.com: 1
 - kuscholarworks.ku.edu: 1
 - kwx.liehendr.com: 1
@@ -225,6 +227,7 @@ These sites turn away automated visits, so the check cannot tell whether the pag
 - metopera.org: 1
 - nrich.maths.org: 1
 - oldweb.isical.ac.in: 1
+- oracc.museum.upenn.edu: 1
 - pluralism.org: 1
 - press.princeton.edu: 1
 - pure.psu.edu: 1
@@ -249,9 +252,12 @@ These sites turn away automated visits, so the check cannot tell whether the pag
 - www.ctbto.org: 1
 - www.elibrary.imf.org: 1
 - www.globalsecurity.org: 1
+- www.hermitagemuseum.org: 1
+- www.icj-cij.org: 1
 - www.imf.org: 1
 - www.journals.uchicago.edu: 1
 - www.kew.org: 1
+- www.library.port.ac.uk: 1
 - www.lrb.co.uk: 1
 - www.moma.org: 1
 - www.nationalacademies.org: 1
