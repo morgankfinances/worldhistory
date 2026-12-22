@@ -1659,5 +1659,17 @@
 {"from": "French nuclear tests in Polynesia", "to": "Rainbow Warrior sunk", "note": "The ship is bombed to stop it leading a protest voyage to Moruroa.", "grade": "D", "refs": ["nzh_rainbow"]},
 {"from": "Rainbow Warrior sunk", "to": "Comprehensive Test Ban Treaty", "note": "One account argues the outcry over the sinking helped turn opinion against Pacific testing, which France suspends in 1992 and ends in 1996.", "grade": "P", "refs": ["ebsco_rainbow", "vp_essais"]},
 {"from": "French nuclear tests in Polynesia", "to": "Comprehensive Test Ban Treaty", "note": "France's last test is in January 1996; that September it is the first nuclear-armed state to sign the treaty.", "grade": "D", "refs": ["vp_essais", "cea_ctbt"]},
-{"from": "Partial Test Ban Treaty", "to": "Comprehensive Test Ban Treaty", "note": "The 1963 treaty left underground tests allowed; the 1996 treaty bans them too.", "grade": "D", "refs": ["unoda_ctbt"]}
+{"from": "Partial Test Ban Treaty", "to": "Comprehensive Test Ban Treaty", "note": "The 1963 treaty left underground tests allowed; the 1996 treaty bans them too.", "grade": "D", "refs": ["unoda_ctbt"]},
+{"from": "Simón Bolívar", "to": "Bolívar founds Gran Colombia", "note": "Bolívar is a leading figure in freeing several South American countries from Spanish rule.", "grade": "D", "refs": ["ebsco_bolivar"]},
+{"from": "Nelson Mandela", "to": "End of apartheid", "note": "Mandela and President de Klerk agree a peaceful transition to majority rule, and Mandela is president from 1994.", "grade": "D", "refs": ["nobel_mandela", "bio_mandela"]},
+{"from": "Abraham Lincoln", "to": "US Civil War and abolition", "note": "Lincoln is president of the United States from 1861 until he is killed in April 1865.", "grade": "D", "refs": ["ebsco_lincoln"]},
+{"from": "Julius Caesar", "to": "Julian calendar", "note": "The Julian calendar, commissioned by Caesar, takes effect on 1 January 45 BCE.", "grade": "D", "refs": ["whe_caesar_timeline"]},
+{"from": "Cleopatra VII", "to": "Rome annexes Egypt", "note": "Cleopatra is the last ruler of Egypt before it is annexed as a Roman province.", "grade": "D", "refs": ["whe_cleopatra_timeline"]},
+{"from": "Cyrus the Great", "to": "Achaemenid Persian empire", "note": "Cyrus is the founder of the Achaemenid empire.", "grade": "D", "refs": ["iranica_cyrus2"]},
+{"from": "Genghis Khan", "to": "Mongol empire founded", "note": "Temüjin unites the Mongol tribes, takes the title Genghis Khan and rules the empire from 1206.", "grade": "D", "refs": ["whe_genghis"]},
+{"from": "Aristotle", "to": "Aristotle's Lyceum", "note": "After his years in Macedonia Aristotle returns to Athens and founds his own school in rented buildings in the Lyceum.", "grade": "D", "refs": ["iep_aristotle"]},
+{"from": "Aristotle", "to": "Alexander the Great", "note": "Aristotle serves Philip of Macedon as tutor to his son Alexander.", "grade": "D", "refs": ["iep_aristotle", "ebsco_alexander"]},
+{"from": "Alexander the Great", "to": "Alexander's conquests", "note": "Alexander is king of Macedonia from 336 BCE and leads the conquest of Persia in person.", "grade": "D", "refs": ["ebsco_alexander"]},
+{"from": "Akbar", "to": "Akbar's reign", "note": "Akbar succeeds his father in 1556 and rules until his death in 1605.", "grade": "D", "refs": ["ebsco_akbar"]},
+{"from": "Muhammad", "to": "Hijra: Muhammad moves to Medina", "note": "Muhammad founds the Muslim community at Medina.", "grade": "D", "refs": ["encyc_muhammad"]}
 ]
