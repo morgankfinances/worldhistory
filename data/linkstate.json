@@ -61,14 +61,14 @@
 "title": "1301.0 - Year Book Australia, 1911"
 },
 "last": {
-"code": 0,
+"code": 502,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://abs.gov.au/Ausstats/abs@.nsf/Previousproducts/1301.0Feature%20Article21911",
+"fails": 0,
+"final": "https://www.abs.gov.au:443/Ausstats/abs@.nsf/Previousproducts/1301.0Feature%20Article21911",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "TimeoutError: The read operation timed out"
+"verdict": "blocked",
+"why": "the server answers 502 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -510,6 +510,24 @@
 },
 "ok": "2026-12-22"
 },
+"https://archives.gov.lk/online-exhibits/path-to-freedom/1-1815-convention": {
+"base": {
+"final": "https://archives.gov.lk/online-exhibits/path-to-freedom/1-1815-convention",
+"set": "2026-12-22",
+"title": "1815 Convention | Sri Lanka National Archives"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://archives.gov.lk/online-exhibits/path-to-freedom/1-1815-convention",
+"since": "2026-12-22",
+"title": "1815 Convention | Sri Lanka National Archives",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
 "https://ari.nus.edu.sg/publications/wps-11-chinese-military-technology-and-dai-viet-c-1390-1497/": {
 "base": {
 "final": "https://ari.nus.edu.sg/publications/wps-11-chinese-military-technology-and-dai-viet-c-1390-1497/",
@@ -522,7 +540,7 @@
 "fails": 0,
 "final": "https://ari.nus.edu.sg/publications/wps-11-chinese-military-technology-and-dai-viet-c-1390-1497/",
 "since": "2026-12-22",
-"title": "",
+"title": "WPS 11 Chinese Military Technology and Dai Viet: c. 1390-1497 » Asia Research Institute, NUS",
 "verdict": "ok",
 "why": ""
 },
@@ -799,14 +817,14 @@
 "title": "Bibliothek der Kirchenväter"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://bkv.unifr.ch/en/works/ccel206/versions/the-letters-of-st-jerome/divisions/551",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "Bibliothek der Kirchenväter",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -817,14 +835,14 @@
 "title": "Bibliothek der Kirchenväter"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://bkv.unifr.ch/en/works/cpl-313/versions/the-city-of-god/divisions/106",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "Bibliothek der Kirchenväter",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1033,23 +1051,29 @@
 "ok": "2026-12-22"
 },
 "https://britannica.com/topic/Donation-of-Constantine": {
+"base": {
+"final": "https://www.britannica.com:443/topic/Donation-of-Constantine",
+"set": "2026-12-22",
+"title": "Donation of Constantine | Medieval Forgery & Papal Authority | Britannica"
+},
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com:443/topic/Donation-of-Constantine",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
-}
+"title": "Donation of Constantine | Medieval Forgery & Papal Authority | Britannica",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
 },
 "https://britishlibrary.typepad.co.uk/untoldlives/2015/10/page/2/": {
 "last": {
 "code": 403,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+"final": "https://www.typepad.com/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
@@ -1153,14 +1177,14 @@
 "title": "The Structure of Prices in the Neo-Sumerian Economy (I): Barley:Silver Price Ratios - Cuneiform Digital Library Initiative"
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
+"fails": 1,
 "final": "https://cdli.earth/articles/cdlj/2017-2",
 "since": "2026-12-22",
-"title": "The Structure of Prices in the Neo-Sumerian Economy (I): Barley:Silver Price Ratios - Cuneiform Digital Library Initiative",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "dead",
+"why": "TimeoutError: The read operation timed out"
 },
 "ok": "2026-12-22"
 },
@@ -1243,14 +1267,14 @@
 "title": "The Internet Classics Archive | The Meditations by Marcus Aurelius"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "The Internet Classics Archive | The Meditations by Marcus Aurelius",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1261,14 +1285,14 @@
 "title": "The Internet Classics Archive | Metaphysics by Aristotle"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "The Internet Classics Archive | Metaphysics by Aristotle",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1279,14 +1303,14 @@
 "title": "The Internet Classics Archive | The History of Herodotus by Herodotus"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://classics.mit.edu/Herodotus/history.2.ii.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "The Internet Classics Archive | The History of Herodotus by Herodotus",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1297,14 +1321,14 @@
 "title": "The Internet Classics Archive | The History of Herodotus by Herodotus"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://classics.mit.edu/Herodotus/history.4.iv.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "The Internet Classics Archive | The History of Herodotus by Herodotus",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1315,14 +1339,14 @@
 "title": ""
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://classics.mit.edu/Herodotus/history.mb.txt",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1423,14 +1447,14 @@
 "title": "Highlights: Turin Strike Papyrus"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "Highlights: Turin Strike Papyrus",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1963,14 +1987,14 @@
 "title": ""
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://dialnet.unirioja.es/descarga/articulo/8238909.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 104] Connection reset by peer"
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -1996,7 +2020,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://digitalarchive.wilsoncenter.org/essays/fall-berlin-wall",
 "since": "2026-12-22",
 "title": "",
@@ -2008,7 +2032,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://digitalarchive.wilsoncenter.org/node/89307",
 "since": "2026-12-22",
 "title": "",
@@ -11540,14 +11564,14 @@
 },
 "https://doncronerarchive.blogspot.com/2011/07/": {
 "last": {
-"code": 404,
+"code": 429,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://doncronerarchive.blogspot.com/2011/07/",
+"fails": 0,
+"final": "https://www.google.com/sorry/index?continue=https://doncronerarchive.blogspot.com/2011/07/&q=EgSsrodVGKeSq9kGIi0Wf06-clhKgipttOQ2aqNsAOsJmjMgftI_TyEoFw7fZ3rm4FHSmc54ImH2F8cyAnJSWgFDYNv6qv6Oo8yDaA",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 }
 },
 "https://dosequis.colorado.edu/Courses/MethodsLogic/papers/WatsonCrick1953.pdf": {
@@ -12073,14 +12097,14 @@
 "title": "1907 Finnish parliamentary election - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/1907_Finnish_parliamentary_election",
 "since": "2026-12-22",
-"title": "1907 Finnish parliamentary election - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12127,14 +12151,14 @@
 "title": "1991 Indian economic crisis - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/1991_Indian_economic_crisis",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "1991 Indian economic crisis - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12181,14 +12205,14 @@
 "title": "Act of Independence of Central America - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Act_of_Independence_of_Central_America",
 "since": "2026-12-22",
-"title": "Act of Independence of Central America - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12217,14 +12241,14 @@
 "title": "Battle of Sokoto - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Battle_of_Sokoto",
 "since": "2026-12-22",
-"title": "Battle of Sokoto - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12253,14 +12277,14 @@
 "title": "Blockade of Biafra - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Blockade_of_Biafra",
 "since": "2026-12-22",
-"title": "Blockade of Biafra - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12289,14 +12313,14 @@
 "title": "Chiapas conflict - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Chiapas_conflict",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Chiapas conflict - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12379,14 +12403,14 @@
 "title": "Code of Ur-Nammu - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Code of Ur-Nammu - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12415,14 +12439,14 @@
 "title": "Constitution of Japan - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Constitution_of_Japan",
 "since": "2026-12-22",
-"title": "Constitution of Japan - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12463,14 +12487,14 @@
 "title": "Darfur genocide - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Darfur_genocide",
 "since": "2026-12-22",
-"title": "Darfur genocide - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12481,14 +12505,14 @@
 "title": "Dujiangyan - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Dujiangyan",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Dujiangyan - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12517,14 +12541,14 @@
 "title": "Expulsion of Jews from Spain - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain",
 "since": "2026-12-22",
-"title": "Expulsion of Jews from Spain - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12571,14 +12595,14 @@
 "title": "Ganden Phodrang - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Ganden_Phodrang",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Ganden Phodrang - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12727,14 +12751,14 @@
 "title": "Kairouan - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Kairouan",
 "since": "2026-12-22",
-"title": "Kairouan - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12745,14 +12769,14 @@
 "title": "Kazakh Khanate - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Kazakh_Khanate",
 "since": "2026-12-22",
-"title": "Kazakh Khanate - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -12799,14 +12823,14 @@
 "title": "Korea under Japanese rule - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Korea under Japanese rule - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12901,14 +12925,14 @@
 "title": "Mukden incident - Wikipedia"
 },
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Mukden_incident",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"title": "Mukden incident - Wikipedia",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -12979,14 +13003,14 @@
 "title": "Orkhon inscriptions - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Orkhon_inscriptions",
 "since": "2026-12-22",
-"title": "Orkhon inscriptions - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -13081,14 +13105,14 @@
 "title": "Second Italo-Ethiopian War - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War",
 "since": "2026-12-22",
-"title": "Second Italo-Ethiopian War - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -13129,14 +13153,14 @@
 "title": "Sierra Leone Colony and Protectorate - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Sierra_Leone_Colony_and_Protectorate",
 "since": "2026-12-22",
-"title": "Sierra Leone Colony and Protectorate - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -13195,14 +13219,14 @@
 "title": "Tang Code - Wikipedia"
 },
 "last": {
-"code": 200,
+"code": 429,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Tang_Code",
 "since": "2026-12-22",
-"title": "Tang Code - Wikipedia",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 429 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -13321,16 +13345,22 @@
 "ok": "2026-12-22"
 },
 "https://en.wikipedia.org/wiki/Urewe": {
+"base": {
+"final": "https://en.wikipedia.org/wiki/Urewe",
+"set": "2026-12-22",
+"title": "Urewe - Wikipedia"
+},
 "last": {
-"code": 429,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://en.wikipedia.org/wiki/Urewe",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 429 to automated visits"
-}
+"title": "Urewe - Wikipedia",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
 },
 "https://en.wikipedia.org/wiki/Vietnamese_boat_people": {
 "base": {
@@ -13426,7 +13456,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://encyclopedia.1914-1918-online.net/article/war-losses/",
 "since": "2026-12-22",
 "title": "",
@@ -13687,14 +13717,14 @@
 "title": "The flight of Vostok 1"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1",
+"fails": 0,
+"final": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "The flight of Vostok 1",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -13756,7 +13786,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 2,
+"fails": 3,
 "final": "https://etana.library.vanderbilt.edu/node/570",
 "since": "2026-12-22",
 "title": "",
@@ -13822,7 +13852,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://exhibits.lib.unc.edu/exhibits/show/maya/decipherment/sistema-pisma-drevnikh-maiia",
 "since": "2026-12-22",
 "title": "",
@@ -13975,14 +14005,14 @@
 "title": "The stories of Kupe"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://futurelearn.com/info/courses/new-zealand-culture-and-conflict-a-museum-perspective/0/steps/407190",
+"final": "https://www.futurelearn.com:443/info/courses/new-zealand-culture-and-conflict-a-museum-perspective/0/steps/407190",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "The stories of Kupe",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14064,7 +14094,7 @@
 "fails": 0,
 "final": "https://globaledge.msu.edu/countries/armenia/history",
 "since": "2026-12-22",
-"title": "",
+"title": "Armenia: History >> globalEDGE: Your source for Global Business Knowledge",
 "verdict": "ok",
 "why": ""
 },
@@ -14220,6 +14250,24 @@
 "why": "the server answers 403 to automated visits"
 }
 },
+"https://hir.harvard.edu/sri-lankan-civil-war": {
+"base": {
+"final": "https://hir.harvard.edu/sri-lankan-civil-war/",
+"set": "2026-12-22",
+"title": ""
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://hir.harvard.edu/sri-lankan-civil-war/",
+"since": "2026-12-22",
+"title": "",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
 "https://hist1290-17.omeka.fas.harvard.edu/exhibits/show/emigration-and-the-state/jewish-persecution": {
 "base": {
 "final": "https://hist1290-17.omeka.fas.harvard.edu/exhibits/show/emigration-and-the-state/jewish-persecution",
@@ -14281,14 +14329,14 @@
 "title": "Historical Documents - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/historicaldocuments/frus1875v01/d155",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Historical Documents - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14299,14 +14347,14 @@
 "title": "Historical Documents - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/historicaldocuments/frus1910/d705",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Historical Documents - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14317,14 +14365,14 @@
 "title": "Historical Documents - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/historicaldocuments/frus1951-54Iran",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Historical Documents - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14335,14 +14383,14 @@
 "title": "Historical Documents - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/historicaldocuments/frus1952-54Guat/sources",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Historical Documents - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14353,14 +14401,14 @@
 "title": "Historical Documents - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/historicaldocuments/frus1958-60v06/d306",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Historical Documents - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14371,14 +14419,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1776-1783/foreword",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14389,14 +14437,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1899-1913/war",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14407,14 +14455,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1921-1936/immigration-act",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14425,14 +14473,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1921-1936/mukden-incident",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14443,14 +14491,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1937-1945/mexican-oil",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14461,14 +14509,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1953-1960/bandung-conf",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14479,14 +14527,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14497,14 +14545,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1961-1968/limited-ban",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14515,14 +14563,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1969-1976/oil-embargo",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14533,14 +14581,14 @@
 "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://history.state.gov/milestones/1977-1980/panama-canal",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14809,14 +14857,14 @@
 "title": "Vitus Bering (1681-1741) | ARCTIC"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/65400",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Vitus Bering (1681-1741) | ARCTIC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -14842,7 +14890,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 2,
+"fails": 3,
 "final": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235414",
 "since": "2026-12-22",
 "title": "",
@@ -14994,6 +15042,24 @@
 },
 "ok": "2026-12-22"
 },
+"https://languagelog.ldc.upenn.edu/nll/?p=1443": {
+"base": {
+"final": "https://languagelog.ldc.upenn.edu/nll/?p=1443",
+"set": "2026-12-22",
+"title": "Language Log » The linguistic roots of the Sri Lankan civil war"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://languagelog.ldc.upenn.edu/nll/?p=1443",
+"since": "2026-12-22",
+"title": "Language Log » The linguistic roots of the Sri Lankan civil war",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
 "https://legacy.slavevoyages.org/blog/methodology-trans-atlantic": {
 "base": {
 "final": "https://legacy.slavevoyages.org/blog/methodology-trans-atlantic",
@@ -15076,7 +15142,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://link.springer.com/article/10.1038/s41598-025-20110-w?error=cookies_not_supported&code=5ba01d11-16c6-4b8d-823c-b60ff90949b3",
+"final": "https://link.springer.com/article/10.1038/s41598-025-20110-w?error=cookies_not_supported&code=7a6cac9d-89e1-42ba-be09-f4082938c44d",
 "since": "2026-12-22",
 "title": "New evidence reveals dispersal of pearl millet from West Africa to South Asia by 2500 BCE | Scientific Reports | Springer Nature Link",
 "verdict": "ok",
@@ -15094,7 +15160,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://link.springer.com/article/10.1007/s00190-015-0844-y?error=cookies_not_supported&code=3c85ebd8-b873-4b0a-bfce-8e762ec53c64",
+"final": "https://link.springer.com/article/10.1007/s00190-015-0844-y?error=cookies_not_supported&code=4537ab29-5694-46d9-b448-27edc56a1377",
 "since": "2026-12-22",
 "title": "Why the Greenwich meridian moved | Journal of Geodesy | Springer Nature Link",
 "verdict": "ok",
@@ -15112,7 +15178,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://link.springer.com/article/10.1007/s10437-021-09428-8?error=cookies_not_supported&code=156d3f39-26ab-4723-b31a-bfe1eaa46eb9",
+"final": "https://link.springer.com/article/10.1007/s10437-021-09428-8?error=cookies_not_supported&code=8295e515-6adc-41e1-998a-ad829354596e",
 "since": "2026-12-22",
 "title": "Transition From Wild to Domesticated Pearl Millet (Pennisetum glaucum) Revealed in Ceramic Temper at Three Middle Holocene Sites in Northern Mali | African Archaeological Review | Springer Nature Link",
 "verdict": "ok",
@@ -15130,7 +15196,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://link.springer.com/article/10.1007/s10584-006-9199-y?error=cookies_not_supported&code=5c5e41ef-abef-4469-beb5-692ab5d711bb",
+"final": "https://link.springer.com/article/10.1007/s10584-006-9199-y?error=cookies_not_supported&code=6faa06f1-63fd-48eb-98fc-9b3ac809a2d8",
 "since": "2026-12-22",
 "title": "Circa a.d. 626 volcanic eruption, climatic cooling, and the collapse of the Eastern Turkic Empire | Climatic Change | Springer Nature Link",
 "verdict": "ok",
@@ -15148,7 +15214,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://link.springer.com/article/10.1007/s10963-011-9054-6?error=cookies_not_supported&code=8f80b344-ccef-4795-bf3b-a8799ebbdba5",
+"final": "https://link.springer.com/article/10.1007/s10963-011-9054-6?error=cookies_not_supported&code=f349eb37-b7a3-4078-973d-13ad3feadf92",
 "since": "2026-12-22",
 "title": "The Origins of the Bronze Age of Southeast Asia | Journal of World Prehistory | Springer Nature Link",
 "verdict": "ok",
@@ -15313,6 +15379,11 @@
 "ok": "2026-12-22"
 },
 "https://media.un.org/photo/en/asset/oun7/oun7609528": {
+"base": {
+"final": "https://media.un.org/photo/en/asset/oun7/oun7609528",
+"set": "2026-12-22",
+"title": "Turkey Gives Peace Treaty Replica to United Nations for Display at Headquarters | UN Photo"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
@@ -15320,8 +15391,8 @@
 "final": "https://media.un.org/photo/en/asset/oun7/oun7609528",
 "since": "2026-12-22",
 "title": "Turkey Gives Peace Treaty Replica to United Nations for Display at Headquarters | UN Photo",
-"verdict": "changed",
-"why": "the title was \"Client Challenge\" and is now \"Turkey Gives Peace Treaty Replica to United Nations for Display at Headquarters | UN Photo\""
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -15332,14 +15403,14 @@
 "title": ""
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://media.unesco.org/sites/default/files/webform/mow001/republic_of_korea_hunmin_chongum.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "RemoteDisconnected: Remote end closed connection without response"
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -15467,7 +15538,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F378759%2Fpdf&r=926921",
+"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F378759%2Fpdf&r=2918391",
 "since": "2026-12-22",
 "title": "Project MUSE -- Verification required!",
 "verdict": "ok",
@@ -15485,7 +15556,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F526411%2Fpdf&r=4002820",
+"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F526411%2Fpdf&r=9375165",
 "since": "2026-12-22",
 "title": "Project MUSE -- Verification required!",
 "verdict": "ok",
@@ -15503,7 +15574,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F701375&r=9090852",
+"final": "https://muse.jhu.edu/verify?url=%2Farticle%2F701375&r=5867753",
 "since": "2026-12-22",
 "title": "Project MUSE -- Verification required!",
 "verdict": "ok",
@@ -15821,7 +15892,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
 "since": "2026-12-22",
 "title": "",
@@ -15908,14 +15979,14 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 403,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://ora.ox.ac.uk/objects/uuid:774c2dfc-2d31-48c4-a41e-1fab73655014/files/m3509652024f0be32a43d0e02adf3d01d",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "blocked",
+"why": "the server answers 403 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -15926,14 +15997,14 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 403,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://ora.ox.ac.uk/objects/uuid:a20c7bfe-9136-4fbb-bd37-bd5b038a8673/files/m54307d136d9008d1aca02ea0986c9c46",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "blocked",
+"why": "the server answers 403 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -16364,28 +16435,38 @@
 }
 },
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/",
+"set": "2026-12-22",
+"title": "The Bhopal disaster and its aftermath: a review - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/",
 "since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
+"title": "The Bhopal disaster and its aftermath: a review - PMC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200711/": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200711/",
+"set": "2026-12-22",
+"title": "Plague: from natural disease to bioterrorism - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200711/",
 "since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
+"title": "Plague: from natural disease to bioterrorism - PMC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16419,9 +16500,9 @@
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3136277/",
 "since": "2026-12-22",
-"title": "Multidisciplinary perspectives on banana (Musa spp.) domestication - PMC",
-"verdict": "ok",
-"why": ""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16435,7 +16516,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492438/",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492438",
 "since": "2026-12-22",
 "title": "Checking your browser - reCAPTCHA",
 "verdict": "blocked",
@@ -16462,15 +16543,20 @@
 "ok": "2026-12-22"
 },
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690885": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690885/",
+"set": "2026-12-22",
+"title": "Beginning of viniculture in France - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690885",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3690885/",
 "since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
+"title": "Beginning of viniculture in France - PMC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16507,9 +16593,9 @@
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5125194/",
 "since": "2026-12-22",
-"title": "The isolation of morphine by Serturner - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"The isolation of morphine by Serturner - PMC\""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16536,11 +16622,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172/",
 "since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
+"title": "Ibn Al-Haytham: Father of Modern Optics - PMC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16551,13 +16637,18 @@
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6476732/",
 "since": "2026-12-22",
-"title": "Ancient genomes document multiple waves of migration in Southeast Asian prehistory - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"Ancient genomes document multiple waves of migration in Southeast Asian prehistory - PMC\""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491789/": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491789/",
+"set": "2026-12-22",
+"title": "Land, women and techno-pastoral development in southern Karnataka, India - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
@@ -16565,8 +16656,8 @@
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491789/",
 "since": "2026-12-22",
 "title": "Land, women and techno-pastoral development in southern Karnataka, India - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"Land, women and techno-pastoral development in southern Karnataka, India - PMC\""
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16580,11 +16671,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561734/",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561734",
 "since": "2026-12-22",
-"title": "The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs - PMC",
-"verdict": "ok",
-"why": ""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16600,35 +16691,45 @@
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6638270/",
 "since": "2026-12-22",
-"title": "The coffee leaf rust pathogen Hemileia vastatrix: one and a half centuries around the tropics - PMC",
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
+},
+"ok": "2026-12-22"
+},
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7127569": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127569/",
+"set": "2026-12-22",
+"title": "Severe Acute Respiratory Syndrome: Historical, Epidemiologic, and Clinical Features - PMC"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127569/",
+"since": "2026-12-22",
+"title": "Severe Acute Respiratory Syndrome: Historical, Epidemiologic, and Clinical Features - PMC",
 "verdict": "ok",
 "why": ""
 },
 "ok": "2026-12-22"
 },
-"https://pmc.ncbi.nlm.nih.gov/articles/PMC7127569": {
-"last": {
-"code": 200,
-"date": "2026-12-22",
-"fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7127569",
-"since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
-},
-"ok": "2026-12-22"
-},
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152080": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152080/",
+"set": "2026-12-22",
+"title": "Severe Acute Respiratory Syndrome (SARS) - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152080",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152080/",
 "since": "2026-12-22",
-"title": "Checking your browser - reCAPTCHA",
-"verdict": "blocked",
-"why": "the site answered with a robot check instead of the page"
+"title": "Severe Acute Respiratory Syndrome (SARS) - PMC",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16650,11 +16751,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949/",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949",
 "since": "2026-12-22",
-"title": "Mercury as a Geophysical Tracer Gas - Emissions from the Emperor Qin Tomb in Xi´an Studied by Laser Radar - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"Mercury as a Geophysical Tracer Gas - Emissions from the Emperor Qin Tomb in Xi´an Studied by Laser Radar - PMC\""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16665,9 +16766,9 @@
 "fails": 0,
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864882/",
 "since": "2026-12-22",
-"title": "A genetic history of the pre-contact Caribbean - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"A genetic history of the pre-contact Caribbean - PMC\""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16685,6 +16786,11 @@
 "ok": "2026-12-22"
 },
 "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292765": {
+"base": {
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292765/",
+"set": "2026-12-22",
+"title": "Late Holocene spread of pastoralism coincides with endemic megafaunal extinction on Madagascar - PMC"
+},
 "last": {
 "code": 200,
 "date": "2026-12-22",
@@ -16692,8 +16798,8 @@
 "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292765/",
 "since": "2026-12-22",
 "title": "Late Holocene spread of pastoralism coincides with endemic megafaunal extinction on Madagascar - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"Late Holocene spread of pastoralism coincides with endemic megafaunal extinction on Madagascar - PMC\""
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16756,11 +16862,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/",
+"final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776",
 "since": "2026-12-22",
-"title": "The WHO estimates of excess mortality associated with the COVID-19 pandemic - PMC",
-"verdict": "changed",
-"why": "the title was \"Checking your browser - reCAPTCHA\" and is now \"The WHO estimates of excess mortality associated with the COVID-19 pandemic - PMC\""
+"title": "Checking your browser - reCAPTCHA",
+"verdict": "blocked",
+"why": "the site answered with a robot check instead of the page"
 },
 "ok": "2026-12-22"
 },
@@ -16789,14 +16895,14 @@
 "title": ""
 },
 "last": {
-"code": 202,
+"code": 403,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.poz.com/article/antiretrovirals-success-story",
+"final": "https://poz.com/article/antiretrovirals-success-story",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "blocked",
+"why": "the server answers 403 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -16807,14 +16913,14 @@
 "title": ""
 },
 "last": {
-"code": 202,
+"code": 403,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.poz.com/article/milestones-era-effective-hiv-treatment",
+"final": "https://poz.com/article/milestones-era-effective-hiv-treatment",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "blocked",
+"why": "the server answers 403 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -16830,9 +16936,9 @@
 "fails": 0,
 "final": "https://precolombino.cl/wp/en/exposiciones/exposiciones-temporales/mantos-funerarios-de-paracas-ofrendas-para-la-vida-2015/el-cementerio-de-wari-kayan-y-su-descubridor/",
 "since": "2026-12-22",
-"title": "One moment, please...",
-"verdict": "changed",
-"why": "the title was \"The Wari Kayán Cemetery and Its discoverer – Museo Chileno de Arte Precolombino Paracas Funerary Mantles: Offerings for Life – 2015 - Museo Chileno de Arte Precolombino\" and is now \"One moment, please...\""
+"title": "The Wari Kayán Cemetery and Its discoverer – Museo Chileno de Arte Precolombino Paracas Funerary Mantles: Offerings for Life – 2015 - Museo Chileno de Arte Precolombino",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16914,9 +17020,9 @@
 "fails": 0,
 "final": "https://presse.inserm.fr/en/consequences-sur-la-sante-des-essais-nucleaires-en-polynesie-francaise/67100/",
 "since": "2026-12-22",
-"title": "One moment, please...",
-"verdict": "changed",
-"why": "the title was \"Health Outcomes of the Nuclear Tests in French Polynesia - Inserm Newsroom\" and is now \"One moment, please...\""
+"title": "Health Outcomes of the Nuclear Tests in French Polynesia - Inserm Newsroom",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -16945,12 +17051,12 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 202,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna",
 "since": "2026-12-22",
-"title": "The DNA Riddle: King's College, London, 1951-1953 | Rosalind Franklin - Profiles in Science",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -17191,14 +17297,14 @@
 "title": "Johnson and Matthew Boulton - Revolutionary Players"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://revolutionaryplayers.org.uk/?p=1646",
+"final": "https://www.revolutionaryplayers.org.uk/johnson-and-matthew-boulton/",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Johnson and Matthew Boulton - Revolutionary Players",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -17519,7 +17625,7 @@
 "code": 403,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://search.worldcat.org/oclc/946359303",
+"final": "https://search.worldcat.org/title/946359303",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
@@ -17584,7 +17690,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/jordanbell.info/gold-relics/egypt/amarna-letters&followup=https://sites.google.com/jordanbell.info/gold-relics/egypt/amarna-letters&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1076933891:1797965198709597",
+"final": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/jordanbell.info/gold-relics/egypt/amarna-letters&followup=https://sites.google.com/jordanbell.info/gold-relics/egypt/amarna-letters&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1777501372:1797966153000461",
 "since": "2026-12-22",
 "title": "",
 "verdict": "ok",
@@ -17926,7 +18032,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://transcripts.sl.nsw.gov.au/page/james-cook-journal-proceedings-his-majestys-bark-endeavour-voyage-round-world-lieutenant-695",
 "since": "2026-12-22",
 "title": "",
@@ -17956,7 +18062,7 @@
 "last": {
 "code": 200,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://scixplorer.org/#abs/2012QSRv...45....1B",
 "since": "2026-12-22",
 "title": "Science Explorer",
@@ -17986,7 +18092,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://userpage.fu-berlin.de/ossendrijver/isaw-2.pdf",
 "since": "2026-12-22",
 "title": "",
@@ -18019,14 +18125,14 @@
 "title": "MIT Visualizing Cultures"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay04.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "MIT Visualizing Cultures",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -18070,7 +18176,7 @@
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/20250831112338/https://aboutjapan.japansociety.org/content.cfm/the_political_economy_of_high-growth-era_japan",
 "since": "2026-12-22",
 "title": "",
@@ -18080,14 +18186,14 @@
 },
 "https://web.archive.org/web/2026/https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://australian.museum/publications/westpac-long-gallery/100-people/eddie-mabo/",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://blogs.cornell.edu/adamtsmith/2012/09/12/return-of-the-ukok-princess": {
@@ -18130,79 +18236,79 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://crcc.usc.edu/?p=88373",
 "since": "2026-12-22",
 "title": "",
 "verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html": {
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/chiangcoremacro3/asset/img_ch15/c15_fig05.html",
 "since": "2026-12-22",
 "title": "",
 "verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch14_22.html",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer2e/strayer2e_ch7_24.html",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch11_29.html",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html": {
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch9_10.html",
 "since": "2026-12-22",
 "title": "",
@@ -18212,45 +18318,45 @@
 },
 "https://web.archive.org/web/2026/https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/20260529210256/https://www.eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx",
+"fails": 2,
+"final": "https://web.archive.org/web/2026/https://eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://eres.library.adelaide.edu.au/dspace/bitstream/2440/100356/1/Series%20F_%20Section%206_%20The%20Purchase%20of%20Rabi.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://esri.com/arcgis-blog/?p=121181": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://esri.com/arcgis-blog/?p=121181",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://history.state.gov/countries/philippines/1000": {
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://history.state.gov/countries/philippines/1000",
 "since": "2026-12-22",
 "title": "",
@@ -18265,14 +18371,14 @@
 "title": "CERN70: Announcing the Higgs boson discovery | CERN"
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
-"final": "https://web.archive.org/web/20260501091556/https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery",
 "since": "2026-12-22",
-"title": "CERN70: Announcing the Higgs boson discovery | CERN",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
@@ -18283,27 +18389,27 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
-"final": "https://web.archive.org/web/20240821060929/https://isac.uchicago.edu/node/3183",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://isac.uchicago.edu/node/3183",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://janes.scholasticahq.com/article/2382-gilgamesh-s-request-and-siduri-s-denial-part-ii-an-analysis-and-interpretation-of-an-old-babylonian-fragment-about-mourning-and-celebration/attachment/6323.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: _ssl.c:994: The handshake operation timed out"
 }
 },
 "https://web.archive.org/web/2026/https://kebudayaan.kemdikbud.go.id/bkborobudur/candi-borobudur/": {
@@ -18325,22 +18431,28 @@
 "ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://library.brown.edu/create/modernlatinamerica/?p=700": {
+"base": {
+"final": "https://web.archive.org/web/20260514113056/https://library.brown.edu/create/modernlatinamerica/?p=700",
+"set": "2026-12-22",
+"title": ""
+},
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/2026/https://library.brown.edu/create/modernlatinamerica/?p=700",
+"fails": 0,
+"final": "https://web.archive.org/web/20260514113056/https://library.brown.edu/create/modernlatinamerica/?p=700",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
-}
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf": {
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://qmplus.qmul.ac.uk/pluginfile.php/154537/mod_book/chapter/3145/Doll.pdf",
 "since": "2026-12-22",
 "title": "",
@@ -18352,7 +18464,7 @@
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/20261115053916/https://scrippsco2.ucsd.edu/history_legacy/early_keeling_curve",
 "since": "2026-12-22",
 "title": "",
@@ -18362,14 +18474,14 @@
 },
 "https://web.archive.org/web/2026/https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://sites.google.com/view/experiencephilosophy/speciality-topics/readings/the-great-hymn-to-the-aten",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://sites.tufts.edu/atrocityendings/?p=286": {
@@ -18409,16 +18521,22 @@
 "ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://usip.org/node/80736": {
+"base": {
+"final": "https://web.archive.org/web/20241031050436/https://www.usip.org/node/80736",
+"set": "2026-12-22",
+"title": ""
+},
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/2026/https://usip.org/node/80736",
+"fails": 0,
+"final": "https://web.archive.org/web/20241031050436/https://www.usip.org/node/80736",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
-}
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://www.auswaertiges-amt.de/en/aussenpolitik/recruitment-agreement-2493370": {
 "base": {
@@ -18427,39 +18545,39 @@
 "title": "“We called for workers, but people came”: 60th anniversary of the Recruitment Agreement with Turkey - Federal Foreign Office"
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
-"final": "https://web.archive.org/web/20260117214102/https://www.auswaertiges-amt.de/en/aussenpolitik/recruitment-agreement-2493370",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://www.auswaertiges-amt.de/en/aussenpolitik/recruitment-agreement-2493370",
 "since": "2026-12-22",
-"title": "“We called for workers, but people came”: 60th anniversary of the Recruitment Agreement with Turkey - Federal Foreign Office",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/20260906154106/https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta",
+"fails": 2,
+"final": "https://web.archive.org/web/2026/https://www.bl.uk/magna-carta/articles/consequences-of-magna-carta",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/20261216091213/https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture",
+"fails": 2,
+"final": "https://web.archive.org/web/2026/https://www.bl.uk/restoration-18th-century-literature/articles/newspapers-gossip-and-coffee-house-culture",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/6959": {
@@ -18469,27 +18587,27 @@
 "title": "Printing and the state: the first paper money | cabinet"
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
-"final": "https://web.archive.org/web/20250705005600/https://www.cabinet.ox.ac.uk/node/6959",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/6959",
 "since": "2026-12-22",
-"title": "Printing and the state: the first paper money | cabinet",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
 "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7682": {
 "last": {
-"code": 404,
+"code": 0,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7682",
 "since": "2026-12-22",
 "title": "",
-"verdict": "missing",
-"why": "the server answers 404"
+"verdict": "dead",
+"why": "URLError: timed out"
 }
 },
 "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7685": {
@@ -18499,14 +18617,14 @@
 "title": "The Geography of Claudius Ptolemy | cabinet"
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
-"final": "https://web.archive.org/web/20211216123419/https://www.cabinet.ox.ac.uk/node/7685",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7685",
 "since": "2026-12-22",
-"title": "The Geography of Claudius Ptolemy | cabinet",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
@@ -18517,63 +18635,69 @@
 "title": "Astronomical Clock of Su Song (1020-1101) | cabinet"
 },
 "last": {
+"code": 0,
+"date": "2026-12-22",
+"fails": 1,
+"final": "https://web.archive.org/web/2026/https://www.cabinet.ox.ac.uk/node/7888",
+"since": "2026-12-22",
+"title": "",
+"verdict": "dead",
+"why": "URLError: timed out"
+},
+"ok": "2026-12-22"
+},
+"https://web.archive.org/web/2026/https://www.cam.ac.uk/node/140272": {
+"base": {
+"final": "https://web.archive.org/web/20160429180543/http://www.cam.ac.uk/node/140272",
+"set": "2026-12-22",
+"title": ""
+},
+"last": {
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://web.archive.org/web/20260515172405/https://www.cabinet.ox.ac.uk/node/7888",
+"final": "https://web.archive.org/web/20160429180543/http://www.cam.ac.uk/node/140272",
 "since": "2026-12-22",
-"title": "Astronomical Clock of Su Song (1020-1101) | cabinet",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
 "ok": "2026-12-22"
 },
-"https://web.archive.org/web/2026/https://www.cam.ac.uk/node/140272": {
-"last": {
-"code": 0,
-"date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/2026/https://www.cam.ac.uk/node/140272",
-"since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
-}
-},
 "https://web.archive.org/web/2026/https://www.classics.ox.ac.uk/node/2758756": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://web.archive.org/web/2026/https://www.classics.ox.ac.uk/node/2758756",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/2026/https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf",
+"fails": 2,
+"final": "https://web.archive.org/web/20261115115226/https://www.iugs.org/_files/ugd/f1fc07_23c6f9e723bc47b9b5fdcd300f806f25.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.archive.org/web/2026/https://www.worldbank.org/en/country/china/test": {
 "last": {
-"code": 0,
+"code": 404,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://web.archive.org/web/2026/https://www.worldbank.org/en/country/china/test",
+"fails": 2,
+"final": "https://web.archive.org/web/20261216211108/https://www.worldbank.org/en/country/china/test",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 111] Connection refused"
+"verdict": "missing",
+"why": "the server answers 404"
 }
 },
 "https://web.mae.ufl.edu/uhk/POTOSI.pdf": {
@@ -18637,14 +18761,14 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
+"fails": 1,
 "final": "https://webarchive.library.unt.edu/eot2008/20080924140318/http://www.nps.gov/crla/crlacr.htm",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
@@ -18655,14 +18779,14 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
+"fails": 1,
 "final": "https://webarchive.library.unt.edu/eot2008/20090109060417/http://earthquake.usgs.gov/regional/world/events/1960_05_22.php",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
@@ -18673,14 +18797,14 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 0,
 "date": "2026-12-22",
-"fails": 0,
+"fails": 1,
 "final": "https://webarchive.library.unt.edu/web/20130116102809/http://www.bbc.co.uk/news/magazine-20964114",
 "since": "2026-12-22",
 "title": "",
-"verdict": "ok",
-"why": ""
+"verdict": "dead",
+"why": "URLError: timed out"
 },
 "ok": "2026-12-22"
 },
@@ -19231,14 +19355,14 @@
 "title": "Saudi Women Go to the Polls—Finally | Wilson Center"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://wilsoncenter.org/publication/saudi-women-go-to-the-polls-finally",
+"fails": 0,
+"final": "https://www.wilsoncenter.org/publication/saudi-women-go-to-the-polls-finally",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 104] Connection reset by peer"
+"title": "Saudi Women Go to the Polls—Finally | Wilson Center",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -19249,14 +19373,14 @@
 "title": "Three Days in “Auschwitz without Gas Chambers”: Henry A. Wallace's Visit to Magadan in 1944 | Wilson Center"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://wilsoncenter.org/publication/three-days-auschwitz-without-gas-chambers-henry-wallaces-visit-to-magadan-1944",
+"final": "https://www.wilsoncenter.org/publication/three-days-auschwitz-without-gas-chambers-henry-wallaces-visit-to-magadan-1944",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the security certificate could not be verified from here; the page may still open in a browser"
+"title": "Three Days in “Auschwitz without Gas Chambers”: Henry A. Wallace's Visit to Magadan in 1944 | Wilson Center",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -19270,11 +19394,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://wist.info/?p=12270",
+"final": "https://wist.info/confucius/12270/",
 "since": "2026-12-22",
-"title": "Bot Verification",
-"verdict": "changed",
-"why": "the title was \"Confucius - The Analects [論語, 论语, Lúnyǔ], Book 15, verse 24 (15.24) (6th C. BC - AD 3rd C.) [tr. Watson (2007)] | WIST Quotations\" and is now \"Bot Verification\""
+"title": "Confucius - The Analects [論語, 论语, Lúnyǔ], Book 15, verse 24 (15.24) (6th C. BC - AD 3rd C.) [tr. Watson (2007)] | WIST Quotations",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -19288,11 +19412,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://wist.info/?p=69928",
+"final": "https://wist.info/bacon-francis/69928/",
 "since": "2026-12-22",
-"title": "Bot Verification",
-"verdict": "changed",
-"why": "the title was \"Bacon, Francis - Instauratio Magna [The Great Instauration], Part 2 \"Novum Organum [The New Organon],\" Book 1, Aphorism # 129 (1620) [tr. Wood (1831)] | WIST Quotations\" and is now \"Bot Verification\""
+"title": "Bacon, Francis - Instauratio Magna [The Great Instauration], Part 2 \"Novum Organum [The New Organon],\" Book 1, Aphorism # 129 (1620) [tr. Wood (1831)] | WIST Quotations",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -19410,7 +19534,7 @@
 "fails": 0,
 "final": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
 "since": "2026-12-22",
-"title": "",
+"title": "Alexander Fleming Discovery and Development of Penicillin - Landmark",
 "verdict": "ok",
 "why": ""
 },
@@ -19429,6 +19553,24 @@
 "final": "https://www.advantour.com/uzbekistan/bukhara/history/013.htm",
 "since": "2026-12-22",
 "title": "Bukhara Under Ulugbek’s Rule - Bukhara History",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
+"https://www.aljazeera.com/news/2023/7/27/what-are-black-july-massacres-that-triggered-sri-lankas-26-year-civil-war": {
+"base": {
+"final": "https://www.aljazeera.com/news/2023/7/27/what-are-black-july-massacres-that-triggered-sri-lankas-26-year-civil-war",
+"set": "2026-12-22",
+"title": "What are Black July massacres that triggered Sri Lanka’s 26-year civil war? | Tamils News | Al Jazeera"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://www.aljazeera.com/news/2023/7/27/what-are-black-july-massacres-that-triggered-sri-lankas-26-year-civil-war",
+"since": "2026-12-22",
+"title": "What are Black July massacres that triggered Sri Lanka’s 26-year civil war? | Tamils News | Al Jazeera",
 "verdict": "ok",
 "why": ""
 },
@@ -19534,7 +19676,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://www.aramco.com/en/about-us/our-history",
 "since": "2026-12-22",
 "title": "",
@@ -19546,7 +19688,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://www.aramcoworld.com/articles/2019/africas-first-city-of-islam",
 "since": "2026-12-22",
 "title": "",
@@ -19693,6 +19835,24 @@
 "final": "https://www.archives.gov/research/foreign-policy/brazil-human-rights",
 "since": "2026-12-22",
 "title": "Human Rights Abuses in Brazil | National Archives",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
+"https://www.asj.upd.edu.ph/mediabox/archive/ASJ-02-03-1964/Evers.pdf": {
+"base": {
+"final": "https://www.asj.upd.edu.ph/mediabox/archive/ASJ-02-03-1964/Evers.pdf",
+"set": "2026-12-22",
+"title": ""
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://www.asj.upd.edu.ph/mediabox/archive/ASJ-02-03-1964/Evers.pdf",
+"since": "2026-12-22",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -19891,14 +20051,14 @@
 "title": ""
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
-"final": "https://www.britac.ac.uk/documents/733/03-Besley.pdf",
+"fails": 0,
+"final": "https://www.thebritishacademy.ac.uk/documents/733/03-Besley.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: [Errno 104] Connection reset by peer"
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -20000,194 +20160,194 @@
 },
 "https://www.britannica.com/biography/Aristotle/The-Lyceum": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Aristotle/The-Lyceum",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Augustus-Roman-emperor": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Augustus-Roman-emperor",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Babur": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Babur",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Batu-Mongol-ruler": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Batu-Mongol-ruler",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Bayinnaung": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Bayinnaung",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Cai-Lun": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Cai-Lun",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Charlemagne": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Charlemagne",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Confucius": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Confucius",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Cyrus-the-Great": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Cyrus-the-Great",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Diogo-Cao": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Diogo-Cao",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Edward-Jenner": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Edward-Jenner",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Euclid-Greek-mathematician": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Euclid-Greek-mathematician",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Ferdinand-Magellan": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Ferdinand-Magellan",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Francisco-de-Almeida": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Francisco-de-Almeida",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Galen": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Galen",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Hannibal-Carthaginian-general-247-183-BC": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com/biography/Hannibal-Carthaginian-general-247-183-BC",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.britannica.com/biography/Hans-Egede": {
@@ -23977,14 +24137,14 @@
 "title": "The Thousand and One Nights | Summary, Themes, & Facts | Britannica"
 },
 "last": {
-"code": 200,
+"code": 403,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.britannica.com:443/print/article/593514",
 "since": "2026-12-22",
-"title": "The Thousand and One Nights | Summary, Themes, & Facts | Britannica",
-"verdict": "ok",
-"why": ""
+"title": "",
+"verdict": "blocked",
+"why": "the server answers 403 to automated visits"
 },
 "ok": "2026-12-22"
 },
@@ -24100,11 +24260,11 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.cai.cam.ac.uk/node/7015",
+"final": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/under-knife/new-idea-circulation",
 "since": "2026-12-22",
-"title": "One moment, please...",
-"verdict": "changed",
-"why": "the title was \"A new idea in circulation | Gonville & Caius\" and is now \"One moment, please...\""
+"title": "A new idea in circulation | Gonville & Caius",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -24925,14 +25085,14 @@
 "title": "Time check: Medieval India: Babur on Hindustan? - Newspaper - DAWN.COM"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.dawn.com/news/591800",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Time check: Medieval India: Babur on Hindustan? - Newspaper - DAWN.COM",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -25318,7 +25478,7 @@
 "last": {
 "code": 404,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 2,
 "final": "https://www.ebsco.com/research-starters/history/julius-caesar/",
 "since": "2026-12-22",
 "title": "",
@@ -25429,6 +25589,24 @@
 "final": "https://www.ebsco.com/research-starters/history/sudanese-civil-war-resumes/",
 "since": "2026-12-22",
 "title": "Sudanese Civil War Resumes | History | Research Starters | EBSCOhost",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
+"https://www.ebsco.com/research-starters/history/tamil-separatist-violence-erupts-sri-lanka": {
+"base": {
+"final": "https://www.ebsco.com/research-starters/history/tamil-separatist-violence-erupts-sri-lanka/",
+"set": "2026-12-22",
+"title": "Tamil Separatist Violence Erupts in Sri Lanka | History | Research Starters | EBSCOhost"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://www.ebsco.com/research-starters/history/tamil-separatist-violence-erupts-sri-lanka/",
+"since": "2026-12-22",
+"title": "Tamil Separatist Violence Erupts in Sri Lanka | History | Research Starters | EBSCOhost",
 "verdict": "ok",
 "why": ""
 },
@@ -25963,6 +26141,24 @@
 },
 "ok": "2026-12-22"
 },
+"https://www.ft.lk/FT-Lite/200-years-ago/6-393249": {
+"base": {
+"final": "https://www.ft.lk/FT-Lite/200-years-ago/6-393249",
+"set": "2026-12-22",
+"title": "200 years ago... | Daily FT"
+},
+"last": {
+"code": 200,
+"date": "2026-12-22",
+"fails": 0,
+"final": "https://www.ft.lk/FT-Lite/200-years-ago/6-393249",
+"since": "2026-12-22",
+"title": "200 years ago... | Daily FT",
+"verdict": "ok",
+"why": ""
+},
+"ok": "2026-12-22"
+},
 "https://www.genome.gov/human-genome-project/completion-faq": {
 "base": {
 "final": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project",
@@ -26426,14 +26622,14 @@
 "title": "The French Conquest of Algiers | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/archive/conquest-algiers",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "The French Conquest of Algiers | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26444,14 +26640,14 @@
 "title": "The Great Smallpox Epidemic | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/archive/great-smallpox-epidemic",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "The Great Smallpox Epidemic | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26462,14 +26658,14 @@
 "title": "The Last Emirate of Spain | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/archive/months-past/last-emirate-spain",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "The Last Emirate of Spain | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26480,14 +26676,14 @@
 "title": "The Visigoths sack Rome | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/archive/months-past/visigoths-sack-rome",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "The Visigoths sack Rome | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26498,14 +26694,14 @@
 "title": "Tulipmania: An Overblown Crisis? | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Tulipmania: An Overblown Crisis? | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26516,14 +26712,14 @@
 "title": "Magna Carta: An Interactive Guide | History Today"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.historytoday.com/node/55048",
+"final": "https://www.historytoday.com/magna-carta-interactive-guide",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "Magna Carta: An Interactive Guide | History Today",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -26534,14 +26730,14 @@
 "title": "View"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.historytoday.com/print/pdf/node/49767/debug",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "View",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -27704,7 +27900,7 @@
 "fails": 0,
 "final": "https://www.mesoweb.com/articles/Ward-Rice/Morley_map.pdf",
 "since": "2026-12-22",
-"title": "One moment, please...",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -27904,38 +28100,38 @@
 },
 "https://www.metmuseum.org/ja/essays/the-japanese-tea-ceremony": {
 "last": {
-"code": 429,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.metmuseum.org/ja/essays/the-japanese-tea-ceremony",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.metmuseum.org/toah/ht/05/sse.html": {
 "last": {
-"code": 429,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.metmuseum.org/toah/ht/05/sse.html",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.metmuseum.org/toah/ht/07/afu.html": {
 "last": {
-"code": 429,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.metmuseum.org/toah/ht/07/afu.html",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 429 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.metmuseum.org/toah/ht/08/sanc.html": {
@@ -28017,14 +28213,14 @@
 "title": "Votes and Voices - National Museum of Korean Contemporary History"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://www.much.go.kr/online_exhi/vnv/exh_info.html",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "Votes and Voices - National Museum of Korean Contemporary History",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -28032,7 +28228,7 @@
 "last": {
 "code": 0,
 "date": "2026-12-22",
-"fails": 3,
+"fails": 4,
 "final": "https://www.naa.gov.au/help-your-research/fact-sheets/independence-papua-new-guinea",
 "since": "2026-12-22",
 "title": "",
@@ -28248,7 +28444,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.nature.com/articles/33131?error=cookies_not_supported&code=e05689a6-ab20-4e3c-a8a0-94738fdc5574",
+"final": "https://www.nature.com/articles/33131?error=cookies_not_supported&code=fc97f106-5cec-4233-9673-529cea759f87",
 "since": "2026-12-22",
 "title": "Megaliths and Neolithic astronomy in southern Egypt | Nature",
 "verdict": "ok",
@@ -28266,7 +28462,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.nature.com/articles/501027a?error=cookies_not_supported&code=6f839253-2b1a-4600-8b3f-7cc903540e95",
+"final": "https://www.nature.com/articles/501027a?error=cookies_not_supported&code=2ba908ce-cf99-41eb-b5de-f0c3f6832204",
 "since": "2026-12-22",
 "title": "Earth science: How plate tectonics clicked | Nature",
 "verdict": "ok",
@@ -28284,7 +28480,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.nature.com/articles/545014a?error=cookies_not_supported&code=97726be9-0cb3-4699-916f-b88714e198a8",
+"final": "https://www.nature.com/articles/545014a?error=cookies_not_supported&code=34a34199-5933-4aef-a289-de0e094e22be",
 "since": "2026-12-22",
 "title": "Dreams of the Stone Age dated for first time in southern Africa | Nature",
 "verdict": "ok",
@@ -28302,7 +28498,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.nature.com/articles/nature.2012.11613?error=cookies_not_supported&code=7d3a083b-3896-474d-a909-eb05e95c69ae",
+"final": "https://www.nature.com/articles/nature.2012.11613?error=cookies_not_supported&code=cdd9979e-7125-45d6-b98f-c9c2b4650a3e",
 "since": "2026-12-22",
 "title": "Easter Island statues 'walked' out of quarry | Nature",
 "verdict": "ok",
@@ -28320,7 +28516,7 @@
 "code": 200,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://www.nature.com/articles/ncomms5689?error=cookies_not_supported&code=8202980d-05a7-4e9d-8538-5f5466bbd48c",
+"final": "https://www.nature.com/articles/ncomms5689?error=cookies_not_supported&code=4b9c29ee-4bb2-41a2-a248-521e7359ceb0",
 "since": "2026-12-22",
 "title": "Reconstructing Austronesian population history in Island Southeast Asia | Nature Communications",
 "verdict": "ok",
@@ -29236,14 +29432,14 @@
 "title": "New study finds dinosaur fossils did not inspire the mythological griffin | University of Portsmouth"
 },
 "last": {
-"code": 403,
+"code": 200,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.port.ac.uk/news-events-and-blogs/news/new-study-finds-dinosaur-fossils-did-not-inspire-the-mythological-griffin",
 "since": "2026-12-22",
-"title": "",
-"verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"title": "New study finds dinosaur fossils did not inspire the mythological griffin | University of Portsmouth",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -29350,14 +29546,14 @@
 "title": ""
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://www.restud.com/wp-content/uploads/2024/09/MS33536manuscript.pdf",
 "since": "2026-12-22",
 "title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -29404,12 +29600,12 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 202,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.roots.gov.sg/Collection-Landing/listing/1067719",
 "since": "2026-12-22",
-"title": "Letter from Sir Stamford Raffles to Colonel John Peter Addenbrooke",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -29584,14 +29780,14 @@
 "title": "Professor Peter Breunig - The Significance of Nok Culture Sculptures in Nigerian Prehistory • scientia.global %"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://www.scientia.global/professor-peter-breunig-the-significance-of-nok-culture-sculptures-in-nigerian-prehistory/",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "RemoteDisconnected: Remote end closed connection without response"
+"title": "Professor Peter Breunig - The Significance of Nok Culture Sculptures in Nigerian Prehistory • scientia.global %",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -29920,12 +30116,12 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 202,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://thecanadianencyclopedia.ca/en/article/aboriginal-people-northwest-coast",
+"final": "https://www.thecanadianencyclopedia.ca/en/article/aboriginal-people-northwest-coast",
 "since": "2026-12-22",
-"title": "Northwest Coast Indigenous Peoples in Canada | The Canadian Encyclopedia",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -29938,12 +30134,12 @@
 "title": ""
 },
 "last": {
-"code": 200,
+"code": 202,
 "date": "2026-12-22",
 "fails": 0,
-"final": "https://thecanadianencyclopedia.ca/en/article/new-france",
+"final": "https://www.thecanadianencyclopedia.ca/en/article/new-france",
 "since": "2026-12-22",
-"title": "New France | The Canadian Encyclopedia",
+"title": "",
 "verdict": "ok",
 "why": ""
 },
@@ -30033,9 +30229,9 @@
 "fails": 0,
 "final": "https://www.timsthailand.com/ramkhamhaeng-inscription-english/",
 "since": "2026-12-22",
-"title": "One moment, please...",
-"verdict": "changed",
-"why": "the title was \"English Translation of the Ramkhamhaeng Inscription - Tim's Thailand\" and is now \"One moment, please...\""
+"title": "English Translation of the Ramkhamhaeng Inscription - Tim's Thailand",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -30130,14 +30326,14 @@
 "title": "Baegun hwasang chorok buljo jikji simche yojeol (vol.II), the second volume of \"Anthology of Great Buddhist Priests' Zen Teachings\" - Memory of the World"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "RemoteDisconnected: Remote end closed connection without response"
+"title": "Baegun hwasang chorok buljo jikji simche yojeol (vol.II), the second volume of \"Anthology of Great Buddhist Priests' Zen Teachings\" - Memory of the World",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -30527,98 +30723,98 @@
 },
 "https://www.worldhistory.org/article/1449/the-sack-of-rome-by-the-goths-in-410-ce/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/1449/the-sack-of-rome-by-the-goths-in-410-ce/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/article/1795/life-on-a-colonial-sugar-plantation": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/1795/life-on-a-colonial-sugar-plantation",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/article/2197/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/2197/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/article/2780/what-to-the-slave-is-the-fourth-of-july/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/2780/what-to-the-slave-is-the-fourth-of-july/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/article/801/the-early-christianization-of-armenia/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/801/the-early-christianization-of-armenia/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/article/992/plague-of-cyprian-250-270-ce/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/article/992/plague-of-cyprian-250-270-ce/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/timeline/Cleopatra_VII/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/timeline/Cleopatra_VII/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.worldhistory.org/timeline/Julius_Caesar/": {
 "last": {
-"code": 403,
+"code": -1,
 "date": "2026-12-22",
 "fails": 0,
 "final": "https://www.worldhistory.org/timeline/Julius_Caesar/",
 "since": "2026-12-22",
 "title": "",
 "verdict": "blocked",
-"why": "the server answers 403 to automated visits"
+"why": "not visited: this site turned away or ignored the first 8 visits of this run"
 }
 },
 "https://www.wttw.com/node/30997": {
@@ -30676,14 +30872,14 @@
 "title": "500 mil mortes, doença, fome, desvio de verbas e pedido de CPI: o retrato da Grande Seca do Império — Senado Notícias"
 },
 "last": {
-"code": 0,
+"code": 200,
 "date": "2026-12-22",
-"fails": 1,
+"fails": 0,
 "final": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/500-mil-mortes-doenca-fome-desvio-de-verbas-e-pedido-de-cpi-o-retrato-da-grande-seca-do-imperio",
 "since": "2026-12-22",
-"title": "",
-"verdict": "dead",
-"why": "URLError: timed out"
+"title": "500 mil mortes, doença, fome, desvio de verbas e pedido de CPI: o retrato da Grande Seca do Império — Senado Notícias",
+"verdict": "ok",
+"why": ""
 },
 "ok": "2026-12-22"
 },
@@ -30781,6 +30977,14 @@
 "dead": 45,
 "missing": 16,
 "ok": 1205
+},
+{
+"blocked": 613,
+"checked": 1915,
+"date": "2026-12-22",
+"dead": 32,
+"missing": 15,
+"ok": 1255
 }
 ]
 }
